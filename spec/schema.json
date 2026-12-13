@@ -1,0 +1,694 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scripturepixels.org/schemas/spix/1.1.0/schema.json",
+  "title": "Scripture Pixels Alignment Document (.spix.json)",
+  "description": "Copyright-safe standoff alignment specification bridging physical biblical manuscript images (IIIF) to canonical Bible word identifiers (Clear-Bible MACULA / BCVWW) at pixel/polygon precision.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "document_id",
+    "license",
+    "witness",
+    "surface",
+    "words"
+  ],
+  "additionalProperties": false,
+  "patternProperties": {
+    "^x_": {
+      "description": "Vendor or workflow-specific extension property."
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0", "1.1.0"],
+      "description": "Semantic version of the Scripture Pixels schema ('1.0.0' or '1.1.0').",
+      "examples": ["1.0.0", "1.1.0"]
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9._:-]+$",
+      "description": "Globally or project-unique identifier for this alignment document.",
+      "examples": ["spix-sinaiticus-jhn-1-1", "spix-aleppo-gen-1-1"]
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SPDX license identifier or URL for the standoff alignment data itself (e.g. CC0-1.0 or CC-BY-4.0). Independent of the holding institution's image rights.",
+      "examples": ["CC0-1.0", "CC-BY-4.0"]
+    },
+    "generated_at": {
+      "type": ["string", "null"],
+      "format": "date-time",
+      "description": "Optional ISO-8601 UTC timestamp when this document was generated or exported."
+    },
+    "generator": {
+      "type": ["string", "null"],
+      "description": "Optional identifier of the pipeline or software that produced this document.",
+      "examples": ["scripture-pixels-pipeline/1.0.0", "scripture-pixels-moe/1.1.0"]
+    },
+    "witness": {
+      "$ref": "#/$defs/Witness"
+    },
+    "surface": {
+      "$ref": "#/$defs/Surface"
+    },
+    "surfaces": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Optional array of all folio/page surfaces for multi-folio book documents (v1.1.0+). Root `surface` remains the primary/first surface for v1.0.0 backward compatibility.",
+      "items": {
+        "$ref": "#/$defs/Surface"
+      }
+    },
+    "batch_metrics": {
+      "$ref": "#/$defs/BatchMetrics"
+    },
+    "words": {
+      "type": "array",
+      "description": "Ordered array of aligned manuscript word tokens across the surface(s).",
+      "items": {
+        "$ref": "#/$defs/WordAlignment"
+      }
+    }
+  },
+  "$defs": {
+    "UnitFloat": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "Point2D": {
+      "type": "array",
+      "description": "A 2D coordinate [x, y] normalized to [0, 1] relative to image_width and image_height.",
+      "prefixItems": [
+        { "$ref": "#/$defs/UnitFloat" },
+        { "$ref": "#/$defs/UnitFloat" }
+      ],
+      "minItems": 2,
+      "maxItems": 2,
+      "items": false
+    },
+    "BBox": {
+      "type": "array",
+      "description": "Axis-aligned bounding box [x, y, width, height] in normalized [0, 1] space.",
+      "prefixItems": [
+        { "$ref": "#/$defs/UnitFloat" },
+        { "$ref": "#/$defs/UnitFloat" },
+        { "$ref": "#/$defs/UnitFloat" },
+        { "$ref": "#/$defs/UnitFloat" }
+      ],
+      "minItems": 4,
+      "maxItems": 4,
+      "items": false
+    },
+    "Witness": {
+      "type": "object",
+      "description": "Bibliographic and paleographic metadata for the physical manuscript witness.",
+      "required": [
+        "witness_id",
+        "name",
+        "shelfmark",
+        "tradition",
+        "language",
+        "script",
+        "date_range",
+        "holding_institution",
+        "license_note"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "witness_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Canonical slug identifying the manuscript witness.",
+          "examples": ["codex_sinaiticus", "aleppo_codex", "leningrad_codex", "p66", "1qisa_a"]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable name of the manuscript witness.",
+          "examples": ["Codex Sinaiticus", "Aleppo Codex", "Great Isaiah Scroll (1QIsa^a)"]
+        },
+        "shelfmark": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Institutional shelfmark, Gregory-Aland siglum, or catalog reference.",
+          "examples": ["British Library Add MS 43725 (GA 01)", "Israel Museum, Shrine of the Book"]
+        },
+        "tradition": {
+          "type": "string",
+          "enum": ["OT", "NT"],
+          "description": "Biblical textual tradition: OT (Hebrew Bible / Old Testament) or NT (Greek New Testament)."
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{3}$",
+          "description": "ISO 639-3 language code (primarily 'hbo' for Ancient Hebrew, 'grc' for Ancient Greek, 'arc' for Biblical Aramaic).",
+          "examples": ["hbo", "grc", "arc"]
+        },
+        "script": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9_]+$",
+          "description": "Paleographic script classification.",
+          "examples": [
+            "square_hebrew",
+            "greek_majuscule",
+            "greek_minuscule",
+            "paleo_hebrew",
+            "herodian_bookhand",
+            "biblical_majuscule"
+          ]
+        },
+        "date_range": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Scholarly date estimate or range.",
+          "examples": ["c. 330–360 CE", "c. 930 CE", "c. 125 BCE"]
+        },
+        "holding_institution": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Library, museum, or archive holding the physical folio.",
+          "examples": ["British Library", "National Library of Russia", "Israel Museum"]
+        },
+        "license_note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Notes on manuscript metadata attribution and institutional terms."
+        },
+        "reading_direction": {
+          "type": "string",
+          "enum": ["ltr", "rtl"],
+          "description": "Optional dominant reading direction of the witness ('rtl' for Hebrew/Aramaic, 'ltr' for Greek)."
+        },
+        "catalog_uri": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "Optional external URI to an authoritative manuscript catalog (e.g. INTF NTVMR, NLI, Pinakes)."
+        }
+      }
+    },
+    "Surface": {
+      "type": "object",
+      "description": "Physical folio/column surface and copyright-safe IIIF image reference. Standoff coordinates never require redistributing restricted scans.",
+      "required": [
+        "surface_id",
+        "folio",
+        "iiif_manifest",
+        "iiif_canvas",
+        "iiif_image_service",
+        "fallback_image_url",
+        "image_width",
+        "image_height",
+        "sha256",
+        "copyright_note"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "surface_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Unique identifier for this folio/page surface.",
+          "examples": ["sinaiticus-q79-f1r", "aleppo-f247r"]
+        },
+        "folio": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Folio, leaf, column, or plate designation.",
+          "examples": ["Quire 79, f. 1r", "f. 1r", "Col. XXXIII"]
+        },
+        "iiif_manifest": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "URI of the IIIF Presentation API (v2 or v3) Manifest hosting this manuscript, or null if unavailable."
+        },
+        "iiif_canvas": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "URI of the IIIF Canvas representing this exact surface (primary target for W3C Web Annotations), or null if unavailable."
+        },
+        "iiif_image_service": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "Base URI of the IIIF Image API service (v2 or v3) for tiled deep zoom and region cropping, or null if unavailable."
+        },
+        "fallback_image_url": {
+          "type": ["string", "null"],
+          "minLength": 1,
+          "description": "Fallback direct image URL or relative asset path (for open-license mirrors or offline demos), or null when image is restricted to IIIF viewing."
+        },
+        "image_width": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Full pixel width of the referenced canvas/image used to normalize coordinates."
+        },
+        "image_height": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Full pixel height of the referenced canvas/image used to normalize coordinates."
+        },
+        "sha256": {
+          "type": ["string", "null"],
+          "pattern": "^[a-fA-F0-9]{64}$",
+          "description": "Optional SHA-256 hex digest of the canonical raster file for exact pixel provenance verification."
+        },
+        "copyright_note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Explicit copyright and standoff compliance statement clarifying image rights vs. open alignment coordinates."
+        },
+        "lines": {
+          "type": "array",
+          "description": "Optional detected text lines for layout debugging and UI guides.",
+          "items": {
+            "$ref": "#/$defs/LayoutRegion"
+          }
+        },
+        "columns": {
+          "type": "array",
+          "description": "Optional detected column boundaries for multi-column manuscripts.",
+          "items": {
+            "$ref": "#/$defs/LayoutRegion"
+          }
+        }
+      }
+    },
+    "LayoutRegion": {
+      "type": "object",
+      "description": "Optional line or column geometry helper on the surface.",
+      "required": ["index", "bbox"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "column_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "$ref": "#/$defs/BBox"
+        },
+        "polygon": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/Point2D"
+          }
+        },
+        "baseline": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/Point2D"
+          }
+        }
+      }
+    },
+    "Region": {
+      "type": "object",
+      "description": "Single spatial region (polygon + bounding box) of a word token on the surface. Multiple regions represent words split across line or column breaks.",
+      "required": [
+        "coord_space",
+        "polygon",
+        "bbox",
+        "line_index",
+        "column_index"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "coord_space": {
+          "type": "string",
+          "const": "normalized_0_1",
+          "description": "Coordinate reference space. Must be 'normalized_0_1' (resolution-independent [0, 1] x [0, 1] with origin at top-left)."
+        },
+        "polygon": {
+          "type": "array",
+          "minItems": 3,
+          "description": "Ordered vertices [[x, y], ...] forming a closed polygon around the ink in normalized [0, 1] coordinates.",
+          "items": {
+            "$ref": "#/$defs/Point2D"
+          }
+        },
+        "bbox": {
+          "$ref": "#/$defs/BBox"
+        },
+        "line_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "0-based line index within the column (top-to-bottom)."
+        },
+        "column_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "0-based column index on the surface (in witness reading order)."
+        },
+        "part_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional 0-based order index for multi-part (line-wrapped) words."
+        },
+        "surface_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional surface_id referencing an entry in `surfaces[]` (or `surface.surface_id`) for multi-folio book documents. Defaults to root `surface.surface_id` when omitted."
+        }
+      }
+    },
+    "ProvenanceExperts": {
+      "type": "object",
+      "description": "Optional telemetry from the 4-Expert Mixture-of-Experts (MoE) Consensus Gate (v1.1.0+).",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "layout_snr": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "description": "Expert 1 ink-contrast SNR / layout quality metric (0..100 or normalized 0..1)."
+        },
+        "aligner_score": {
+          "$ref": "#/$defs/UnitFloat",
+          "description": "Expert 2 forced-aligner confidence score in [0.0, 1.0]."
+        },
+        "aligner_method": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Expert 2 script-specialist alignment engine identifier."
+        },
+        "vlm_blind_text": {
+          "type": ["string", "null"],
+          "description": "Expert 3 blind diplomatic VLM reading for this token/strip, or null if not evaluated."
+        },
+        "vlm_edit_distance": {
+          "type": ["integer", "null"],
+          "minimum": 0,
+          "description": "Normalized diplomatic character edit distance between Expert 2 alignment and Expert 3 blind VLM reading, or null."
+        },
+        "vlm_damage_flag": {
+          "type": "boolean",
+          "description": "True if Expert 3 flagged physical parchment stain, damage, bleed-through, or marginalia on this region."
+        },
+        "judge_verdict": {
+          "type": ["string", "null"],
+          "enum": [
+            "clean_match",
+            "boundary_shift",
+            "orthographic",
+            "nomen_sacrum",
+            "variant_or_omission",
+            "stain_uncertain",
+            "marginalia_insertion",
+            null
+          ],
+          "description": "Expert 4 guided anomaly judge classification when Consensus Gate escalates a disagreement, or null."
+        },
+        "judge_rationale": {
+          "type": ["string", "null"],
+          "description": "Expert 4 concise paleographic rationale for the verdict, or null."
+        },
+        "consensus_tier": {
+          "type": "string",
+          "enum": [
+            "tier1_consensus",
+            "tier2_anomaly",
+            "tier3_philological"
+          ],
+          "description": "Consensus Gate routing tier: tier1_consensus (auto-accepted), tier2_anomaly (boundary/stain check), or tier3_philological (variant/omission/marginalia)."
+        }
+      }
+    },
+    "BatchMetrics": {
+      "type": "object",
+      "description": "Optional per-book or multi-folio MoE batch pipeline telemetry (v1.1.0+).",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "folios_processed": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of manuscript folios processed in the batch."
+        },
+        "strips_evaluated": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of column/line image strips evaluated by the blind VLM expert."
+        },
+        "total_words": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total aligned word tokens emitted across the document."
+        },
+        "moe_consensus_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Count of tokens promoted automatically to status 'moe_consensus'."
+        },
+        "needs_review_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Count of tokens routed to the Exception Queue ('needs_review')."
+        },
+        "consensus_rate": {
+          "$ref": "#/$defs/UnitFloat",
+          "description": "Fraction of evaluated words achieving MoE consensus in [0.0, 1.0]."
+        },
+        "gemini_model": {
+          "type": ["string", "null"],
+          "description": "Gemini model identifier used by Experts 3 & 4, or null."
+        },
+        "gemini_input_tokens": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total measured Gemini input tokens across the batch."
+        },
+        "gemini_output_tokens": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Total measured Gemini output tokens across the batch."
+        },
+        "estimated_batch_cost_usd": {
+          "type": "number",
+          "minimum": 0.0,
+          "description": "Estimated Gemini Batch API cost in USD (50% batch discount)."
+        },
+        "elapsed_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "description": "Measured wall-clock runtime in seconds."
+        }
+      }
+    },
+    "Provenance": {
+      "type": "object",
+      "description": "Audit trail of how this word alignment was created, scored, and verified.",
+      "required": [
+        "method",
+        "confidence",
+        "status",
+        "updated_at"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": [
+            "kraken_ctc_forced_align",
+            "projection_forced_align",
+            "moe_consensus_v1",
+            "hybrid_ctc_vlm_batch",
+            "human_verified",
+            "manual"
+          ],
+          "description": "Alignment generation or verification method."
+        },
+        "confidence": {
+          "$ref": "#/$defs/UnitFloat",
+          "description": "Confidence score in [0.0, 1.0]. Human-verified alignments typically use 1.0."
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "auto_aligned",
+            "moe_consensus",
+            "needs_review",
+            "human_verified",
+            "flagged_unmatchable",
+            "approximate"
+          ],
+          "description": "Current verification lifecycle status in the community review flywheel."
+        },
+        "flag_reason": {
+          "type": ["string", "null"],
+          "enum": [
+            "lacuna",
+            "damage",
+            "variant_omission",
+            "unclear_ink",
+            "other",
+            null
+          ],
+          "description": "Optional structured reason when status is 'flagged_unmatchable' or requires scholarly attention."
+        },
+        "reviewer": {
+          "type": ["string", "null"],
+          "description": "Optional identifier of the human reviewer (e.g. ORCID URI, GitHub handle, or pseudonym)."
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO-8601 UTC timestamp of the latest alignment or verification edit."
+        },
+        "notes": {
+          "type": ["string", "null"],
+          "description": "Optional reviewer or pipeline provenance notes."
+        },
+        "experts": {
+          "$ref": "#/$defs/ProvenanceExperts"
+        }
+      }
+    },
+    "WordAlignment": {
+      "type": "object",
+      "description": "Alignment linking a physical manuscript ink token (0..N spatial regions) to 0..N canonical Clear-Bible MACULA BCVWW word IDs.",
+      "required": [
+        "id",
+        "verse_ref",
+        "canonical_word_ids",
+        "diplomatic_text",
+        "normalized_text",
+        "relation",
+        "scribe_hand",
+        "regions",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Unique witness token ID within the document (recommended XML NCName style e.g. 'w_0001').",
+          "examples": ["w_0001", "sin_jhn_1_1_001"]
+        },
+        "sequence_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional explicit 0-based reading-order sequence index on the surface."
+        },
+        "surface_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional surface_id referencing an entry in `surfaces[]` (or `surface.surface_id`) for multi-folio book documents, especially useful for tokens with empty `regions[]`."
+        },
+        "verse_ref": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Canonical biblical verse reference in USFM ('GEN 1:1', 'JHN 1:1') or OSIS ('Gen.1.1', 'John.1.1') format.",
+          "examples": ["GEN 1:1", "JHN 1:1", "ISA 53:5"]
+        },
+        "canonical_word_ids": {
+          "type": "array",
+          "description": "Clear-Bible MACULA BCVWW word or morpheme IDs (e.g. 'o01001001001', 'o010010010011', 'n43001001001'). Supports 1-to-1, many-to-one (Hebrew prefix+stem morphemes), 1-to-many (shared across tokens), and 0-to-1 (witness additions/marginalia).",
+          "items": {
+            "type": "string",
+            "pattern": "^[on][0-9]{11,13}$"
+          }
+        },
+        "diplomatic_text": {
+          "type": "string",
+          "description": "Exact ink transcription as written on the manuscript, preserving scriptio continua breaks, nomina sacra with overline, ketiv orthography, or empty string for lacunae/omissions."
+        },
+        "normalized_text": {
+          "type": "string",
+          "description": "Standardized lexical/orthographic form (e.g. expanded nomen sacrum, accented Greek, pointed Hebrew)."
+        },
+        "lemma": {
+          "type": ["string", "null"],
+          "description": "Dictionary lemma / headword."
+        },
+        "gloss_en": {
+          "type": ["string", "null"],
+          "description": "Concise English gloss for reader-facing overlays."
+        },
+        "strongs": {
+          "type": ["string", "null"],
+          "description": "Strong's concordance number(s), e.g. 'H7225', 'G2316', or 'H9003+H7225'."
+        },
+        "morphology": {
+          "type": ["string", "null"],
+          "description": "Morphological tag (e.g. OSHM/ETCBC for Hebrew, Robinson/MACULA for Greek)."
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "variant",
+            "orthographic",
+            "nomen_sacrum",
+            "ketiv_qere",
+            "addition",
+            "omission",
+            "lacuna"
+          ],
+          "description": "Text-critical relationship between the manuscript ink and the canonical reference text."
+        },
+        "scribe_hand": {
+          "type": "string",
+          "enum": [
+            "original",
+            "corrector_1",
+            "corrector_2",
+            "marginalia",
+            "unknown"
+          ],
+          "description": "Paleographic hand responsible for this ink layer."
+        },
+        "regions": {
+          "type": "array",
+          "description": "Zero or more spatial regions on the surface. Empty for omissions, lacunae, or flagged_unmatchable tokens; 2+ regions for words wrapped across lines or columns.",
+          "items": {
+            "$ref": "#/$defs/Region"
+          }
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "notes": {
+          "type": ["string", "null"],
+          "description": "Optional textual or paleographic commentary (e.g. ketiv vs. qere details, erasure marks, nomen sacrum overline)."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Large raw downloads, model weights, caches, and oversized intermediate files
+data/models/
+data/*/cache/
+data/*/images/
+data/raw/
+data/*/gemini_batch_requests.jsonl
+data/**/debug_overlay_*.png
+data/debug_overlay_*.png
+data/full_bible_state.json
+
+# Generated single-file / intermediate web build artifacts (live Pages bundle is committed in docs/)
+app/dist/
+app/dist-pages/
+app/studio_data.js
+site/dist/
+site/dist-pages/
+
+# Test screenshots & temporary files
+tests/screenshots/
+*.tmp

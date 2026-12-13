@@ -1,0 +1,50 @@
+Scripture Pixels Standoff Alignment Data License & Attribution Notice
+=====================================================================
+
+1. Standoff Alignment Data (`data/**/*.spix.json`, `data/**/exports/*`)
+----------------------------------------------------------------------
+Unless otherwise noted in a document's `"license"` field, all word-level
+standoff polygon coordinates, line/column bounding boxes, diplomatic
+transcriptions, and MoE consensus/verification metadata created by the
+Scripture Pixels project are dedicated to the public domain under:
+
+  CC0 1.0 Universal (CC0-1.0)
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+When a `.spix.json` document carries `"license": "CC-BY-4.0"` (or incorporates
+downstream scholarly annotations), attribution is requested under:
+
+  Creative Commons Attribution 4.0 International (CC-BY-4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+2. Canonical Linguistic Identifiers (Clear-Bible MACULA)
+------------------------------------------------------
+Canonical BCVWW word/morpheme identifiers (`canonical_word_ids`), lemmas,
+morphology codes, and English glosses are aligned with the Clear-Bible
+MACULA Hebrew and Greek datasets:
+
+  Clear-Bible / MACULA Hebrew & MACULA Greek
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Repository: https://github.com/Clear-Bible/macula-hebrew
+              https://github.com/Clear-Bible/macula-greek
+
+3. Manuscript Images & Institutional IIIF Surfaces (Copyright-Safe Standoff)
+----------------------------------------------------------------------------
+Scripture Pixels is a **standoff** alignment layer: `.spix.json` documents store
+normalized `[0.0, 1.0]` geometry and institutional IIIF Canvas / Image API
+references without asserting copyright over holding institutions' photography.
+
+- **Codex Vaticanus (Biblioteca Apostolica Vaticana, Vat.gr.1209 / GA 03):**
+  IIIF Manifest & Folio Scans served by Biblioteca Apostolica Vaticana
+  (DigiVatLib: https://digi.vatlib.it/view/MSS_Vat.gr.1209).
+  Copyright © Biblioteca Apostolica Vaticana. Low-resolution web previews
+  included for research/demonstration reference only; canonical archival scans
+  should be loaded via the official IIIF Image API URIs in `surface.iiif_canvas`.
+
+- **Leningrad Codex (National Library of Russia, Firkovich B 19a):**
+  Archival scan photographs sourced from public-domain / Wikimedia Commons
+  facsimile distributions (https://commons.wikimedia.org/wiki/Category:Leningrad_Codex).
+
+- **Papyrus 66 (Bodmer II, P.Bodmer II) & Codex Sinaiticus (BL Add MS 43725):**
+  Referenced in `spec/` and `research/` via institutional IIIF / catalog URIs
+  under each holding library's respective terms.

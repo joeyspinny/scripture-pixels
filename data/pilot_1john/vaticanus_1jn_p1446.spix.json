@@ -1,0 +1,7576 @@
+{
+  "schema_version": "1.1.0",
+  "document_id": "spix-vaticanus-p1446-1jn",
+  "license": "CC0-1.0",
+  "generated_at": "2026-12-13T22:42:30Z",
+  "generator": "scripture-pixels-moe-pipeline/1.1.0",
+  "witness": {
+    "witness_id": "codex_vaticanus_1john",
+    "name": "Codex Vaticanus — 1 John (Complete Book)",
+    "shelfmark": "Biblioteca Apostolica Vaticana, Vat.gr.1209 (GA 03 / B), pp. 1437–1442",
+    "tradition": "NT",
+    "language": "grc",
+    "script": "greek_majuscule",
+    "date_range": "c. 300–325 CE",
+    "holding_institution": "Biblioteca Apostolica Vaticana",
+    "license_note": "Official IIIF manifest and folio scans served by Biblioteca Apostolica Vaticana (DigiVatLib); standoff word-pixel alignment coordinates CC0-1.0.",
+    "reading_direction": "ltr",
+    "catalog_uri": "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+  },
+  "surface": {
+    "surface_id": "vaticanus-vat-gr-1209-p1446",
+    "folio": "p. 1442 (canvas p1446)",
+    "iiif_manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json",
+    "iiif_canvas": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/canvas/p1446",
+    "iiif_image_service": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1209/Vat.gr.1209_1446_pa_1442.jp2",
+    "fallback_image_url": "pilot_1john/images/vaticanus_p1446.jpg",
+    "image_width": 1600,
+    "image_height": 1715,
+    "sha256": "a7650f99b93bcf639299e3554e3a7b35dfbc553d4bf9083051c9e952fd2161e8",
+    "copyright_note": "Copyright © Biblioteca Apostolica Vaticana (IIIF canvas p1446). Standoff alignment coordinates are CC0-1.0 without claiming rights over the scan.",
+    "columns": [
+      {
+        "index": 0,
+        "bbox": [
+          0.155,
+          0.14985,
+          0.20688,
+          0.65015
+        ]
+      },
+      {
+        "index": 1,
+        "bbox": [
+          0.39937,
+          0.14985,
+          0.21188,
+          0.65015
+        ]
+      },
+      {
+        "index": 2,
+        "bbox": [
+          0.65625,
+          0.14985,
+          0.20938,
+          0.65015
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "index": 0,
+        "column_index": 0,
+        "bbox": [
+          0.16437,
+          0.14985,
+          0.19875,
+          0.01633
+        ]
+      },
+      {
+        "index": 1,
+        "column_index": 0,
+        "bbox": [
+          0.15625,
+          0.16676,
+          0.195,
+          0.01108
+        ]
+      },
+      {
+        "index": 2,
+        "column_index": 0,
+        "bbox": [
+          0.16375,
+          0.17784,
+          0.19937,
+          0.01283
+        ]
+      },
+      {
+        "index": 3,
+        "column_index": 0,
+        "bbox": [
+          0.16375,
+          0.19067,
+          0.195,
+          0.01458
+        ]
+      },
+      {
+        "index": 4,
+        "column_index": 0,
+        "bbox": [
+          0.16437,
+          0.20525,
+          0.19375,
+          0.01399
+        ]
+      },
+      {
+        "index": 5,
+        "column_index": 0,
+        "bbox": [
+          0.1625,
+          0.21924,
+          0.19625,
+          0.01574
+        ]
+      },
+      {
+        "index": 6,
+        "column_index": 0,
+        "bbox": [
+          0.16375,
+          0.23499,
+          0.19062,
+          0.01341
+        ]
+      },
+      {
+        "index": 7,
+        "column_index": 0,
+        "bbox": [
+          0.15625,
+          0.24956,
+          0.20688,
+          0.01691
+        ]
+      },
+      {
+        "index": 8,
+        "column_index": 0,
+        "bbox": [
+          0.16312,
+          0.26764,
+          0.18563,
+          0.01458
+        ]
+      },
+      {
+        "index": 9,
+        "column_index": 0,
+        "bbox": [
+          0.15563,
+          0.28222,
+          0.2075,
+          0.00875
+        ]
+      },
+      {
+        "index": 10,
+        "column_index": 0,
+        "bbox": [
+          0.16375,
+          0.29096,
+          0.19625,
+          0.01983
+        ]
+      },
+      {
+        "index": 11,
+        "column_index": 0,
+        "bbox": [
+          0.16062,
+          0.31079,
+          0.19187,
+          0.01458
+        ]
+      },
+      {
+        "index": 12,
+        "column_index": 0,
+        "bbox": [
+          0.16,
+          0.32536,
+          0.1925,
+          0.01399
+        ]
+      },
+      {
+        "index": 13,
+        "column_index": 0,
+        "bbox": [
+          0.16,
+          0.33936,
+          0.20062,
+          0.01516
+        ]
+      },
+      {
+        "index": 14,
+        "column_index": 0,
+        "bbox": [
+          0.16,
+          0.35452,
+          0.19687,
+          0.00991
+        ]
+      },
+      {
+        "index": 15,
+        "column_index": 0,
+        "bbox": [
+          0.15375,
+          0.36501,
+          0.2,
+          0.01866
+        ]
+      },
+      {
+        "index": 16,
+        "column_index": 0,
+        "bbox": [
+          0.1575,
+          0.38367,
+          0.19312,
+          0.01283
+        ]
+      },
+      {
+        "index": 17,
+        "column_index": 0,
+        "bbox": [
+          0.15375,
+          0.3965,
+          0.19937,
+          0.01633
+        ]
+      },
+      {
+        "index": 18,
+        "column_index": 0,
+        "bbox": [
+          0.15937,
+          0.41283,
+          0.1925,
+          0.00991
+        ]
+      },
+      {
+        "index": 19,
+        "column_index": 0,
+        "bbox": [
+          0.1575,
+          0.42274,
+          0.1975,
+          0.01341
+        ]
+      },
+      {
+        "index": 20,
+        "column_index": 0,
+        "bbox": [
+          0.15875,
+          0.4379,
+          0.19437,
+          0.01341
+        ]
+      },
+      {
+        "index": 21,
+        "column_index": 0,
+        "bbox": [
+          0.15687,
+          0.45131,
+          0.2,
+          0.01924
+        ]
+      },
+      {
+        "index": 22,
+        "column_index": 0,
+        "bbox": [
+          0.15438,
+          0.47055,
+          0.19062,
+          0.01283
+        ]
+      },
+      {
+        "index": 23,
+        "column_index": 0,
+        "bbox": [
+          0.15375,
+          0.48338,
+          0.2025,
+          0.00933
+        ]
+      },
+      {
+        "index": 24,
+        "column_index": 0,
+        "bbox": [
+          0.155,
+          0.49271,
+          0.19437,
+          0.01458
+        ]
+      },
+      {
+        "index": 25,
+        "column_index": 0,
+        "bbox": [
+          0.15375,
+          0.50729,
+          0.1925,
+          0.02041
+        ]
+      },
+      {
+        "index": 26,
+        "column_index": 0,
+        "bbox": [
+          0.15937,
+          0.5277,
+          0.20375,
+          0.01166
+        ]
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "vat_1jn_2038",
+      "sequence_index": 2037,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016021"
+      ],
+      "diplomatic_text": "ΘΑΝΑΤΟΝ",
+      "normalized_text": "θάνατον",
+      "lemma": "θάνατος",
+      "gloss_en": "death",
+      "strongs": "G2288",
+      "morphology": "N-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.16312,
+              0.14948
+            ],
+            [
+              0.2625,
+              0.14907
+            ],
+            [
+              0.2625,
+              0.16656
+            ],
+            [
+              0.16312,
+              0.16697
+            ]
+          ],
+          "bbox": [
+            0.16312,
+            0.14907,
+            0.09938,
+            0.0179
+          ],
+          "line_index": 0,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.959,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.833,
+          "aligner_score": 0.917,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΑΝΑΤΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2039",
+      "sequence_index": 2038,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016022"
+      ],
+      "diplomatic_text": "ΕΣΤΙΝ",
+      "normalized_text": "ἔστιν",
+      "lemma": "εἰμί",
+      "gloss_en": "There is",
+      "strongs": "G2076",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26562,
+              0.14985
+            ],
+            [
+              0.32438,
+              0.14985
+            ],
+            [
+              0.32438,
+              0.16093
+            ],
+            [
+              0.26562,
+              0.16093
+            ]
+          ],
+          "bbox": [
+            0.26562,
+            0.14985,
+            0.05876,
+            0.01108
+          ],
+          "line_index": 0,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΤΙΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2040",
+      "sequence_index": 2039,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016023"
+      ],
+      "diplomatic_text": "ΑΜΑΡΤΙΑ",
+      "normalized_text": "ἁμαρτία",
+      "lemma": "ἁμαρτία",
+      "gloss_en": "a sin",
+      "strongs": "G0266",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.325,
+              0.14869
+            ],
+            [
+              0.3625,
+              0.14869
+            ],
+            [
+              0.3625,
+              0.16735
+            ],
+            [
+              0.325,
+              0.16735
+            ]
+          ],
+          "bbox": [
+            0.325,
+            0.14869,
+            0.0375,
+            0.01866
+          ],
+          "line_index": 0,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.13812,
+              0.16687
+            ],
+            [
+              0.1875,
+              0.16666
+            ],
+            [
+              0.1875,
+              0.17716
+            ],
+            [
+              0.13812,
+              0.17736
+            ]
+          ],
+          "bbox": [
+            0.13812,
+            0.16666,
+            0.04938,
+            0.0107
+          ],
+          "line_index": 1,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.957,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.913,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΜΑΡΤΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2041",
+      "sequence_index": 2040,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016024"
+      ],
+      "diplomatic_text": "ΠΡΟΣ",
+      "normalized_text": "πρὸς",
+      "lemma": "πρός",
+      "gloss_en": "unto",
+      "strongs": "G4314",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19062,
+              0.16618
+            ],
+            [
+              0.23813,
+              0.16618
+            ],
+            [
+              0.23813,
+              0.17901
+            ],
+            [
+              0.19062,
+              0.17901
+            ]
+          ],
+          "bbox": [
+            0.19062,
+            0.16618,
+            0.04751,
+            0.01283
+          ],
+          "line_index": 1,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.9,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.72,
+          "aligner_score": 0.9,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΡΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2042",
+      "sequence_index": 2041,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016025"
+      ],
+      "diplomatic_text": "ΘΑΝΑΤΟΝ",
+      "normalized_text": "θάνατον",
+      "lemma": "θάνατος",
+      "gloss_en": "death",
+      "strongs": "G2288",
+      "morphology": "N-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.23813,
+              0.16601
+            ],
+            [
+              0.32688,
+              0.16519
+            ],
+            [
+              0.32688,
+              0.1786
+            ],
+            [
+              0.23813,
+              0.17942
+            ]
+          ],
+          "bbox": [
+            0.23813,
+            0.16519,
+            0.08875,
+            0.01423
+          ],
+          "line_index": 1,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΑΝΑΤΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2043",
+      "sequence_index": 2042,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016026"
+      ],
+      "diplomatic_text": "ΟΥ",
+      "normalized_text": "οὐ",
+      "lemma": "οὐ",
+      "gloss_en": "not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.32812,
+              0.16519
+            ],
+            [
+              0.3525,
+              0.16601
+            ],
+            [
+              0.3525,
+              0.17942
+            ],
+            [
+              0.32812,
+              0.1786
+            ]
+          ],
+          "bbox": [
+            0.32812,
+            0.16519,
+            0.02438,
+            0.01423
+          ],
+          "line_index": 1,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.969,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.937,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2044",
+      "sequence_index": 2043,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016027"
+      ],
+      "diplomatic_text": "ΠΕΡΙ",
+      "normalized_text": "περὶ",
+      "lemma": "περί",
+      "gloss_en": "concerning",
+      "strongs": "G4012",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1625,
+              0.17719
+            ],
+            [
+              0.20688,
+              0.17617
+            ],
+            [
+              0.20688,
+              0.19133
+            ],
+            [
+              0.1625,
+              0.19235
+            ]
+          ],
+          "bbox": [
+            0.1625,
+            0.17617,
+            0.04438,
+            0.01618
+          ],
+          "line_index": 2,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.891,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.697,
+          "aligner_score": 0.904,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΕΡΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2045",
+      "sequence_index": 2044,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016028"
+      ],
+      "diplomatic_text": "ΕΚΕΙΝΗΣ",
+      "normalized_text": "ἐκείνης",
+      "lemma": "ἐκεῖνος",
+      "gloss_en": "that",
+      "strongs": "G1565",
+      "morphology": "D-GSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.20438,
+              0.17688
+            ],
+            [
+              0.28875,
+              0.17647
+            ],
+            [
+              0.28875,
+              0.19047
+            ],
+            [
+              0.20438,
+              0.19087
+            ]
+          ],
+          "bbox": [
+            0.20438,
+            0.17647,
+            0.08437,
+            0.0144
+          ],
+          "line_index": 2,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.976,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.953,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΚΕΙΝΗΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2046",
+      "sequence_index": 2045,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016029"
+      ],
+      "diplomatic_text": "ΛΕΓΩ",
+      "normalized_text": "λέγω",
+      "lemma": "λέγω",
+      "gloss_en": "do I say",
+      "strongs": "G3004",
+      "morphology": "V-PAI-1S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.28937,
+              0.17688
+            ],
+            [
+              0.34313,
+              0.17647
+            ],
+            [
+              0.34313,
+              0.18988
+            ],
+            [
+              0.28937,
+              0.19029
+            ]
+          ],
+          "bbox": [
+            0.28937,
+            0.17647,
+            0.05376,
+            0.01382
+          ],
+          "line_index": 2,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.969,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΛΕΓΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2047",
+      "sequence_index": 2046,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016030"
+      ],
+      "diplomatic_text": "ΙΝΑ",
+      "normalized_text": "ἵνα",
+      "lemma": "ἵνα",
+      "gloss_en": "that",
+      "strongs": "G2443",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.34063,
+              0.17617
+            ],
+            [
+              0.36438,
+              0.17719
+            ],
+            [
+              0.36438,
+              0.18943
+            ],
+            [
+              0.34063,
+              0.18841
+            ]
+          ],
+          "bbox": [
+            0.34063,
+            0.17617,
+            0.02375,
+            0.01326
+          ],
+          "line_index": 2,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.962,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.923,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΙΝΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2048",
+      "sequence_index": 2047,
+      "verse_ref": "1JN 5:16",
+      "canonical_word_ids": [
+        "n62005016031"
+      ],
+      "diplomatic_text": "ΕΡΩΤΗΣΗ",
+      "normalized_text": "ἐρωτήσῃ",
+      "lemma": "ἐρωτάω",
+      "gloss_en": "he should implore",
+      "strongs": "G2065",
+      "morphology": "V-AAS-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1625,
+              0.18971
+            ],
+            [
+              0.26375,
+              0.1893
+            ],
+            [
+              0.26375,
+              0.20621
+            ],
+            [
+              0.1625,
+              0.20662
+            ]
+          ],
+          "bbox": [
+            0.1625,
+            0.1893,
+            0.10125,
+            0.01732
+          ],
+          "line_index": 3,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.974,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.949,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΡΩΤΗΣΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2049",
+      "sequence_index": 2048,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017001"
+      ],
+      "diplomatic_text": "ΠΑΣΑ",
+      "normalized_text": "πᾶσα",
+      "lemma": "πᾶς",
+      "gloss_en": "All",
+      "strongs": "G3956",
+      "morphology": "A-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.265,
+              0.19047
+            ],
+            [
+              0.31375,
+              0.19087
+            ],
+            [
+              0.31375,
+              0.20545
+            ],
+            [
+              0.265,
+              0.20504
+            ]
+          ],
+          "bbox": [
+            0.265,
+            0.19047,
+            0.04875,
+            0.01498
+          ],
+          "line_index": 3,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΑΣΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2050",
+      "sequence_index": 2049,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017002"
+      ],
+      "diplomatic_text": "ΑΔΙΚΙΑ",
+      "normalized_text": "ἀδικία",
+      "lemma": "ἀδικία",
+      "gloss_en": "unrighteousness",
+      "strongs": "G0093",
+      "morphology": "N-NSF",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.31375,
+              0.19029
+            ],
+            [
+              0.36,
+              0.18988
+            ],
+            [
+              0.36,
+              0.20446
+            ],
+            [
+              0.31375,
+              0.20487
+            ]
+          ],
+          "bbox": [
+            0.31375,
+            0.18988,
+            0.04625,
+            0.01499
+          ],
+          "line_index": 3,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.756,
+        "status": "needs_review",
+        "flag_reason": "unclear_ink",
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.919,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΔΙΚΙ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "The manuscript clearly reads ΑΔΙΚΙ at the end of the line, which is a common orthographic variant or scribal abbreviation for ΑΔΙΚΙΑ, likely omitting the final alpha due to line-end constraints or standard scribal practice.",
+          "consensus_tier": "tier3_philological"
+        }
+      },
+      "notes": "Observed Vaticanus ink: ΑΔΙΚΙ (vs. ΑΔΙΚΙΑ)"
+    },
+    {
+      "id": "vat_1jn_2051",
+      "sequence_index": 2050,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017003"
+      ],
+      "diplomatic_text": "ΑΜΑΡΤΙΑ",
+      "normalized_text": "ἁμαρτία",
+      "lemma": "ἁμαρτία",
+      "gloss_en": "sin",
+      "strongs": "G0266",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.16312,
+              0.20449
+            ],
+            [
+              0.26,
+              0.20367
+            ],
+            [
+              0.26,
+              0.22
+            ],
+            [
+              0.16312,
+              0.22082
+            ]
+          ],
+          "bbox": [
+            0.16312,
+            0.20367,
+            0.09688,
+            0.01715
+          ],
+          "line_index": 4,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.955,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΜΑΡΤΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2052",
+      "sequence_index": 2051,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017004"
+      ],
+      "diplomatic_text": "ΕΣΤΙΝ",
+      "normalized_text": "ἐστίν",
+      "lemma": "εἰμί",
+      "gloss_en": "is",
+      "strongs": "G2076",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25938,
+              0.20487
+            ],
+            [
+              0.31938,
+              0.20446
+            ],
+            [
+              0.31938,
+              0.2202
+            ],
+            [
+              0.25938,
+              0.22061
+            ]
+          ],
+          "bbox": [
+            0.25938,
+            0.20446,
+            0.06,
+            0.01615
+          ],
+          "line_index": 4,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.968,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.907,
+          "aligner_score": 0.936,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΤΙΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2053",
+      "sequence_index": 2052,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017005"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.3225,
+              0.20487
+            ],
+            [
+              0.35187,
+              0.20446
+            ],
+            [
+              0.35187,
+              0.21904
+            ],
+            [
+              0.3225,
+              0.21945
+            ]
+          ],
+          "bbox": [
+            0.3225,
+            0.20446,
+            0.02937,
+            0.01499
+          ],
+          "line_index": 4,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.966,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.931,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2054",
+      "sequence_index": 2053,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017006"
+      ],
+      "diplomatic_text": "ΕΣΤΙΝ",
+      "normalized_text": "ἔστιν",
+      "lemma": "εἰμί",
+      "gloss_en": "there is",
+      "strongs": "G2076",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.35125,
+              0.20634
+            ],
+            [
+              0.35938,
+              0.20532
+            ],
+            [
+              0.35938,
+              0.21698
+            ],
+            [
+              0.35125,
+              0.218
+            ]
+          ],
+          "bbox": [
+            0.35125,
+            0.20532,
+            0.00813,
+            0.01268
+          ],
+          "line_index": 4,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.16125,
+              0.21767
+            ],
+            [
+              0.20938,
+              0.21848
+            ],
+            [
+              0.20938,
+              0.23656
+            ],
+            [
+              0.16125,
+              0.23574
+            ]
+          ],
+          "bbox": [
+            0.16125,
+            0.21767,
+            0.04813,
+            0.01889
+          ],
+          "line_index": 5,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.964,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.927,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΤΙΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2055",
+      "sequence_index": 2054,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017007"
+      ],
+      "diplomatic_text": "ΑΜΑΡΤΙΑ",
+      "normalized_text": "ἁμαρτία",
+      "lemma": "ἁμαρτία",
+      "gloss_en": "sin",
+      "strongs": "G0266",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.21063,
+              0.21828
+            ],
+            [
+              0.295,
+              0.21787
+            ],
+            [
+              0.295,
+              0.23595
+            ],
+            [
+              0.21063,
+              0.23636
+            ]
+          ],
+          "bbox": [
+            0.21063,
+            0.21787,
+            0.08437,
+            0.01849
+          ],
+          "line_index": 5,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.98,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.961,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΜΑΡΤΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2056",
+      "sequence_index": 2055,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017008"
+      ],
+      "diplomatic_text": "ΟΥ",
+      "normalized_text": "οὐ",
+      "lemma": "οὐ",
+      "gloss_en": "not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.29563,
+              0.21873
+            ],
+            [
+              0.32812,
+              0.21975
+            ],
+            [
+              0.32812,
+              0.23666
+            ],
+            [
+              0.29563,
+              0.23564
+            ]
+          ],
+          "bbox": [
+            0.29563,
+            0.21873,
+            0.03249,
+            0.01793
+          ],
+          "line_index": 5,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.973,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.946,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2057",
+      "sequence_index": 2056,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017009"
+      ],
+      "diplomatic_text": "ΠΡΟΣ",
+      "normalized_text": "πρὸς",
+      "lemma": "πρός",
+      "gloss_en": "unto",
+      "strongs": "G4314",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.32562,
+              0.22003
+            ],
+            [
+              0.36,
+              0.21962
+            ],
+            [
+              0.36,
+              0.23595
+            ],
+            [
+              0.32562,
+              0.23636
+            ]
+          ],
+          "bbox": [
+            0.32562,
+            0.21962,
+            0.03438,
+            0.01674
+          ],
+          "line_index": 5,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.954,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.908,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΡΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2058",
+      "sequence_index": 2057,
+      "verse_ref": "1JN 5:17",
+      "canonical_word_ids": [
+        "n62005017010"
+      ],
+      "diplomatic_text": "ΘΑΝΑΤΟΝ",
+      "normalized_text": "θάνατον",
+      "lemma": "θάνατος",
+      "gloss_en": "death",
+      "strongs": "G2288",
+      "morphology": "N-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1625,
+              0.23433
+            ],
+            [
+              0.26125,
+              0.23331
+            ],
+            [
+              0.26125,
+              0.24905
+            ],
+            [
+              0.1625,
+              0.25007
+            ]
+          ],
+          "bbox": [
+            0.1625,
+            0.23331,
+            0.09875,
+            0.01676
+          ],
+          "line_index": 6,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.98,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΑΝΑΤΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2059",
+      "sequence_index": 2058,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018001"
+      ],
+      "diplomatic_text": "ΟΙΔΑΜΕΝ",
+      "normalized_text": "Οἴδαμεν",
+      "lemma": "οἶδα",
+      "gloss_en": "We know",
+      "strongs": "G1492",
+      "morphology": "V-RAI-1P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26188,
+              0.23382
+            ],
+            [
+              0.34625,
+              0.23382
+            ],
+            [
+              0.34625,
+              0.2484
+            ],
+            [
+              0.26188,
+              0.2484
+            ]
+          ],
+          "bbox": [
+            0.26188,
+            0.23382,
+            0.08437,
+            0.01458
+          ],
+          "line_index": 6,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΙΔΑΜΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2060",
+      "sequence_index": 2059,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018002"
+      ],
+      "diplomatic_text": "ΟΤΙ",
+      "normalized_text": "ὅτι",
+      "lemma": "ὅτι",
+      "gloss_en": "that",
+      "strongs": "G3754",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.34563,
+              0.23539
+            ],
+            [
+              0.35563,
+              0.23458
+            ],
+            [
+              0.35563,
+              0.24682
+            ],
+            [
+              0.34563,
+              0.24764
+            ]
+          ],
+          "bbox": [
+            0.34563,
+            0.23458,
+            0.01,
+            0.01306
+          ],
+          "line_index": 6,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.155,
+              0.25313
+            ],
+            [
+              0.17875,
+              0.25415
+            ],
+            [
+              0.17875,
+              0.26815
+            ],
+            [
+              0.155,
+              0.26713
+            ]
+          ],
+          "bbox": [
+            0.155,
+            0.25313,
+            0.02375,
+            0.01502
+          ],
+          "line_index": 7,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.961,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.921,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΤΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2061",
+      "sequence_index": 2060,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018003"
+      ],
+      "diplomatic_text": "ΠΑΣ",
+      "normalized_text": "πᾶς",
+      "lemma": "πᾶς",
+      "gloss_en": "everyone",
+      "strongs": "G3956",
+      "morphology": "A-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.18188,
+              0.24878
+            ],
+            [
+              0.21937,
+              0.24918
+            ],
+            [
+              0.21937,
+              0.26784
+            ],
+            [
+              0.18188,
+              0.26743
+            ]
+          ],
+          "bbox": [
+            0.18188,
+            0.24878,
+            0.03749,
+            0.01906
+          ],
+          "line_index": 7,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.979,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.958,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΑΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2062",
+      "sequence_index": 2061,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018004"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.21937,
+              0.24891
+            ],
+            [
+              0.23187,
+              0.24789
+            ],
+            [
+              0.23187,
+              0.26188
+            ],
+            [
+              0.21937,
+              0.2629
+            ]
+          ],
+          "bbox": [
+            0.21937,
+            0.24789,
+            0.0125,
+            0.01501
+          ],
+          "line_index": 7,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.97,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.939,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2063",
+      "sequence_index": 2062,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018005"
+      ],
+      "diplomatic_text": "ΓΕΓΕΝΝΗΜΕΝΟΣ",
+      "normalized_text": "γεγεννημένος",
+      "lemma": "γεννάω",
+      "gloss_en": "having been born",
+      "strongs": "G1080",
+      "morphology": "V-REP-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.23375,
+              0.2486
+            ],
+            [
+              0.3625,
+              0.24819
+            ],
+            [
+              0.3625,
+              0.26743
+            ],
+            [
+              0.23375,
+              0.26784
+            ]
+          ],
+          "bbox": [
+            0.23375,
+            0.24819,
+            0.12875,
+            0.01965
+          ],
+          "line_index": 7,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.972,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.944,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΓΕΓΕΝΝΗΜΕΝΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2064",
+      "sequence_index": 2063,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018006"
+      ],
+      "diplomatic_text": "ΕΚ",
+      "normalized_text": "ἐκ",
+      "lemma": "ἐκ",
+      "gloss_en": "of",
+      "strongs": "G1537",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.16187,
+              0.26746
+            ],
+            [
+              0.19375,
+              0.26665
+            ],
+            [
+              0.19375,
+              0.28297
+            ],
+            [
+              0.16187,
+              0.28379
+            ]
+          ],
+          "bbox": [
+            0.16187,
+            0.26665,
+            0.03188,
+            0.01714
+          ],
+          "line_index": 8,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.969,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.937,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΚ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2065",
+      "sequence_index": 2064,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018007"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19125,
+              0.26695
+            ],
+            [
+              0.23,
+              0.26716
+            ],
+            [
+              0.23,
+              0.2829
+            ],
+            [
+              0.19125,
+              0.2827
+            ]
+          ],
+          "bbox": [
+            0.19125,
+            0.26695,
+            0.03875,
+            0.01595
+          ],
+          "line_index": 8,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2066",
+      "sequence_index": 2065,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018008"
+      ],
+      "diplomatic_text": "Θ̅Υ̅",
+      "normalized_text": "θεοῦ",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-GSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.23125,
+              0.26627
+            ],
+            [
+              0.25875,
+              0.26668
+            ],
+            [
+              0.25875,
+              0.28067
+            ],
+            [
+              0.23125,
+              0.28026
+            ]
+          ],
+          "bbox": [
+            0.23125,
+            0.26627,
+            0.0275,
+            0.0144
+          ],
+          "line_index": 8,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2067",
+      "sequence_index": 2066,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018009"
+      ],
+      "diplomatic_text": "ΟΥΧ",
+      "normalized_text": "οὐχ",
+      "lemma": "οὐ",
+      "gloss_en": "not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25812,
+              0.26571
+            ],
+            [
+              0.30062,
+              0.2649
+            ],
+            [
+              0.30062,
+              0.28239
+            ],
+            [
+              0.25812,
+              0.28321
+            ]
+          ],
+          "bbox": [
+            0.25812,
+            0.2649,
+            0.0425,
+            0.01831
+          ],
+          "line_index": 8,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΧ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2068",
+      "sequence_index": 2067,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018010"
+      ],
+      "diplomatic_text": "ΑΜΑΡΤΑΝΕΙ",
+      "normalized_text": "ἁμαρτάνει",
+      "lemma": "ἁμαρτάνω",
+      "gloss_en": "continues to sin",
+      "strongs": "G0264",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.30188,
+              0.26617
+            ],
+            [
+              0.35,
+              0.26678
+            ],
+            [
+              0.35,
+              0.28369
+            ],
+            [
+              0.30188,
+              0.28308
+            ]
+          ],
+          "bbox": [
+            0.30188,
+            0.26617,
+            0.04812,
+            0.01752
+          ],
+          "line_index": 8,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15438,
+              0.28105
+            ],
+            [
+              0.22312,
+              0.28105
+            ],
+            [
+              0.22312,
+              0.29213
+            ],
+            [
+              0.15438,
+              0.29213
+            ]
+          ],
+          "bbox": [
+            0.15438,
+            0.28105,
+            0.06874,
+            0.01108
+          ],
+          "line_index": 9,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.969,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.938,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΜΑΡΤΑΝΕΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2069",
+      "sequence_index": 2068,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018011"
+      ],
+      "diplomatic_text": "ΑΛΛ",
+      "normalized_text": "ἀλλ’",
+      "lemma": "ἀλλά",
+      "gloss_en": "but",
+      "strongs": "G0235",
+      "morphology": "CONJ",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.22062,
+              0.28105
+            ],
+            [
+              0.27063,
+              0.28105
+            ],
+            [
+              0.27063,
+              0.29213
+            ],
+            [
+              0.22062,
+              0.29213
+            ]
+          ],
+          "bbox": [
+            0.22062,
+            0.28105,
+            0.05001,
+            0.01108
+          ],
+          "line_index": 9,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.958,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.916,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΛΛ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2070",
+      "sequence_index": 2069,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018012"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the [One]",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.27125,
+              0.28163
+            ],
+            [
+              0.28313,
+              0.28163
+            ],
+            [
+              0.28313,
+              0.29155
+            ],
+            [
+              0.27125,
+              0.29155
+            ]
+          ],
+          "bbox": [
+            0.27125,
+            0.28163,
+            0.01188,
+            0.00992
+          ],
+          "line_index": 9,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.969,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΟ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows the article O preceding the phrase.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2071",
+      "sequence_index": 2070,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018013"
+      ],
+      "diplomatic_text": "ΓΕΝΝΗΘΕΙΣ",
+      "normalized_text": "γεννηθεὶς",
+      "lemma": "γεννάω",
+      "gloss_en": "having been begotten",
+      "strongs": "G1080",
+      "morphology": "V-APP-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.28437,
+              0.28105
+            ],
+            [
+              0.36438,
+              0.28105
+            ],
+            [
+              0.36438,
+              0.29213
+            ],
+            [
+              0.28437,
+              0.29213
+            ]
+          ],
+          "bbox": [
+            0.28437,
+            0.28105,
+            0.08001,
+            0.01108
+          ],
+          "line_index": 9,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.955,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.909,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΓΕΝΝΗΘΕΙΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2072",
+      "sequence_index": 2071,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018014"
+      ],
+      "diplomatic_text": "ΕΚ",
+      "normalized_text": "ἐκ",
+      "lemma": "ἐκ",
+      "gloss_en": "of",
+      "strongs": "G1537",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1625,
+              0.2898
+            ],
+            [
+              0.19312,
+              0.2898
+            ],
+            [
+              0.19312,
+              0.30729
+            ],
+            [
+              0.1625,
+              0.30729
+            ]
+          ],
+          "bbox": [
+            0.1625,
+            0.2898,
+            0.03062,
+            0.01749
+          ],
+          "line_index": 10,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.961,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.921,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΚ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible despite minor surface staining.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2073",
+      "sequence_index": 2072,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018015"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19062,
+              0.29271
+            ],
+            [
+              0.2275,
+              0.29271
+            ],
+            [
+              0.2275,
+              0.31195
+            ],
+            [
+              0.19062,
+              0.31195
+            ]
+          ],
+          "bbox": [
+            0.19062,
+            0.29271,
+            0.03688,
+            0.01924
+          ],
+          "line_index": 10,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible despite minor surface staining.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2074",
+      "sequence_index": 2073,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018016"
+      ],
+      "diplomatic_text": "Θ̅Υ̅",
+      "normalized_text": "θεοῦ",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-GSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.22812,
+              0.29031
+            ],
+            [
+              0.25438,
+              0.28929
+            ],
+            [
+              0.25438,
+              0.30911
+            ],
+            [
+              0.22812,
+              0.31013
+            ]
+          ],
+          "bbox": [
+            0.22812,
+            0.28929,
+            0.02626,
+            0.02084
+          ],
+          "line_index": 10,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.977,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.954,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "nomen_sacrum",
+          "judge_rationale": "Standard nomen sacrum contraction for Theou.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2075",
+      "sequence_index": 2074,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018017"
+      ],
+      "diplomatic_text": "ΤΗΡΕΙ",
+      "normalized_text": "τηρεῖ",
+      "lemma": "τηρέω",
+      "gloss_en": "protects",
+      "strongs": "G5083",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25375,
+              0.29278
+            ],
+            [
+              0.31125,
+              0.2938
+            ],
+            [
+              0.31125,
+              0.31246
+            ],
+            [
+              0.25375,
+              0.31144
+            ]
+          ],
+          "bbox": [
+            0.25375,
+            0.29278,
+            0.0575,
+            0.01968
+          ],
+          "line_index": 10,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.979,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.958,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΗΡΕΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2076",
+      "sequence_index": 2075,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018018"
+      ],
+      "diplomatic_text": "ΑΥΤΟΝ",
+      "normalized_text": "αὐτόν",
+      "lemma": "αὐτός",
+      "gloss_en": "him",
+      "strongs": "G0846",
+      "morphology": "P-ASM",
+      "relation": "variant",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.31188,
+              0.29117
+            ],
+            [
+              0.36125,
+              0.29076
+            ],
+            [
+              0.36125,
+              0.31175
+            ],
+            [
+              0.31188,
+              0.31216
+            ]
+          ],
+          "bbox": [
+            0.31188,
+            0.29076,
+            0.04937,
+            0.0214
+          ],
+          "line_index": 10,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.74,
+        "status": "needs_review",
+        "flag_reason": "variant_omission",
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.887,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": true,
+          "judge_verdict": "variant_or_omission",
+          "judge_rationale": "The manuscript lacks the final nu, reading AYTO instead of AYTON.",
+          "consensus_tier": "tier3_philological"
+        }
+      },
+      "notes": "The manuscript lacks the final nu, reading AYTO instead of AYTON."
+    },
+    {
+      "id": "vat_1jn_2077",
+      "sequence_index": 2076,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018019"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15937,
+              0.31058
+            ],
+            [
+              0.19125,
+              0.31099
+            ],
+            [
+              0.19125,
+              0.32207
+            ],
+            [
+              0.15937,
+              0.32166
+            ]
+          ],
+          "bbox": [
+            0.15937,
+            0.31058,
+            0.03188,
+            0.01149
+          ],
+          "line_index": 11,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.976,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.952,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2078",
+      "sequence_index": 2077,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018020"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19125,
+              0.31013
+            ],
+            [
+              0.20438,
+              0.30911
+            ],
+            [
+              0.20438,
+              0.32136
+            ],
+            [
+              0.19125,
+              0.32238
+            ]
+          ],
+          "bbox": [
+            0.19125,
+            0.30911,
+            0.01313,
+            0.01327
+          ],
+          "line_index": 11,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.952,
+          "aligner_score": 0.92,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2079",
+      "sequence_index": 2078,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018021"
+      ],
+      "diplomatic_text": "ΠΟΝΗΡΟΣ",
+      "normalized_text": "πονηρὸς",
+      "lemma": "πονηρός",
+      "gloss_en": "evil [one]",
+      "strongs": "G4190",
+      "morphology": "A-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.20625,
+              0.30962
+            ],
+            [
+              0.295,
+              0.30962
+            ],
+            [
+              0.295,
+              0.32653
+            ],
+            [
+              0.20625,
+              0.32653
+            ]
+          ],
+          "bbox": [
+            0.20625,
+            0.30962,
+            0.08875,
+            0.01691
+          ],
+          "line_index": 11,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΟΝΗΡΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2080",
+      "sequence_index": 2079,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018022"
+      ],
+      "diplomatic_text": "ΟΥΧ",
+      "normalized_text": "οὐχ",
+      "lemma": "οὐ",
+      "gloss_en": "not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.29625,
+              0.30962
+            ],
+            [
+              0.3375,
+              0.30962
+            ],
+            [
+              0.3375,
+              0.32653
+            ],
+            [
+              0.29625,
+              0.32653
+            ]
+          ],
+          "bbox": [
+            0.29625,
+            0.30962,
+            0.04125,
+            0.01691
+          ],
+          "line_index": 11,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.982,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.964,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΧ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2081",
+      "sequence_index": 2080,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018023"
+      ],
+      "diplomatic_text": "ΑΠΤΕΤΑΙ",
+      "normalized_text": "ἅπτεται",
+      "lemma": "ἅπτω",
+      "gloss_en": "does touch",
+      "strongs": "G0680",
+      "morphology": "V-PEI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.335,
+              0.31013
+            ],
+            [
+              0.35375,
+              0.30911
+            ],
+            [
+              0.35375,
+              0.31961
+            ],
+            [
+              0.335,
+              0.32063
+            ]
+          ],
+          "bbox": [
+            0.335,
+            0.30911,
+            0.01875,
+            0.01152
+          ],
+          "line_index": 11,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15875,
+              0.32496
+            ],
+            [
+              0.22937,
+              0.32577
+            ],
+            [
+              0.22937,
+              0.34093
+            ],
+            [
+              0.15875,
+              0.34012
+            ]
+          ],
+          "bbox": [
+            0.15875,
+            0.32496,
+            0.07062,
+            0.01597
+          ],
+          "line_index": 12,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.875,
+          "aligner_score": 0.919,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΠΤΕΤΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2082",
+      "sequence_index": 2081,
+      "verse_ref": "1JN 5:18",
+      "canonical_word_ids": [
+        "n62005018024"
+      ],
+      "diplomatic_text": "ΑΥΤΟΥ",
+      "normalized_text": "αὐτοῦ",
+      "lemma": "αὐτός",
+      "gloss_en": "him",
+      "strongs": "G0846",
+      "morphology": "P-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.23125,
+              0.3244
+            ],
+            [
+              0.2975,
+              0.32399
+            ],
+            [
+              0.2975,
+              0.34032
+            ],
+            [
+              0.23125,
+              0.34073
+            ]
+          ],
+          "bbox": [
+            0.23125,
+            0.32399,
+            0.06625,
+            0.01674
+          ],
+          "line_index": 12,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.983,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.966,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink is clearly visible.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2083",
+      "sequence_index": 2082,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019001"
+      ],
+      "diplomatic_text": "ΟΙΔΑΜΕΝ",
+      "normalized_text": "οἴδαμεν",
+      "lemma": "οἶδα",
+      "gloss_en": "We know",
+      "strongs": "G1492",
+      "morphology": "V-RAI-1P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.31,
+              0.32478
+            ],
+            [
+              0.35375,
+              0.32478
+            ],
+            [
+              0.35375,
+              0.34052
+            ],
+            [
+              0.31,
+              0.34052
+            ]
+          ],
+          "bbox": [
+            0.31,
+            0.32478,
+            0.04375,
+            0.01574
+          ],
+          "line_index": 12,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15875,
+              0.33819
+            ],
+            [
+              0.19937,
+              0.33819
+            ],
+            [
+              0.19937,
+              0.35569
+            ],
+            [
+              0.15875,
+              0.35569
+            ]
+          ],
+          "bbox": [
+            0.15875,
+            0.33819,
+            0.04062,
+            0.0175
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.956,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.815,
+          "aligner_score": 0.917,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΙΔΑΜΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The manuscript reads OIDA; the expected diplomatic OIDAMEN is not fully present in the ink.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2084",
+      "sequence_index": 2083,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019002"
+      ],
+      "diplomatic_text": "ΟΤΙ",
+      "normalized_text": "ὅτι",
+      "lemma": "ὅτι",
+      "gloss_en": "that",
+      "strongs": "G3754",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.2,
+              0.33799
+            ],
+            [
+              0.23438,
+              0.3384
+            ],
+            [
+              0.23438,
+              0.35472
+            ],
+            [
+              0.2,
+              0.35431
+            ]
+          ],
+          "bbox": [
+            0.2,
+            0.33799,
+            0.03438,
+            0.01673
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.97,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.939,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΤΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows ΟΤΙ at the start of the second line.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2085",
+      "sequence_index": 2084,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019003"
+      ],
+      "diplomatic_text": "ΕΚ",
+      "normalized_text": "ἐκ",
+      "lemma": "ἐκ",
+      "gloss_en": "of",
+      "strongs": "G1537",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.23563,
+              0.34035
+            ],
+            [
+              0.26562,
+              0.33953
+            ],
+            [
+              0.26562,
+              0.34945
+            ],
+            [
+              0.23563,
+              0.35026
+            ]
+          ],
+          "bbox": [
+            0.23563,
+            0.33953,
+            0.02999,
+            0.01073
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.97,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.939,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΚ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows ΕΚ following ΟΤΙ.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2086",
+      "sequence_index": 2085,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019004"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26312,
+              0.33895
+            ],
+            [
+              0.29938,
+              0.33977
+            ],
+            [
+              0.29938,
+              0.35609
+            ],
+            [
+              0.26312,
+              0.35528
+            ]
+          ],
+          "bbox": [
+            0.26312,
+            0.33895,
+            0.03626,
+            0.01714
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.955,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows ΤΟΥ following ΕΚ.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2087",
+      "sequence_index": 2086,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019005"
+      ],
+      "diplomatic_text": "Θ̅Υ̅",
+      "normalized_text": "θεοῦ",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-GSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.29938,
+              0.33829
+            ],
+            [
+              0.32688,
+              0.33809
+            ],
+            [
+              0.32688,
+              0.355
+            ],
+            [
+              0.29938,
+              0.3552
+            ]
+          ],
+          "bbox": [
+            0.29938,
+            0.33809,
+            0.0275,
+            0.01711
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.92,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.752,
+          "aligner_score": 0.908,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "nomen_sacrum",
+          "judge_rationale": "The ink shows the nomen sacrum ΘΥ with a horizontal stroke above.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2088",
+      "sequence_index": 2087,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019006"
+      ],
+      "diplomatic_text": "ΕΣΜΕΝ",
+      "normalized_text": "ἐσμεν",
+      "lemma": "εἰμί",
+      "gloss_en": "we are",
+      "strongs": "G2070",
+      "morphology": "V-PAI-1P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.32438,
+              0.3386
+            ],
+            [
+              0.36188,
+              0.33778
+            ],
+            [
+              0.36188,
+              0.35411
+            ],
+            [
+              0.32438,
+              0.35493
+            ]
+          ],
+          "bbox": [
+            0.32438,
+            0.33778,
+            0.0375,
+            0.01715
+          ],
+          "line_index": 13,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.719,
+        "status": "needs_review",
+        "flag_reason": "damage",
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.772,
+          "aligner_score": 0.821,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΜΕ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": true,
+          "judge_verdict": "boundary_shift",
+          "judge_rationale": "The manuscript reads ΕΣΜΕ, but the final nu is present in the ink, suggesting a boundary shift or minor reading error in the blind text.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "The manuscript reads ΕΣΜΕ, but the final nu is present in the ink, suggesting a boundary shift or minor reading error in the blind text."
+    },
+    {
+      "id": "vat_1jn_2089",
+      "sequence_index": 2088,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019007"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15875,
+              0.35356
+            ],
+            [
+              0.18937,
+              0.35315
+            ],
+            [
+              0.18937,
+              0.36539
+            ],
+            [
+              0.15875,
+              0.3658
+            ]
+          ],
+          "bbox": [
+            0.15875,
+            0.35315,
+            0.03062,
+            0.01265
+          ],
+          "line_index": 14,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.982,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.965,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2090",
+      "sequence_index": 2089,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019008"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19125,
+              0.3552
+            ],
+            [
+              0.20625,
+              0.355
+            ],
+            [
+              0.20625,
+              0.36433
+            ],
+            [
+              0.19125,
+              0.36453
+            ]
+          ],
+          "bbox": [
+            0.19125,
+            0.355,
+            0.015,
+            0.00953
+          ],
+          "line_index": 14,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.983,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.966,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2091",
+      "sequence_index": 2090,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019009"
+      ],
+      "diplomatic_text": "ΚΟΣΜΟΣ",
+      "normalized_text": "κόσμος",
+      "lemma": "κόσμος",
+      "gloss_en": "world",
+      "strongs": "G2889",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.20438,
+              0.35373
+            ],
+            [
+              0.2825,
+              0.35414
+            ],
+            [
+              0.2825,
+              0.36464
+            ],
+            [
+              0.20438,
+              0.36423
+            ]
+          ],
+          "bbox": [
+            0.20438,
+            0.35373,
+            0.07812,
+            0.01091
+          ],
+          "line_index": 14,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΟΣΜΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2092",
+      "sequence_index": 2091,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019010"
+      ],
+      "diplomatic_text": "ΟΛΟΣ",
+      "normalized_text": "ὅλος",
+      "lemma": "ὅλος",
+      "gloss_en": "whole",
+      "strongs": "G3650",
+      "morphology": "A-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.2825,
+              0.35394
+            ],
+            [
+              0.33063,
+              0.35394
+            ],
+            [
+              0.33063,
+              0.36443
+            ],
+            [
+              0.2825,
+              0.36443
+            ]
+          ],
+          "bbox": [
+            0.2825,
+            0.35394,
+            0.04813,
+            0.01049
+          ],
+          "line_index": 14,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΛΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2093",
+      "sequence_index": 2092,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019011"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.33,
+              0.35394
+            ],
+            [
+              0.35813,
+              0.35394
+            ],
+            [
+              0.35813,
+              0.3656
+            ],
+            [
+              0.33,
+              0.3656
+            ]
+          ],
+          "bbox": [
+            0.33,
+            0.35394,
+            0.02813,
+            0.01166
+          ],
+          "line_index": 14,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.962,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.923,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2094",
+      "sequence_index": 2093,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019012"
+      ],
+      "diplomatic_text": "ΤΩ",
+      "normalized_text": "τῷ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1525,
+              0.36461
+            ],
+            [
+              0.18563,
+              0.36542
+            ],
+            [
+              0.18563,
+              0.38175
+            ],
+            [
+              0.1525,
+              0.38093
+            ]
+          ],
+          "bbox": [
+            0.1525,
+            0.36461,
+            0.03313,
+            0.01714
+          ],
+          "line_index": 15,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.964,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.955,
+          "aligner_score": 0.928,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2095",
+      "sequence_index": 2094,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019013"
+      ],
+      "diplomatic_text": "ΠΟΝΗΡΩ",
+      "normalized_text": "πονηρῷ",
+      "lemma": "πονηρός",
+      "gloss_en": "evil [one]",
+      "strongs": "G4190",
+      "morphology": "A-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.18688,
+              0.36385
+            ],
+            [
+              0.27125,
+              0.36385
+            ],
+            [
+              0.27125,
+              0.38484
+            ],
+            [
+              0.18688,
+              0.38484
+            ]
+          ],
+          "bbox": [
+            0.18688,
+            0.36385,
+            0.08437,
+            0.02099
+          ],
+          "line_index": 15,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΟΝΗΡΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2096",
+      "sequence_index": 2095,
+      "verse_ref": "1JN 5:19",
+      "canonical_word_ids": [
+        "n62005019014"
+      ],
+      "diplomatic_text": "ΚΕΙΤΑΙ",
+      "normalized_text": "κεῖται",
+      "lemma": "κεῖμαι",
+      "gloss_en": "lies",
+      "strongs": "G2749",
+      "morphology": "V-PNI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.27313,
+              0.36423
+            ],
+            [
+              0.34063,
+              0.36464
+            ],
+            [
+              0.34063,
+              0.38446
+            ],
+            [
+              0.27313,
+              0.38405
+            ]
+          ],
+          "bbox": [
+            0.27313,
+            0.36423,
+            0.0675,
+            0.02023
+          ],
+          "line_index": 15,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΕΙΤΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2097",
+      "sequence_index": 2096,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020001"
+      ],
+      "diplomatic_text": "ΟΙΔΑΜΕΝ",
+      "normalized_text": "οἴδαμεν",
+      "lemma": "οἶδα",
+      "gloss_en": "We know",
+      "strongs": "G1492",
+      "morphology": "V-RAI-1P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.33875,
+              0.36337
+            ],
+            [
+              0.355,
+              0.36316
+            ],
+            [
+              0.355,
+              0.37774
+            ],
+            [
+              0.33875,
+              0.37794
+            ]
+          ],
+          "bbox": [
+            0.33875,
+            0.36316,
+            0.01625,
+            0.01478
+          ],
+          "line_index": 15,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15625,
+              0.38408
+            ],
+            [
+              0.22375,
+              0.38327
+            ],
+            [
+              0.22375,
+              0.39609
+            ],
+            [
+              0.15625,
+              0.39691
+            ]
+          ],
+          "bbox": [
+            0.15625,
+            0.38327,
+            0.0675,
+            0.01364
+          ],
+          "line_index": 16,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.972,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.943,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΙΔΑΜΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows ΔΕ at the start of the fifth line.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2098",
+      "sequence_index": 2097,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020002"
+      ],
+      "diplomatic_text": "ΔΕ",
+      "normalized_text": "δὲ",
+      "lemma": "δέ",
+      "gloss_en": "now",
+      "strongs": "G1161",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.225,
+              0.38302
+            ],
+            [
+              0.25,
+              0.382
+            ],
+            [
+              0.25,
+              0.39716
+            ],
+            [
+              0.225,
+              0.39818
+            ]
+          ],
+          "bbox": [
+            0.225,
+            0.382,
+            0.025,
+            0.01618
+          ],
+          "line_index": 16,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.981,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.962,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΔΕ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2099",
+      "sequence_index": 2098,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020003"
+      ],
+      "diplomatic_text": "ΟΤΙ",
+      "normalized_text": "ὅτι",
+      "lemma": "ὅτι",
+      "gloss_en": "that",
+      "strongs": "G3754",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25188,
+              0.38347
+            ],
+            [
+              0.28563,
+              0.38388
+            ],
+            [
+              0.28563,
+              0.39437
+            ],
+            [
+              0.25188,
+              0.39397
+            ]
+          ],
+          "bbox": [
+            0.25188,
+            0.38347,
+            0.03375,
+            0.0109
+          ],
+          "line_index": 16,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.982,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.964,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΤΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": "The ink clearly shows ΟΤΙ following ΔΕ.",
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2100",
+      "sequence_index": 2099,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020004"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.28813,
+              0.3835
+            ],
+            [
+              0.3,
+              0.38268
+            ],
+            [
+              0.3,
+              0.39201
+            ],
+            [
+              0.28813,
+              0.39283
+            ]
+          ],
+          "bbox": [
+            0.28813,
+            0.38268,
+            0.01187,
+            0.01015
+          ],
+          "line_index": 16,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.969,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2101",
+      "sequence_index": 2100,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020005"
+      ],
+      "diplomatic_text": "ΥΙΟΣ",
+      "normalized_text": "υἱὸς",
+      "lemma": "υἱός",
+      "gloss_en": "Son",
+      "strongs": "G5207",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.3,
+              0.38319
+            ],
+            [
+              0.35187,
+              0.38299
+            ],
+            [
+              0.35187,
+              0.39757
+            ],
+            [
+              0.3,
+              0.39777
+            ]
+          ],
+          "bbox": [
+            0.3,
+            0.38299,
+            0.05187,
+            0.01478
+          ],
+          "line_index": 16,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.968,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΥΙΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2102",
+      "sequence_index": 2101,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020006"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.13875,
+              0.39483
+            ],
+            [
+              0.19375,
+              0.39585
+            ],
+            [
+              0.19375,
+              0.41217
+            ],
+            [
+              0.13875,
+              0.41115
+            ]
+          ],
+          "bbox": [
+            0.13875,
+            0.39483,
+            0.055,
+            0.01734
+          ],
+          "line_index": 17,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.955,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.901,
+          "aligner_score": 0.909,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2103",
+      "sequence_index": 2102,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020007"
+      ],
+      "diplomatic_text": "Θ̅Υ̅",
+      "normalized_text": "θεοῦ",
+      "lemma": "θεός",
+      "gloss_en": "of God",
+      "strongs": "G2316",
+      "morphology": "N-GSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19437,
+              0.39612
+            ],
+            [
+              0.22062,
+              0.39571
+            ],
+            [
+              0.22062,
+              0.41379
+            ],
+            [
+              0.19437,
+              0.4142
+            ]
+          ],
+          "bbox": [
+            0.19437,
+            0.39571,
+            0.02625,
+            0.01849
+          ],
+          "line_index": 17,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.969,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2104",
+      "sequence_index": 2103,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020008"
+      ],
+      "diplomatic_text": "ΗΚΕΙ",
+      "normalized_text": "ἥκει",
+      "lemma": "ἥκω",
+      "gloss_en": "is come",
+      "strongs": "G2240",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.2225,
+              0.39534
+            ],
+            [
+              0.26562,
+              0.39534
+            ],
+            [
+              0.26562,
+              0.41283
+            ],
+            [
+              0.2225,
+              0.41283
+            ]
+          ],
+          "bbox": [
+            0.2225,
+            0.39534,
+            0.04312,
+            0.01749
+          ],
+          "line_index": 17,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.967,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΚΕΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2105",
+      "sequence_index": 2104,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020009"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26937,
+              0.39643
+            ],
+            [
+              0.29938,
+              0.39541
+            ],
+            [
+              0.29938,
+              0.41348
+            ],
+            [
+              0.26937,
+              0.4145
+            ]
+          ],
+          "bbox": [
+            0.26937,
+            0.39541,
+            0.03001,
+            0.01909
+          ],
+          "line_index": 17,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.982,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.964,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2106",
+      "sequence_index": 2105,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020010"
+      ],
+      "diplomatic_text": "ΔΕΔΩΚΕΝ",
+      "normalized_text": "δέδωκεν",
+      "lemma": "δίδωμι",
+      "gloss_en": "has given",
+      "strongs": "G1325",
+      "morphology": "V-RAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.30062,
+              0.39534
+            ],
+            [
+              0.35437,
+              0.39534
+            ],
+            [
+              0.35437,
+              0.41399
+            ],
+            [
+              0.30062,
+              0.41399
+            ]
+          ],
+          "bbox": [
+            0.30062,
+            0.39534,
+            0.05375,
+            0.01865
+          ],
+          "line_index": 17,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15812,
+              0.41362
+            ],
+            [
+              0.19437,
+              0.41321
+            ],
+            [
+              0.19437,
+              0.4237
+            ],
+            [
+              0.15812,
+              0.42411
+            ]
+          ],
+          "bbox": [
+            0.15812,
+            0.41321,
+            0.03625,
+            0.0109
+          ],
+          "line_index": 18,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.976,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.953,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΔΕΔΩΚΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2107",
+      "sequence_index": 2106,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020011"
+      ],
+      "diplomatic_text": "ΗΜΙΝ",
+      "normalized_text": "ἡμῖν",
+      "lemma": "ἐγώ",
+      "gloss_en": "us",
+      "strongs": "G2254",
+      "morphology": "P-1DP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19687,
+              0.41146
+            ],
+            [
+              0.2475,
+              0.41187
+            ],
+            [
+              0.2475,
+              0.42353
+            ],
+            [
+              0.19687,
+              0.42312
+            ]
+          ],
+          "bbox": [
+            0.19687,
+            0.41146,
+            0.05063,
+            0.01207
+          ],
+          "line_index": 18,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.977,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.954,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΜΙΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2108",
+      "sequence_index": 2107,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020012"
+      ],
+      "diplomatic_text": "ΔΙΑΝΟΙΑΝ",
+      "normalized_text": "διάνοιαν",
+      "lemma": "διάνοια",
+      "gloss_en": "understanding",
+      "strongs": "G1271",
+      "morphology": "N-ASF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.24938,
+              0.41187
+            ],
+            [
+              0.34,
+              0.41146
+            ],
+            [
+              0.34,
+              0.42312
+            ],
+            [
+              0.24938,
+              0.42353
+            ]
+          ],
+          "bbox": [
+            0.24938,
+            0.41146,
+            0.09062,
+            0.01207
+          ],
+          "line_index": 18,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.977,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.954,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΔΙΑΝΟΙΑΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2109",
+      "sequence_index": 2108,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020013"
+      ],
+      "diplomatic_text": "ΙΝΑ",
+      "normalized_text": "ἵνα",
+      "lemma": "ἵνα",
+      "gloss_en": "so that",
+      "strongs": "G2443",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.34187,
+              0.41224
+            ],
+            [
+              0.35313,
+              0.41224
+            ],
+            [
+              0.35313,
+              0.42157
+            ],
+            [
+              0.34187,
+              0.42157
+            ]
+          ],
+          "bbox": [
+            0.34187,
+            0.41224,
+            0.01126,
+            0.00933
+          ],
+          "line_index": 18,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.13562,
+              0.42106
+            ],
+            [
+              0.18438,
+              0.42208
+            ],
+            [
+              0.18438,
+              0.43783
+            ],
+            [
+              0.13562,
+              0.43681
+            ]
+          ],
+          "bbox": [
+            0.13562,
+            0.42106,
+            0.04876,
+            0.01677
+          ],
+          "line_index": 19,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.951,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.897,
+          "aligner_score": 0.901,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΙΝΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2110",
+      "sequence_index": 2109,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020014"
+      ],
+      "diplomatic_text": "ΓΙΝΩΣΚΩΜΕΝ",
+      "normalized_text": "γινώσκωμεν",
+      "lemma": "γινώσκω",
+      "gloss_en": "we may know",
+      "strongs": "G1097",
+      "morphology": "V-PAI-1P",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.18625,
+              0.42236
+            ],
+            [
+              0.33563,
+              0.42195
+            ],
+            [
+              0.33563,
+              0.43653
+            ],
+            [
+              0.18625,
+              0.43694
+            ]
+          ],
+          "bbox": [
+            0.18625,
+            0.42195,
+            0.14938,
+            0.01499
+          ],
+          "line_index": 19,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.779,
+        "status": "needs_review",
+        "flag_reason": "unclear_ink",
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.965,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΓΕΙΝΩΣΚΟΜΕΝ",
+          "vlm_edit_distance": 2,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "The manuscript clearly reads ΓΕΙΝΩΣΚΟΜΕΝ, which is a common itacistic spelling variant for ΓΙΝΩΣΚΩΜΕΝ.",
+          "consensus_tier": "tier3_philological"
+        }
+      },
+      "notes": "Observed Vaticanus ink: ΓΕΙΝΩΣΚΟΜΕΝ (vs. ΓΙΝΩΣΚΩΜΕΝ)"
+    },
+    {
+      "id": "vat_1jn_2111",
+      "sequence_index": 2110,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020015"
+      ],
+      "diplomatic_text": "ΤΟΝ",
+      "normalized_text": "τὸν",
+      "lemma": "ὁ",
+      "gloss_en": "Him who [is]",
+      "strongs": "G3588",
+      "morphology": "T-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.33313,
+              0.42246
+            ],
+            [
+              0.35625,
+              0.42185
+            ],
+            [
+              0.35625,
+              0.43643
+            ],
+            [
+              0.33313,
+              0.43704
+            ]
+          ],
+          "bbox": [
+            0.33313,
+            0.42185,
+            0.02312,
+            0.01519
+          ],
+          "line_index": 19,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.76,
+        "status": "needs_review",
+        "flag_reason": "unclear_ink",
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.854,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "boundary_shift",
+          "judge_rationale": "The manuscript reads ΤΟ at the end of the line, but the following line begins with ΑΛΗΘΙΝΟΝ. The expected TOΝ is split across the line break or requires a boundary adjustment to include the final nu.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "The manuscript reads ΤΟ at the end of the line, but the following line begins with ΑΛΗΘΙΝΟΝ. The expected TOΝ is split across the line break or requires a boundary adjustment to include the final nu."
+    },
+    {
+      "id": "vat_1jn_2112",
+      "sequence_index": 2111,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020016"
+      ],
+      "diplomatic_text": "ΑΛΗΘΙΝΟΝ",
+      "normalized_text": "ἀληθινόν",
+      "lemma": "ἀληθινός",
+      "gloss_en": "true",
+      "strongs": "G0228",
+      "morphology": "A-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1575,
+              0.43773
+            ],
+            [
+              0.25875,
+              0.43691
+            ],
+            [
+              0.25875,
+              0.45207
+            ],
+            [
+              0.1575,
+              0.45289
+            ]
+          ],
+          "bbox": [
+            0.1575,
+            0.43691,
+            0.10125,
+            0.01598
+          ],
+          "line_index": 20,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.981,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.962,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΛΗΘΙΝΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2113",
+      "sequence_index": 2112,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020017"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26188,
+              0.4412
+            ],
+            [
+              0.2925,
+              0.4416
+            ],
+            [
+              0.2925,
+              0.45268
+            ],
+            [
+              0.26188,
+              0.45227
+            ]
+          ],
+          "bbox": [
+            0.26188,
+            0.4412,
+            0.03062,
+            0.01148
+          ],
+          "line_index": 20,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2114",
+      "sequence_index": 2113,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020018"
+      ],
+      "diplomatic_text": "ΕΣΜΕΝ",
+      "normalized_text": "ἐσμὲν",
+      "lemma": "εἰμί",
+      "gloss_en": "we are",
+      "strongs": "G2070",
+      "morphology": "V-PAI-1P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.29313,
+              0.43653
+            ],
+            [
+              0.35437,
+              0.43694
+            ],
+            [
+              0.35437,
+              0.45152
+            ],
+            [
+              0.29313,
+              0.45111
+            ]
+          ],
+          "bbox": [
+            0.29313,
+            0.43653,
+            0.06124,
+            0.01499
+          ],
+          "line_index": 20,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΜΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2115",
+      "sequence_index": 2114,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020019"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15563,
+              0.44964
+            ],
+            [
+              0.18937,
+              0.45066
+            ],
+            [
+              0.18937,
+              0.47223
+            ],
+            [
+              0.15563,
+              0.47121
+            ]
+          ],
+          "bbox": [
+            0.15563,
+            0.44964,
+            0.03374,
+            0.02259
+          ],
+          "line_index": 21,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.939,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.812,
+          "aligner_score": 0.886,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2116",
+      "sequence_index": 2115,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020020"
+      ],
+      "diplomatic_text": "ΤΩ",
+      "normalized_text": "τῷ",
+      "lemma": "ὁ",
+      "gloss_en": "Him who [is]",
+      "strongs": "G3588",
+      "morphology": "T-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.18688,
+              0.4519
+            ],
+            [
+              0.21813,
+              0.4519
+            ],
+            [
+              0.21813,
+              0.47055
+            ],
+            [
+              0.18688,
+              0.47055
+            ]
+          ],
+          "bbox": [
+            0.18688,
+            0.4519,
+            0.03125,
+            0.01865
+          ],
+          "line_index": 21,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.973,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.946,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2117",
+      "sequence_index": 2116,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020021"
+      ],
+      "diplomatic_text": "ΑΛΗΘΙΝΩ",
+      "normalized_text": "ἀληθινῷ",
+      "lemma": "ἀληθινός",
+      "gloss_en": "true",
+      "strongs": "G0228",
+      "morphology": "A-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.21875,
+              0.4519
+            ],
+            [
+              0.31062,
+              0.4519
+            ],
+            [
+              0.31062,
+              0.47172
+            ],
+            [
+              0.21875,
+              0.47172
+            ]
+          ],
+          "bbox": [
+            0.21875,
+            0.4519,
+            0.09187,
+            0.01982
+          ],
+          "line_index": 21,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΛΗΘΙΝΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2118",
+      "sequence_index": 2117,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020022"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.30938,
+              0.45138
+            ],
+            [
+              0.33937,
+              0.45241
+            ],
+            [
+              0.33937,
+              0.47165
+            ],
+            [
+              0.30938,
+              0.47063
+            ]
+          ],
+          "bbox": [
+            0.30938,
+            0.45138,
+            0.02999,
+            0.02027
+          ],
+          "line_index": 21,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.98,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2119",
+      "sequence_index": 2118,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020023"
+      ],
+      "diplomatic_text": "ΤΩ",
+      "normalized_text": "τῷ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.33687,
+              0.45073
+            ],
+            [
+              0.35813,
+              0.45073
+            ],
+            [
+              0.35813,
+              0.46589
+            ],
+            [
+              0.33687,
+              0.46589
+            ]
+          ],
+          "bbox": [
+            0.33687,
+            0.45073,
+            0.02126,
+            0.01516
+          ],
+          "line_index": 21,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.961,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.922,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2120",
+      "sequence_index": 2119,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020024"
+      ],
+      "diplomatic_text": "ΥΙΩ",
+      "normalized_text": "υἱῷ",
+      "lemma": "υἱός",
+      "gloss_en": "Son",
+      "strongs": "G5207",
+      "morphology": "N-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15313,
+              0.46939
+            ],
+            [
+              0.19312,
+              0.46939
+            ],
+            [
+              0.19312,
+              0.48455
+            ],
+            [
+              0.15313,
+              0.48455
+            ]
+          ],
+          "bbox": [
+            0.15313,
+            0.46939,
+            0.03999,
+            0.01516
+          ],
+          "line_index": 22,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΥΙΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2121",
+      "sequence_index": 2120,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020025"
+      ],
+      "diplomatic_text": "ΑΥΤΟΥ",
+      "normalized_text": "αὐτοῦ",
+      "lemma": "αὐτός",
+      "gloss_en": "of Him",
+      "strongs": "G0846",
+      "morphology": "P-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19437,
+              0.47017
+            ],
+            [
+              0.26125,
+              0.46977
+            ],
+            [
+              0.26125,
+              0.48434
+            ],
+            [
+              0.19437,
+              0.48475
+            ]
+          ],
+          "bbox": [
+            0.19437,
+            0.46977,
+            0.06688,
+            0.01498
+          ],
+          "line_index": 22,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.985,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.97,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2122",
+      "sequence_index": 2121,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020026"
+      ],
+      "diplomatic_text": "Ι̅Υ̅",
+      "normalized_text": "Ἰησοῦ",
+      "lemma": "Ἰησοῦς",
+      "gloss_en": "Jesus",
+      "strongs": "G2424",
+      "morphology": "N-DSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26312,
+              0.46959
+            ],
+            [
+              0.2925,
+              0.46918
+            ],
+            [
+              0.2925,
+              0.48434
+            ],
+            [
+              0.26312,
+              0.48475
+            ]
+          ],
+          "bbox": [
+            0.26312,
+            0.46918,
+            0.02938,
+            0.01557
+          ],
+          "line_index": 22,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.956,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.912,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΙΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2123",
+      "sequence_index": 2122,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020027"
+      ],
+      "diplomatic_text": "Χ̅Ω̅",
+      "normalized_text": "Χριστῷ",
+      "lemma": "Χριστός",
+      "gloss_en": "Christ",
+      "strongs": "G5547",
+      "morphology": "N-DSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.29,
+              0.46997
+            ],
+            [
+              0.32312,
+              0.46997
+            ],
+            [
+              0.32312,
+              0.48163
+            ],
+            [
+              0.29,
+              0.48163
+            ]
+          ],
+          "bbox": [
+            0.29,
+            0.46997,
+            0.03312,
+            0.01166
+          ],
+          "line_index": 22,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.97,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.939,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΧΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2124",
+      "sequence_index": 2123,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020028"
+      ],
+      "diplomatic_text": "ΟΥΤΟΣ",
+      "normalized_text": "οὗτός",
+      "lemma": "οὗτος",
+      "gloss_en": "He",
+      "strongs": "G3778",
+      "morphology": "D-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.32188,
+              0.46918
+            ],
+            [
+              0.34625,
+              0.46959
+            ],
+            [
+              0.34625,
+              0.48359
+            ],
+            [
+              0.32188,
+              0.48318
+            ]
+          ],
+          "bbox": [
+            0.32188,
+            0.46918,
+            0.02437,
+            0.01441
+          ],
+          "line_index": 22,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.1525,
+              0.48201
+            ],
+            [
+              0.19312,
+              0.48242
+            ],
+            [
+              0.19312,
+              0.49408
+            ],
+            [
+              0.1525,
+              0.49367
+            ]
+          ],
+          "bbox": [
+            0.1525,
+            0.48201,
+            0.04062,
+            0.01207
+          ],
+          "line_index": 23,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.974,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.948,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΤΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2125",
+      "sequence_index": 2124,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020029"
+      ],
+      "diplomatic_text": "ΕΣΤΙΝ",
+      "normalized_text": "ἐστιν",
+      "lemma": "εἰμί",
+      "gloss_en": "is",
+      "strongs": "G2076",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.19437,
+              0.48191
+            ],
+            [
+              0.255,
+              0.48252
+            ],
+            [
+              0.255,
+              0.49418
+            ],
+            [
+              0.19437,
+              0.49357
+            ]
+          ],
+          "bbox": [
+            0.19437,
+            0.48191,
+            0.06063,
+            0.01227
+          ],
+          "line_index": 23,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.968,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΣΤΙΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2126",
+      "sequence_index": 2125,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020030"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25688,
+              0.48222
+            ],
+            [
+              0.27,
+              0.48222
+            ],
+            [
+              0.27,
+              0.49388
+            ],
+            [
+              0.25688,
+              0.49388
+            ]
+          ],
+          "bbox": [
+            0.25688,
+            0.48222,
+            0.01312,
+            0.01166
+          ],
+          "line_index": 23,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.954,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.806,
+          "aligner_score": 0.922,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2127",
+      "sequence_index": 2126,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020031"
+      ],
+      "diplomatic_text": "ΑΛΗΘΙΝΟΣ",
+      "normalized_text": "ἀληθινὸς",
+      "lemma": "ἀληθινός",
+      "gloss_en": "true",
+      "strongs": "G0228",
+      "morphology": "A-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.27,
+              0.48242
+            ],
+            [
+              0.3575,
+              0.48201
+            ],
+            [
+              0.3575,
+              0.49309
+            ],
+            [
+              0.27,
+              0.4935
+            ]
+          ],
+          "bbox": [
+            0.27,
+            0.48201,
+            0.0875,
+            0.01149
+          ],
+          "line_index": 23,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΛΗΘΙΝΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2128",
+      "sequence_index": 2127,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020032"
+      ],
+      "diplomatic_text": "Θ̅Σ̅",
+      "normalized_text": "θεὸς",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-NSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.13875,
+              0.49206
+            ],
+            [
+              0.18375,
+              0.49103
+            ],
+            [
+              0.18375,
+              0.50794
+            ],
+            [
+              0.13875,
+              0.50897
+            ]
+          ],
+          "bbox": [
+            0.13875,
+            0.49103,
+            0.045,
+            0.01794
+          ],
+          "line_index": 24,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.905,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.767,
+          "aligner_score": 0.862,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2129",
+      "sequence_index": 2128,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020033"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καὶ",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.18688,
+              0.4935
+            ],
+            [
+              0.21688,
+              0.49309
+            ],
+            [
+              0.21688,
+              0.50825
+            ],
+            [
+              0.18688,
+              0.50866
+            ]
+          ],
+          "bbox": [
+            0.18688,
+            0.49309,
+            0.03,
+            0.01557
+          ],
+          "line_index": 24,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2130",
+      "sequence_index": 2129,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020034"
+      ],
+      "diplomatic_text": "ΖΩΗ",
+      "normalized_text": "ζωὴ",
+      "lemma": "ζωή",
+      "gloss_en": "life",
+      "strongs": "G2222",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.21875,
+              0.4935
+            ],
+            [
+              0.26312,
+              0.49309
+            ],
+            [
+              0.26312,
+              0.50767
+            ],
+            [
+              0.21875,
+              0.50808
+            ]
+          ],
+          "bbox": [
+            0.21875,
+            0.49309,
+            0.04437,
+            0.01499
+          ],
+          "line_index": 24,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.976,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.951,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΖΩΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2131",
+      "sequence_index": 2130,
+      "verse_ref": "1JN 5:20",
+      "canonical_word_ids": [
+        "n62005020035"
+      ],
+      "diplomatic_text": "ΑΙΩΝΙΟΣ",
+      "normalized_text": "αἰώνιος",
+      "lemma": "αἰώνιος",
+      "gloss_en": "eternal",
+      "strongs": "G0166",
+      "morphology": "A-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.26562,
+              0.49292
+            ],
+            [
+              0.35063,
+              0.49251
+            ],
+            [
+              0.35063,
+              0.50767
+            ],
+            [
+              0.26562,
+              0.50808
+            ]
+          ],
+          "bbox": [
+            0.26562,
+            0.49251,
+            0.08501,
+            0.01557
+          ],
+          "line_index": 24,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.978,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.956,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΙΩΝΙΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2132",
+      "sequence_index": 2131,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021001"
+      ],
+      "diplomatic_text": "ΤΕΚΝΙΑ",
+      "normalized_text": "Τεκνία",
+      "lemma": "τεκνίον",
+      "gloss_en": "Little children",
+      "strongs": "G5040",
+      "morphology": "N-VPN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.13,
+              0.50592
+            ],
+            [
+              0.22687,
+              0.50633
+            ],
+            [
+              0.22687,
+              0.52848
+            ],
+            [
+              0.13,
+              0.52808
+            ]
+          ],
+          "bbox": [
+            0.13,
+            0.50592,
+            0.09687,
+            0.02256
+          ],
+          "line_index": 25,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.963,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.875,
+          "aligner_score": 0.926,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΕΚΝΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2133",
+      "sequence_index": 2132,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021002"
+      ],
+      "diplomatic_text": "ΦΥΛΑΞΑΤΕ",
+      "normalized_text": "φυλάξατε",
+      "lemma": "φυλάσσω",
+      "gloss_en": "keep",
+      "strongs": "G5442",
+      "morphology": "V-AAM-2P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.22625,
+              0.50612
+            ],
+            [
+              0.33625,
+              0.50612
+            ],
+            [
+              0.33625,
+              0.52886
+            ],
+            [
+              0.22625,
+              0.52886
+            ]
+          ],
+          "bbox": [
+            0.22625,
+            0.50612,
+            0.11,
+            0.02274
+          ],
+          "line_index": 25,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.967,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΥΛΑΞΑΤΕ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2134",
+      "sequence_index": 2133,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021003"
+      ],
+      "diplomatic_text": "ΕΑΥΤΑ",
+      "normalized_text": "ἑαυτὰ",
+      "lemma": "ἑαυτοῦ",
+      "gloss_en": "yourselves",
+      "strongs": "G1438",
+      "morphology": "F-2APN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.33687,
+              0.50663
+            ],
+            [
+              0.3475,
+              0.50561
+            ],
+            [
+              0.3475,
+              0.52835
+            ],
+            [
+              0.33687,
+              0.52937
+            ]
+          ],
+          "bbox": [
+            0.33687,
+            0.50561,
+            0.01063,
+            0.02376
+          ],
+          "line_index": 25,
+          "column_index": 0,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.15812,
+              0.52742
+            ],
+            [
+              0.21063,
+              0.52681
+            ],
+            [
+              0.21063,
+              0.54022
+            ],
+            [
+              0.15812,
+              0.54083
+            ]
+          ],
+          "bbox": [
+            0.15812,
+            0.52681,
+            0.05251,
+            0.01402
+          ],
+          "line_index": 26,
+          "column_index": 0,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.929,
+          "aligner_score": 0.919,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΑΥΤΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2135",
+      "sequence_index": 2134,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021004"
+      ],
+      "diplomatic_text": "ΑΠΟ",
+      "normalized_text": "ἀπὸ",
+      "lemma": "ἀπό",
+      "gloss_en": "from",
+      "strongs": "G0575",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.21188,
+              0.52704
+            ],
+            [
+              0.25938,
+              0.52602
+            ],
+            [
+              0.25938,
+              0.53593
+            ],
+            [
+              0.21188,
+              0.53695
+            ]
+          ],
+          "bbox": [
+            0.21188,
+            0.52602,
+            0.0475,
+            0.01093
+          ],
+          "line_index": 26,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.972,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.944,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΠΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2136",
+      "sequence_index": 2135,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021005"
+      ],
+      "diplomatic_text": "ΤΩΝ",
+      "normalized_text": "τῶν",
+      "lemma": "ὁ",
+      "gloss_en": "-",
+      "strongs": "G3588",
+      "morphology": "T-GPN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.25688,
+              0.52671
+            ],
+            [
+              0.29812,
+              0.52752
+            ],
+            [
+              0.29812,
+              0.53743
+            ],
+            [
+              0.25688,
+              0.53662
+            ]
+          ],
+          "bbox": [
+            0.25688,
+            0.52671,
+            0.04124,
+            0.01072
+          ],
+          "line_index": 26,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.984,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.968,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΩΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_1jn_2137",
+      "sequence_index": 2136,
+      "verse_ref": "1JN 5:21",
+      "canonical_word_ids": [
+        "n62005021006"
+      ],
+      "diplomatic_text": "ΕΙΔΩΛΩΝ",
+      "normalized_text": "εἰδώλων",
+      "lemma": "εἴδωλον",
+      "gloss_en": "idols",
+      "strongs": "G1497",
+      "morphology": "N-GPN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "surface_id": "vaticanus-vat-gr-1209-p1446",
+          "polygon": [
+            [
+              0.3,
+              0.52711
+            ],
+            [
+              0.36312,
+              0.52711
+            ],
+            [
+              0.36312,
+              0.53878
+            ],
+            [
+              0.3,
+              0.53878
+            ]
+          ],
+          "bbox": [
+            0.3,
+            0.52711,
+            0.06312,
+            0.01167
+          ],
+          "line_index": 26,
+          "column_index": 0,
+          "part_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.961,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:42:30Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.921,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΙΔΩΛΩΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scripture Pixels — Bridging Biblical Manuscripts &amp; Canonical Word Alignments</title>
+  <meta name="description" content="An open scholarly standard and community verification flywheel linking physical ink words on biblical manuscripts (IIIF/TEI) to canonical MACULA and Scripture Burrito word identifiers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Scripture Pixels — Return to top">
+        <svg class="brand-colophon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="3" width="24" height="22" rx="2" stroke="#1c1917" stroke-width="1.5"/>
+          <path d="M7 9.5H15.5M7 14H21M7 18.5H13" stroke="#736a5e" stroke-width="1.35" stroke-linecap="round"/>
+          <polygon points="15.5,11.5 21.5,11.5 21.5,16.5 15.5,16.5" fill="rgba(166, 52, 41, 0.16)" stroke="#a63429" stroke-width="1.35"/>
+        </svg>
+        <span>Scripture Pixels</span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary sections">
+        <a href="#landscape">Landscape</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#flywheel">Flywheel</a>
+        <a href="#open-standards">Open Standards</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. Hero & Core Thesis
+         =================================================================== -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            <span>Monograph &amp; Technical Specification · 2026</span>
+            <span>Schema v1.1.0 · Kraken CTC + 4-Expert MoE</span>
+          </p>
+          <h1 class="hero-title" id="hero-heading">
+            Every ink word on ancient parchment, anchored to <em>canonical word identity</em>.
+          </h1>
+          <p class="hero-thesis">
+            Digital paleography indexes folio scans; Bible translation software indexes canonical word IDs. Scripture Pixels builds the missing word-level polygon bridge between them—demonstrated end-to-end across a complete 2-book OT + NT Kraken CTC pilot (<strong>Book of Jonah</strong> on Leningrad Codex + <strong>1 John</strong> on Codex Vaticanus).
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" id="hero-studio-link" href="./studio/">Launch Interactive Studio →</a>
+            <a class="btn-secondary-link" href="#flywheel">Inspect 2-Book Pilot</a>
+            <a class="btn-secondary-link" href="https://github.com/joeyspinny/scripture-pixels" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+          </div>
+
+          <dl class="hero-ledger">
+            <div class="ledger-item">
+              <dt>Coordinate Model</dt>
+              <dd>Resolution-independent normalized <span class="mono">0..1</span> polygons supporting split line-wraps &amp; RTL/LTR</dd>
+            </div>
+            <div class="ledger-item">
+              <dt>Canonical Target</dt>
+              <dd>Clear-Bible MACULA <span class="mono">BCVWW</span> IDs across Hebrew OT &amp; Greek NT</dd>
+            </div>
+            <div class="ledger-item">
+              <dt>Kraken CTC + MoE</dt>
+              <dd>Neural CTC WFST alignment + 4-Expert Gate ships clean lines Day-1 (<span class="mono">moe_consensus</span>)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-plate" id="hero-plate">
+          <div class="plate-header">
+            <strong id="hero-plate-title">Leningrad Codex (B19a) · Fol. 1r</strong>
+            <span id="hero-plate-meta">Genesis 1:1–5 · Word-Polygon Alignment</span>
+          </div>
+          <div class="plate-visual" id="hero-plate-trigger" role="button" tabindex="0" aria-label="Open full-resolution alignment plate">
+            <img id="hero-plate-img" src="" alt="Proof-of-concept word polygon overlay on a biblical manuscript folio">
+            <span class="plate-zoom-hint">Inspect Plate ↗</span>
+          </div>
+          <div class="plate-mapping-bar">
+            <div class="plate-bridge-row">
+              <span class="plate-bridge-label">Ink Token</span>
+              <span class="plate-bridge-val"><span class="script-he" id="hero-token-ink">בְּרֵאשִׁית</span> · <span class="mono" id="hero-token-id">o01001001001–002</span></span>
+            </div>
+            <div class="plate-bridge-row">
+              <span class="plate-bridge-label">Polygon</span>
+              <span class="plate-bridge-val mono" id="hero-token-poly">Loading real alignment telemetry…</span>
+            </div>
+          </div>
+          <figcaption class="plate-footnote">
+            <span id="hero-plate-source">Primary witness scan + forced-aligned standoff layer</span>
+            <span class="mono" id="hero-plate-count">Real swarm run</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. The Existing Landscape Matrix (Interactive)
+         =================================================================== -->
+    <section class="section-block" id="landscape" aria-labelledby="landscape-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">01 · Existing Ecosystem (2026)</p>
+          <h2 class="section-title" id="landscape-heading">Two mature worlds, separated at the word boundary.</h2>
+          <p class="section-lead">
+            Paleographic archives segment pages, lines, or individual letters; translation platforms index canonical lemmas and syntax trees. Examine each initiative along the granularity spectrum to see where the OT+NT word-pixel bridge remains unbuilt.
+          </p>
+        </header>
+
+        <div class="landscape-toolbar">
+          <div class="segmented-control" role="group" aria-label="Filter landscape initiatives by domain">
+            <button type="button" class="segmented-btn" data-filter="all" aria-pressed="true">All Initiatives (7)</button>
+            <button type="button" class="segmented-btn" data-filter="paleo" aria-pressed="false">Paleography &amp; HTR</button>
+            <button type="button" class="segmented-btn" data-filter="tech" aria-pressed="false">Translation &amp; Linguistic</button>
+          </div>
+
+          <div class="spectrum-legend" aria-hidden="true">
+            <span class="legend-swatch"><i class="swatch-dot swatch-paleo"></i> Manuscript Imaging / HTR</span>
+            <span class="legend-swatch"><i class="swatch-dot swatch-tech"></i> Canonical Word Graph</span>
+            <span class="legend-swatch"><i class="swatch-dot swatch-bridge"></i> Word-Pixel Bridge</span>
+          </div>
+        </div>
+
+        <div class="landscape-layout">
+          <div class="spectrum-frame" role="region" aria-label="Granularity spectrum matrix">
+            <div class="spectrum-head">
+              <span>Initiative</span>
+              <span>Folio</span>
+              <span>Verse</span>
+              <span>Line</span>
+              <span class="col-word-target">Word</span>
+              <span>Char</span>
+            </div>
+            <div id="spectrum-rows"></div>
+          </div>
+
+          <aside class="dossier-panel" id="landscape-dossier" aria-live="polite">
+            <p class="dossier-category" id="dossier-cat">Loading…</p>
+            <h3 class="dossier-title" id="dossier-title">Select an initiative</h3>
+            <p class="dossier-summary" id="dossier-summary"></p>
+            <dl class="dossier-dl" id="dossier-dl"></dl>
+            <div class="dossier-gap-box" id="dossier-gap"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. Interactive Architecture Explorer ("How It All Fits Together")
+         =================================================================== -->
+    <section class="section-block" id="architecture" aria-labelledby="architecture-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">02 · Architecture Explorer</p>
+          <h2 class="section-title" id="architecture-heading">How it all fits together, from IIIF vault to Burrito alignment.</h2>
+          <p class="section-lead">
+            Select any stage in the five-layer architecture to inspect its technical contract, the real v1.1.0 schema or multi-folio exporter output produced in this repository, and which scholarly or translation community consumes it.
+          </p>
+        </header>
+
+        <div class="arch-diagram-wrap">
+          <div class="arch-pipeline" id="arch-pipeline" role="tablist" aria-label="Five layers of Scripture Pixels architecture"></div>
+          <div class="arch-flow-caption">
+            <span>Data flows left to right as non-destructive standoff layers—original library images never leave institutional IIIF servers.</span>
+            <span class="mono">Layer 01 → 05 · Standoff JSON v1.1.0 + Open Exports</span>
+          </div>
+        </div>
+
+        <div class="arch-detail-grid" id="arch-detail-panel" role="tabpanel" aria-live="polite">
+          <div>
+            <p class="arch-detail-layer" id="arch-detail-layer"></p>
+            <h3 class="arch-detail-title" id="arch-detail-title"></h3>
+            <p class="arch-detail-prose" id="arch-detail-prose"></p>
+            <ul class="arch-contract-list" id="arch-contract-list"></ul>
+          </div>
+
+          <div class="code-specimen">
+            <div class="code-specimen-bar">
+              <span class="code-filename" id="code-filename">spec/schema.json</span>
+              <div class="code-bar-actions">
+                <div class="code-format-tabs" id="code-format-tabs" role="tablist" aria-label="Output format switcher" hidden></div>
+                <button type="button" class="copy-btn" id="copy-code-btn">Copy</button>
+              </div>
+            </div>
+            <pre class="code-pre"><code id="code-content"></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. Live Proof-of-Concept Showcase, 2-Book OT+NT Kraken CTC Pilot & Flywheel
+         =================================================================== -->
+    <section class="section-block" id="flywheel" aria-labelledby="flywheel-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">03 · Proof of Concept &amp; 2-Book Kraken CTC Pilot</p>
+          <h2 class="section-title" id="flywheel-heading">Verified on real manuscript ink across complete OT &amp; NT books.</h2>
+          <p class="section-lead">
+            Rather than synthetic boxes, our Kraken CTC + 4-Expert MoE pipeline aligns real public-domain folios end-to-end across BOTH testaments: the <strong>Book of Jonah</strong> (Leningrad Codex B19a, 4 chapters, 48 verses, RTL Hebrew) and <strong>1 John</strong> (Codex Vaticanus, 5 chapters, 105 verses, 2,137 LTR Greek words), alongside our Genesis 1 and John 1 anchors.
+          </p>
+        </header>
+
+        <div class="poc-witness-bar">
+          <div class="segmented-control" id="poc-witness-tabs" role="tablist" aria-label="Select proof-of-concept witness"></div>
+          <div class="poc-bar-right">
+            <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted);" id="poc-pipeline-method"></span>
+            <a class="poc-studio-link" id="poc-studio-link" href="./studio/">Open in Studio ↗</a>
+          </div>
+        </div>
+
+        <div class="poc-showcase-grid">
+          <figure class="poc-plate">
+            <div class="poc-plate-bar">
+              <strong id="poc-plate-label">Visual Alignment Overlay</strong>
+              <span class="mono" id="poc-plate-dims"></span>
+            </div>
+            <div class="poc-folio-bar" id="poc-folio-bar" hidden>
+              <span class="poc-folio-bar-label">Folio Plate</span>
+              <div class="poc-folio-tabs" id="poc-folio-tabs" role="tablist" aria-label="Select manuscript folio plate"></div>
+            </div>
+            <div class="poc-plate-img-wrap" id="poc-plate-trigger" role="button" tabindex="0" aria-label="Open enlarged overlay inspection modal">
+              <img id="poc-plate-img" src="" alt="Visual word polygon overlay rendered on real biblical manuscript folio">
+              <span class="plate-zoom-hint">Enlarge Overlay ↗</span>
+            </div>
+            <figcaption class="poc-plate-caption">
+              <span id="poc-plate-caption-text"></span>
+              <span class="mono" id="poc-plate-sha"></span>
+            </figcaption>
+          </figure>
+
+          <div class="poc-metrics-panel">
+            <div class="poc-meta-block">
+              <h3 class="poc-witness-name" id="poc-witness-name"></h3>
+              <p class="poc-witness-sub" id="poc-witness-sub"></p>
+
+              <div class="poc-stat-strip" id="poc-stat-strip"></div>
+
+              <p class="poc-notes" id="poc-witness-notes"></p>
+            </div>
+
+            <div class="poc-moe-panel" id="poc-moe-panel" hidden>
+              <div class="poc-moe-head">
+                <span class="token-ledger-title">Empirical MoE Consensus Telemetry</span>
+                <span class="mono" style="font-size: 0.72rem; color: var(--ink-muted);" id="poc-moe-model"></span>
+              </div>
+              <div class="poc-moe-split" id="poc-moe-split"></div>
+              <div class="poc-moe-meta-grid" id="poc-moe-meta-grid"></div>
+              <div class="poc-anomaly-section" id="poc-anomaly-section" hidden>
+                <p class="poc-anomaly-heading">Live Anomalies Flagged by Experts 3 &amp; 4</p>
+                <ul class="poc-anomaly-list" id="poc-anomaly-list"></ul>
+              </div>
+            </div>
+
+            <div class="token-ledger">
+              <div class="token-ledger-head">
+                <span class="token-ledger-title">Aligned Token Sample</span>
+                <span class="mono" style="font-size: 0.72rem; color: var(--ink-muted);" id="poc-sample-ref"></span>
+              </div>
+              <ul class="token-list" id="poc-token-list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="edge-cases-grid" aria-label="Paleographic edge cases handled by the schema and pipeline">
+          <article class="edge-case-item">
+            <h3>Line &amp; Column Wraps</h3>
+            <p>Each word carries an array of <span class="mono">regions[]</span> with optional <span class="mono">surface_id</span>, allowing split words across line, column, or folio breaks to share one canonical word ID.</p>
+          </article>
+          <article class="edge-case-item">
+            <h3>Scriptio Continua</h3>
+            <p>Greek majuscule codices lack spaces between words. Kraken neural CTC WFST forced alignment locks character lattices onto diplomatic transcriptions.</p>
+          </article>
+          <article class="edge-case-item">
+            <h3>Nomina Sacra</h3>
+            <p>Abbreviated sacred names (such as <span class="script-grc">ΘΣ</span> or <span class="script-grc">ΚΣ</span> with supralinear bars) retain exact <span class="mono">diplomatic_text</span> alongside normalized lemmas and <span class="mono">nomen_sacrum</span> relation tags.</p>
+          </article>
+          <article class="edge-case-item">
+            <h3>Hebrew Morphemes (RTL)</h3>
+            <p>Right-to-left proclitic prefixes (<span class="script-he">בְּ</span>, <span class="script-he">הַ</span>, <span class="script-he">וְ</span>) share a single ink token on parchment; <span class="mono">canonical_word_ids[]</span> maps one ink polygon to multiple MACULA morpheme IDs.</p>
+          </article>
+        </div>
+
+        <!-- =================================================================
+             4B. "Do We Need Human Verification?" — Kraken CTC + 4-Expert MoE Gate
+             ================================================================= -->
+        <div class="moe-gate-section" id="moe-consensus" aria-labelledby="moe-gate-heading">
+          <div class="moe-gate-header">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.45rem;">Zero-Bottleneck Publishing Model</p>
+              <h3 class="moe-gate-title" id="moe-gate-heading">Do we need human verification? Only for the flagged philological tail.</h3>
+              <p class="moe-gate-lead" id="moe-gate-lead">
+                Waiting for manual review across 443,000+ words would stall primary-source access for decades. Instead, four orthogonal experts cross-check every token independently: when all four agree, clean alignments publish Day-1 as <span class="mono">moe_consensus</span>; when ink stains, <em>nomina sacra</em>, or variants diverge, the Consensus Gate isolates them transparently into the <span class="mono">needs_review</span> Exception Queue rather than silently guessing.
+              </p>
+            </div>
+            <aside class="consensus-gate-card" id="consensus-gate-card" aria-label="Measured 2-Book Consensus Gate output">
+              <span class="consensus-card-eyebrow" id="consensus-card-eyebrow">Live 2-Book Gate Split</span>
+              <div class="consensus-card-figures" id="consensus-gate-figures">
+                <div class="consensus-fig is-clean">
+                  <strong id="gate-consensus-pct">—</strong>
+                  <span><span class="mono">moe_consensus</span> · Zero-Touch Day-1</span>
+                </div>
+                <div class="consensus-fig is-review">
+                  <strong id="gate-review-pct">—</strong>
+                  <span><span class="mono">needs_review</span> · Exception Queue</span>
+                </div>
+              </div>
+              <div class="consensus-bar-track" id="consensus-bar-track" aria-hidden="true">
+                <div class="consensus-bar-clean" id="consensus-bar-clean" style="width: 90%;"></div>
+                <div class="consensus-bar-review" id="consensus-bar-review" style="width: 10%;"></div>
+              </div>
+              <p class="consensus-card-note" id="consensus-card-note">Hydrating from 2-book pilot telemetry…</p>
+            </aside>
+          </div>
+
+          <div class="kraken-impact-block" id="kraken-impact-block" hidden>
+            <div class="kraken-impact-head">
+              <div>
+                <p class="eyebrow" style="margin-bottom: 0.25rem;">Expert 2 Upgrade · Classical DP → Kraken CTC WFST</p>
+                <h4 class="kraken-impact-title" id="kraken-impact-title">Kraken CTC Upgrade Impact (Before vs. After)</h4>
+              </div>
+              <span class="mono" style="font-size: 0.74rem; color: var(--ink-muted);" id="kraken-model-badge"></span>
+            </div>
+            <div class="kraken-impact-grid">
+              <div class="table-scroll" style="margin-bottom: 0;">
+                <table class="editorial-table kraken-compare-table">
+                  <thead>
+                    <tr>
+                      <th>Benchmark Metric (1 John NT · 2,137 Words)</th>
+                      <th>Before (Classical DP)</th>
+                      <th>After (Kraken CTC WFST)</th>
+                      <th>Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody id="kraken-compare-tbody"></tbody>
+                </table>
+              </div>
+              <div class="kraken-throughput-card" id="kraken-throughput-card">
+                <span class="consensus-card-eyebrow">Measured CPU vs. Projected GPU</span>
+                <dl class="kraken-throughput-dl" id="kraken-throughput-dl"></dl>
+              </div>
+            </div>
+          </div>
+
+          <div class="moe-experts-flow" aria-label="Four orthogonal experts feeding the Consensus Gate">
+            <article class="moe-expert-node">
+              <span class="moe-expert-tag">EXPERT 01 · GEOMETRY</span>
+              <h4>Layout &amp; Ink-Physics SNR</h4>
+              <p>Detects 3-column gutters, ruling-grid pitches, Sauvola ink contrast SNR, and parchment discoloration before alignment runs.</p>
+            </article>
+            <article class="moe-expert-node">
+              <span class="moe-expert-tag">EXPERT 02 · KRAKEN CTC</span>
+              <h4>Kraken CTC WFST Aligner</h4>
+              <p>Extracts neural CTC character lattices and runs Viterbi WFST forced alignment over MACULA text with ink-valley snapping.</p>
+            </article>
+            <article class="moe-expert-node">
+              <span class="moe-expert-tag">EXPERT 03 · BLIND VLM</span>
+              <h4>Blind Diplomatic Gemini Reader</h4>
+              <p>Reads overlapping 5-line column strips with an In-Context Few-Shot Sheet and <em>zero verse references</em>, preventing canonical-memory hallucination.</p>
+            </article>
+            <article class="moe-expert-node is-gate">
+              <span class="moe-expert-tag">EXPERT 04 · JUDGE</span>
+              <h4>Guided Anomaly Judge &amp; Gate</h4>
+              <p>Invoked <em>only</em> when Experts 1–3 diverge. Classifies <span class="mono">judge_verdict</span> (<span class="mono">nomen_sacrum</span>, <span class="mono">stain_uncertain</span>, <span class="mono">variant_or_omission</span>) for human triage.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="flywheel-strip" style="margin-top: 2.25rem;">
+          <div class="flywheel-head">
+            <h3>The Community Verification Flywheel</h3>
+            <span class="mono" style="font-size: 0.78rem; color: var(--ink-muted);">Exception-first human-in-the-loop curation</span>
+          </div>
+          <div class="flywheel-steps">
+            <div class="flywheel-step">
+              <span class="flywheel-step-num">STEP 01</span>
+              <h4>MoE Batch Pre-Alignment</h4>
+              <p>Four-expert consensus stamps clean columns as <span class="mono">moe_consensus</span> Day-1 while routing low-SNR, variant, and stain tokens into the Exception Queue.</p>
+            </div>
+            <div class="flywheel-step">
+              <span class="flywheel-step-num">STEP 02</span>
+              <h4>Exception Queue Refinement</h4>
+              <p>Scholars step directly through <span class="mono">needs_review</span> items in Studio, adjust vertices, inspect Expert 3/4 rationales, or batch-approve clean lines.</p>
+            </div>
+            <div class="flywheel-step">
+              <span class="flywheel-step-num">STEP 03</span>
+              <h4>Honest Escape Hatch</h4>
+              <p>When parchment is torn, faded, or omitted, reviewers flag <span class="mono">flagged_unmatchable</span> with structured reasons—never forced to invent bad coordinates.</p>
+            </div>
+            <div class="flywheel-step">
+              <span class="flywheel-step-num">STEP 04</span>
+              <h4>GitHub PRs &amp; Open Exports</h4>
+              <p>Verified patches export cleanly to W3C Web Annotations, Scripture Burrito, and TEI XML, feeding improved training data back into HTR models.</p>
+            </div>
+          </div>
+
+          <details class="disclosure" style="margin-top: 1.35rem;">
+            <summary>Research Note: Why Blind Strip-Cropping + Consensus Eliminates Hallucination</summary>
+            <div class="disclosure-body">
+              Manually drawing boxes across 30,000+ verses is intractable; combining open HTR models (<strong>Kraken 7.x</strong>, <strong>Llama Party</strong>, <strong>BiblIA</strong>) with constrained <strong>CTC / Viterbi forced alignment</strong> turns open-ended OCR into deterministic path-finding over known biblical text. To prevent general multimodal models from hallucinating memorized verses or expanding <em>nomina sacra</em>, our <strong>Dual-Pass Blind Strip-Crop Protocol</strong> withholds all book/chapter/verse labels during Expert 3's ink read, then triggers Expert 4 only where visual ink, aligner cuts, and ink SNR disagree—shipping clean lines Day-1 while concentrating human scholarly attention strictly on the philological tail.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. Canonical Anchor Roadmap, Full-Bible Economics & Open Standards
+         =================================================================== -->
+    <section class="section-block" id="open-standards" aria-labelledby="standards-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">04 · Roadmap, Economics &amp; Open Standards</p>
+          <h2 class="section-title" id="standards-heading">Phase 1 Anchor Set: 100% of the Bible from eight primary witnesses.</h2>
+          <p class="section-lead">
+            Mapping the full biblical canon does not require waiting on thousands of medieval minuscules. Eight foundational witnesses give translators and scholars immediate primary-source coverage across the entire Old and New Testaments.
+          </p>
+        </header>
+
+        <div class="table-scroll">
+          <table class="editorial-table">
+            <thead>
+              <tr>
+                <th>Witness</th>
+                <th>Tradition &amp; Date</th>
+                <th>Holding Institution / Host</th>
+                <th>Script &amp; Challenge</th>
+                <th>Coverage Role</th>
+                <th>Phase 1 / 2 Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Leningrad Codex (B19a)</td>
+                <td>Hebrew OT · 1008 CE</td>
+                <td>National Library of Russia / Wikimedia &amp; Sefaria</td>
+                <td>Tiberian square Hebrew; multi-morpheme tokens, 3 columns</td>
+                <td>Complete Masoretic Hebrew Bible</td>
+                <td><span class="status-dot is-poc">Complete-Book Pilot (Jonah 1–4 + Gen 1)</span></td>
+              </tr>
+              <tr>
+                <td>Aleppo Codex</td>
+                <td>Hebrew OT · c. 930 CE</td>
+                <td>Israel Museum / Ben-Zvi Institute</td>
+                <td>Tiberian Hebrew; extant Prophets &amp; Writings, Masorah notes</td>
+                <td>Primary Tiberian witness (extant portions)</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+              <tr>
+                <td>Great Isaiah Scroll (1QIsa<sup>a</sup>)</td>
+                <td>Hebrew OT · c. 125 BCE</td>
+                <td>Israel Museum / IAA Leon Levy Library (IIIF)</td>
+                <td>Second Temple Herodian square script; scroll stitching &amp; corrections</td>
+                <td>Earliest complete book of Isaiah</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+              <tr>
+                <td>Codex Sinaiticus (<span class="mono">01 / א</span>)</td>
+                <td>Greek OT+NT · 4th c. CE</td>
+                <td>British Library, Leipzig, St. Petersburg, St. Catherine's</td>
+                <td>4-column <em>scriptio continua</em> majuscule; multiple correctors</td>
+                <td>Complete Greek NT + Septuagint witnesses</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+              <tr>
+                <td>Codex Vaticanus (B / <span class="mono">03</span>)</td>
+                <td>Greek OT+NT · 4th c. CE</td>
+                <td>Biblioteca Apostolica Vaticana (DigiVatLib IIIF)</td>
+                <td>3-column <em>scriptio continua</em>; <em>nomina sacra</em>, early umlauts</td>
+                <td>Primary Alexandrian witness (Gospels–Hebrews)</td>
+                <td><span class="status-dot is-poc">Complete-Book Pilot (1 John 1–5 + John 1)</span></td>
+              </tr>
+              <tr>
+                <td>Papyrus 46 (<span class="mono">𝔓46</span>)</td>
+                <td>Greek NT · c. 200 CE</td>
+                <td>Chester Beatty Library / University of Michigan</td>
+                <td>Early papyrus; lacunae along lower margins &amp; binding folds</td>
+                <td>Earliest substantial Pauline corpus</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+              <tr>
+                <td>Papyrus 66 (<span class="mono">𝔓66</span>)</td>
+                <td>Greek NT · c. 200 CE</td>
+                <td>Fondation Martin Bodmer (e-codices IIIF)</td>
+                <td>Documentary/literary hand; extensive scribal self-corrections</td>
+                <td>Near-complete early Gospel of John</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+              <tr>
+                <td>Papyrus 75 (<span class="mono">𝔓75</span>)</td>
+                <td>Greek NT · early 3rd c.</td>
+                <td>Biblioteca Apostolica Vaticana (DigiVatLib IIIF)</td>
+                <td>Single-column papyrus; Luke–John lacunae &amp; edge wear</td>
+                <td>Earliest major Luke &amp; John witness</td>
+                <td><span class="status-dot">Anchor Target</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- =================================================================
+             5B. Full-Bible 66-Book Scaling Roadmap & Batch Economics
+             ================================================================= -->
+        <div class="economics-block" id="batch-economics" aria-labelledby="economics-heading">
+          <div class="economics-head">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 0.45rem;">66-Book Scaling Roadmap &amp; Economics</p>
+              <h3 class="economics-title" id="economics-heading">Full-Bible Batch Economics (66 Books · ~1,205 Folios · 100% of Scripture)</h3>
+              <p class="economics-lead" id="economics-lead">
+                Measured token consumption, Kraken CTC wall-clock latency, and consensus rate across our 2-book OT + NT pilot (Jonah OT + 1 John NT)—extrapolated transparently to all 66 canonical books (~1,205 folios across Leningrad B19a OT and Vaticanus/Sinaiticus NT, ~443,000 graphic words) using Gemini Batch API (50% discount) paired with resumable CPU or single-GPU Kraken CTC alignment.
+              </p>
+            </div>
+          </div>
+
+          <div class="table-scroll" style="margin-bottom: 1.25rem;">
+            <table class="editorial-table economics-table">
+              <thead>
+                <tr>
+                  <th>Corpus Scope</th>
+                  <th>Folios</th>
+                  <th>5-Line Strips</th>
+                  <th>Graphic Words</th>
+                  <th>Gemini Tokens (In / Out)</th>
+                  <th>Batch API Cost (50% Off)</th>
+                  <th>Compute &amp; Latency</th>
+                  <th>Exception Queue (<span class="mono">needs_review</span>)</th>
+                </tr>
+              </thead>
+              <tbody id="economics-tbody">
+                <tr>
+                  <td colspan="8" class="mono" style="color: var(--ink-muted);">Hydrating from data/pilot_2book_metrics.json…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="economics-footnote" id="economics-footnote"></p>
+
+          <details class="disclosure" style="margin-top: 1.15rem;">
+            <summary><span>66-Book Resumable Batch Runner (<span class="mono">pipeline/full_bible_runner.py</span> + <span class="mono">bible_manifest_66.json</span>)</span></summary>
+            <div class="disclosure-body">
+              <p style="margin: 0 0 0.6rem;">
+                Every canonical book in the 39 OT + 27 NT manifest (<span class="mono">pipeline/bible_manifest_66.json</span>) maps to its Leningrad B19a or Codex Vaticanus/Sinaiticus IIIF folio range and runs idempotently with per-folio checkpoints:
+              </p>
+              <pre class="roadmap-cmd"><code>python3 pipeline/full_bible_runner.py --book JON --device cpu
+python3 pipeline/full_bible_runner.py --testament NT --device cuda --submit-gemini-batch
+python3 pipeline/full_bible_runner.py --all --device cuda</code></pre>
+              <p style="margin: 0.6rem 0 0;">
+                Source code, schema, exporters, and batch runner live openly at <a href="https://github.com/joeyspinny/scripture-pixels" target="_blank" rel="noopener noreferrer">github.com/joeyspinny/scripture-pixels</a>.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <div class="blueprint-grid">
+          <div class="blueprint-col">
+            <h3>Why IIIF Standoff Avoids Copyright Traps</h3>
+            <p>
+              High-resolution manuscript photography frequently carries non-commercial or institutional terms, even when the underlying ancient codex is in the public domain. Re-hosting raster files creates legal friction and breaks provenance.
+            </p>
+            <p>
+              Scripture Pixels publishes pure coordinate geometry and canonical word bindings (<span class="mono">CC0 1.0</span> or <span class="mono">CC BY 4.0</span>) referencing canonical IIIF Canvas URIs. Libraries retain full stewardship of pixels and bandwidth; the open community shares verifiable, Zenodo-archived word maps.
+            </p>
+
+            <details class="disclosure">
+              <summary>Technical Note: Handling Offline Verification &amp; SHA-256 Pinning</summary>
+              <div class="disclosure-body">
+                Every <span class="mono">.spix.json</span> surface records <span class="mono">iiif_manifest</span>, <span class="mono">iiif_canvas</span>, <span class="mono">image_width</span>, <span class="mono">image_height</span>, and an optional <span class="mono">sha256</span> checksum of the full-resolution reference image. Because all polygons live in normalized <span class="mono">[0..1]</span> canvas coordinates, alignments survive IIIF tile resizing and scale identically across thumbnail previews and 600 DPI archival masters.
+              </div>
+            </details>
+          </div>
+
+          <div class="blueprint-col">
+            <h3>Interoperable Working Groups &amp; Contributing</h3>
+            <p>
+              No single institution needs to own both paleography and Bible translation infrastructure. Scripture Pixels is structured so existing standards bodies and research labs can adopt its outputs immediately without altering their internal pipelines.
+            </p>
+
+            <div class="group-columns">
+              <div>
+                <h4 class="group-list-heading">Bible Translation Tech</h4>
+                <ul class="group-list">
+                  <li>Scripture Burrito Working Group</li>
+                  <li>Clear-Bible (MACULA Trees)</li>
+                  <li>ETEN Innovation Lab</li>
+                  <li>SIL International</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="group-list-heading">Digital Paleography</h4>
+                <ul class="group-list">
+                  <li>IIIF Manuscripts Community Group</li>
+                  <li>INTF Münster / IGNTP</li>
+                  <li>ERC MiDRASH &amp; eScriptorium</li>
+                  <li>CSNTM &amp; DigiVatLib</li>
+                </ul>
+              </div>
+            </div>
+
+            <details class="disclosure">
+              <summary>How Contributors Submit Verified Word Maps</summary>
+              <div class="disclosure-body">
+                Open a witness in <a href="./studio/">Scripture Pixels Studio</a>, verify or adjust <span class="mono">needs_review</span> polygons (or flag damaged ink via the escape hatch), and export a JSON diff patch directly from the browser. Submitting that patch via <a href="https://github.com/joeyspinny/scripture-pixels" target="_blank" rel="noopener noreferrer">GitHub Pull Request</a> runs schema validation and updates the Zenodo-versioned W3C, Scripture Burrito, and TEI release bundles.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-colophon">
+        <strong>Scripture Pixels</strong> — Open standoff specification (<span class="mono">.spix.json</span>) bridging IIIF/TEI manuscript facsimiles and Clear-Bible MACULA / Scripture Burrito canonical word IDs. Data model and exporters published under <span class="mono">CC0 / CC BY 4.0</span>.
+      </p>
+      <div class="footer-links">
+        <a href="./studio/">Launch Studio</a>
+        <a href="https://github.com/joeyspinny/scripture-pixels" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="mono">Schema v1.1.0 · 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Viewport-Anchored Lightbox Portal (Document Body, UX P5 & P9) -->
+  <div
+    class="lightbox-backdrop"
+    id="plate-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <h2 class="lightbox-title" id="lightbox-title">Manuscript Alignment Plate</h2>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close plate viewer">Close (Esc)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="overview_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

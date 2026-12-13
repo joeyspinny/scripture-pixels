@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="spix-leningrad-b19a-gen-1-1-5">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Leningrad Codex (Codex Leningradensis) — fol. 1v (001b)</title>
+      </titleStmt>
+      <publicationStmt>
+        <availability>
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Public domain photograph of Codex Leningradensis (B 19a, fol. 1v) sourced from Wikimedia Commons. Standoff word-pixel alignment coordinates released under CC0-1.0.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <institution>National Library of Russia (St. Petersburg)</institution>
+            <idno>National Library of Russia, Firkovich B 19a</idno>
+            <msName>Leningrad Codex (Codex Leningradensis)</msName>
+          </msIdentifier>
+          <history>
+            <origin>
+              <origDate>c. 1008–1009 CE</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="scripture-pixels" version="1.1.0">
+          <label>Scripture Pixels Exporter</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="leningrad-b19a-f1v" ulx="0" uly="0" lrx="1600" lry="1835" n="fol. 1v (001b)" corresp="https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_001b.jpg">
+      <graphic url="images/leningrad_001b.jpg" width="1600px" height="1835px"/>
+      <zone xml:id="zone_len_gen_001_0" ulx="1162" uly="332" lrx="1296" lry="386" points="1162,332.12 1296,333.88 1296,385.88 1162,384.12" n="col:0;line:0"/>
+      <zone xml:id="zone_len_gen_002_0" ulx="1090" uly="333" lrx="1161" lry="386" points="1090,334.7 1160.99,333.29 1160.99,384.3 1090,385.7" n="col:0;line:0"/>
+      <zone xml:id="zone_len_gen_003_0" ulx="971" uly="333" lrx="1092" lry="385" points="971.01,333 1092,333 1092,385 971.01,385" n="col:0;line:0"/>
+      <zone xml:id="zone_len_gen_004_0" ulx="1250" uly="380" lrx="1296" lry="434" points="1250,380.12 1296,381.88 1296,433.87 1250,432.12" n="col:0;line:1"/>
+      <zone xml:id="zone_len_gen_005_0" ulx="1141" uly="380" lrx="1251" lry="434" points="1141.01,380.12 1250.99,381.88 1250.99,433.87 1141.01,432.12" n="col:0;line:1"/>
+      <zone xml:id="zone_len_gen_006_0" ulx="1084" uly="381" lrx="1143" lry="433" points="1084,381.35 1142.99,380.65 1142.99,432.66 1084,433.35" n="col:0;line:1"/>
+      <zone xml:id="zone_len_gen_007_0" ulx="985" uly="380" lrx="1082" lry="434" points="984.99,380.12 1082,381.88 1082,433.87 984.99,432.12" n="col:0;line:1"/>
+      <zone xml:id="zone_len_gen_008_0" ulx="1197" uly="428" lrx="1296" lry="471" points="1197.01,428.12 1296,429.87 1296,470.88 1197.01,469.12" n="col:0;line:2"/>
+      <zone xml:id="zone_len_gen_009_0" ulx="1124" uly="428" lrx="1198" lry="471" points="1124,428.31 1198,429.7 1198,470.7 1124,469.3" n="col:0;line:2"/>
+      <zone xml:id="zone_len_gen_010_0" ulx="1051" uly="428" lrx="1122" lry="471" points="1050.99,428.12 1122,429.87 1122,470.88 1050.99,469.12" n="col:0;line:2"/>
+      <zone xml:id="zone_len_gen_011_0" ulx="980" uly="429" lrx="1051" lry="465" points="980,429 1050.99,429 1050.99,465.01 980,465.01" n="col:0;line:2"/>
+      <zone xml:id="zone_len_gen_012_0" ulx="1244" uly="465" lrx="1299" lry="515" points="1244,466.88 1299.01,465.12 1299.01,513.12 1244,514.88" n="col:0;line:3"/>
+      <zone xml:id="zone_len_gen_013_0" ulx="1121" uly="466" lrx="1246" lry="514" points="1121.01,466 1246,466 1246,514 1121.01,514" n="col:0;line:3"/>
+      <zone xml:id="zone_len_gen_014_0" ulx="1051" uly="468" lrx="1123" lry="513" points="1050.99,467.65 1123.01,468.35 1123.01,513.34 1050.99,512.64" n="col:0;line:3"/>
+      <zone xml:id="zone_len_gen_015_0" ulx="973" uly="469" lrx="1051" lry="515" points="973.01,469.3 1050.99,470.7 1050.99,514.7 973.01,513.3" n="col:0;line:3"/>
+      <zone xml:id="zone_len_gen_016_0" ulx="1206" uly="509" lrx="1295" lry="551" points="1206,509.12 1294.99,510.88 1294.99,550.87 1206,549.12" n="col:0;line:4"/>
+      <zone xml:id="zone_len_gen_017_0" ulx="1124" uly="510" lrx="1206" lry="550" points="1124,510.35 1206,509.65 1206,549.66 1124,550.35" n="col:0;line:4"/>
+      <zone xml:id="zone_len_gen_018_0" ulx="968" uly="509" lrx="1125" lry="551" points="968,510.88 1124.99,509.12 1124.99,549.12 968,550.87" n="col:0;line:4"/>
+      <zone xml:id="zone_len_gen_019_0" ulx="1216" uly="546" lrx="1299" lry="594" points="1216,545.66 1299.01,546.35 1299.01,594.36 1216,593.64" n="col:0;line:5"/>
+      <zone xml:id="zone_len_gen_020_0" ulx="1124" uly="545" lrx="1216" lry="592" points="1124,545.12 1216,546.87 1216,591.88 1124,590.12" n="col:0;line:5"/>
+      <zone xml:id="zone_len_gen_021_0" ulx="1030" uly="545" lrx="1123" lry="595" points="1030,545.12 1123.01,546.87 1123.01,594.87 1030,593.13" n="col:0;line:5"/>
+      <zone xml:id="zone_len_gen_022_0" ulx="973" uly="545" lrx="1028" lry="595" points="973.01,545.12 1028,546.87 1028,594.87 973.01,593.13" n="col:0;line:5"/>
+      <zone xml:id="zone_len_gen_023_0" ulx="1238" uly="589" lrx="1299" lry="637" points="1238,589.13 1299.01,590.87 1299.01,636.87 1238,635.13" n="col:0;line:6"/>
+      <zone xml:id="zone_len_gen_024_0" ulx="1126" uly="592" lrx="1239" lry="637" points="1126,593.7 1239.01,592.3 1239.01,635.3 1126,636.71" n="col:0;line:6"/>
+      <zone xml:id="zone_len_gen_025_0" ulx="1065" uly="592" lrx="1127" lry="637" points="1065.01,593.7 1126.99,592.3 1126.99,635.3 1065.01,636.71" n="col:0;line:6"/>
+      <zone xml:id="zone_len_gen_026_0" ulx="972" uly="590" lrx="1065" lry="636" points="972,590.01 1065.01,590.01 1065.01,635.99 972,635.99" n="col:0;line:6"/>
+      <zone xml:id="zone_len_gen_027_0" ulx="1127" uly="632" lrx="1296" lry="677" points="1126.99,632.12 1296,633.88 1296,676.88 1126.99,675.13" n="col:0;line:7"/>
+      <zone xml:id="zone_len_gen_028_0" ulx="1032" uly="631" lrx="1129" lry="676" points="1032,631.13 1128.99,632.87 1128.99,675.87 1032,674.12" n="col:0;line:7"/>
+      <zone xml:id="zone_len_gen_029_0" ulx="970" uly="631" lrx="1034" lry="677" points="970,631.13 1034,632.87 1034,676.88 970,675.13" n="col:0;line:7"/>
+      <zone xml:id="zone_len_gen_030_0" ulx="1209" uly="671" lrx="1297" lry="717" points="1208.99,671.13 1297.01,672.88 1297.01,716.88 1208.99,715.12" n="col:0;line:8"/>
+      <zone xml:id="zone_len_gen_031_0" ulx="1167" uly="675" lrx="1208" lry="717" points="1166.99,675.13 1208,676.88 1208,716.88 1166.99,715.12" n="col:0;line:8"/>
+      <zone xml:id="zone_len_gen_032_0" ulx="1089" uly="671" lrx="1168" lry="717" points="1089.01,671.13 1168,672.88 1168,716.88 1089.01,715.12" n="col:0;line:8"/>
+      <zone xml:id="zone_len_gen_033_0" ulx="1038" uly="671" lrx="1089" lry="717" points="1038,672.53 1089.01,671.48 1089.01,715.47 1038,716.53" n="col:0;line:8"/>
+      <zone xml:id="zone_len_gen_034_0" ulx="1199" uly="712" lrx="1298" lry="759" points="1199.01,713.7 1298,712.29 1298,757.3 1199.01,758.7" n="col:0;line:9"/>
+      <zone xml:id="zone_len_gen_035_0" ulx="1107" uly="712" lrx="1201" lry="758" points="1107.01,712 1200.99,712 1200.99,758 1107.01,758" n="col:0;line:9"/>
+      <zone xml:id="zone_len_gen_036_0" ulx="1007" uly="711" lrx="1103" lry="758" points="1007.01,711.12 1102.99,712.88 1102.99,757.87 1007.01,756.13" n="col:0;line:9"/>
+      <zone xml:id="zone_len_gen_037_0" ulx="1216" uly="754" lrx="1297" lry="799" points="1216,754 1297.01,754 1297.01,799 1216,799" n="col:0;line:10"/>
+      <zone xml:id="zone_len_gen_038_0" ulx="1160" uly="753" lrx="1218" lry="800" points="1160,754.88 1218,753.12 1218,798.13 1160,799.88" n="col:0;line:10"/>
+      <zone xml:id="zone_len_gen_039_0" ulx="1069" uly="753" lrx="1161" lry="800" points="1068.99,754.88 1160.99,753.12 1160.99,798.13 1068.99,799.88" n="col:0;line:10"/>
+      <zone xml:id="zone_len_gen_040_0" ulx="989" uly="755" lrx="1065" lry="799" points="989.01,755.34 1065.01,754.64 1065.01,798.65 989.01,799.34" n="col:0;line:10"/>
+      <zone xml:id="zone_len_gen_041_0" ulx="1227" uly="795" lrx="1297" lry="843" points="1226.99,795.34 1297.01,794.65 1297.01,842.65 1226.99,843.35" n="col:0;line:11"/>
+      <zone xml:id="zone_len_gen_042_0" ulx="1110" uly="795" lrx="1228" lry="843" points="1110,795.34 1228,794.65 1228,842.65 1110,843.35" n="col:0;line:11"/>
+      <zone xml:id="zone_len_gen_043_0" ulx="968" uly="795" lrx="1109" lry="843" points="968,794.65 1108.99,795.34 1108.99,843.35 968,842.65" n="col:0;line:11"/>
+      <zone xml:id="zone_len_gen_044_0" ulx="1238" uly="839" lrx="1301" lry="872" points="1238,839 1300.99,839 1300.99,871.99 1238,871.99" n="col:0;line:12"/>
+      <zone xml:id="zone_len_gen_045_0" ulx="1147" uly="839" lrx="1240" lry="873" points="1147.01,839.29 1240,840.71 1240,872.71 1147.01,871.29" n="col:0;line:12"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="hbo">
+    <body>
+      <ab type="verse" n="GEN 1:1">
+        <w xml:id="len_gen_001" facs="#zone_len_gen_001_0" corresp="macula:o010010010011 macula:o010010010012" lemma="רֵאשִׁית" lemmaRef="strongs:H9003+H7225" msd="R+Ncfsa" norm="בְּרֵאשִׁית" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">בְּרֵאשִׁ֖ית</w>
+        <w xml:id="len_gen_002" facs="#zone_len_gen_002_0" corresp="macula:o010010010021" lemma="בָּרָא" lemmaRef="strongs:H1254" msd="Vqp3ms" norm="בָּרָא" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">בָּרָ֣א</w>
+        <w xml:id="len_gen_003" facs="#zone_len_gen_003_0" corresp="macula:o010010010031" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">אֱלֹהִ֑ים</w>
+        <w xml:id="len_gen_004" facs="#zone_len_gen_004_0" corresp="macula:o010010010041" lemma="אֵת" lemmaRef="strongs:H0853" msd="To" norm="אֵת" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">אֵ֥ת</w>
+        <w xml:id="len_gen_005" facs="#zone_len_gen_005_0" corresp="macula:o010010010051 macula:o010010010052" lemma="שָׁמַיִם" lemmaRef="strongs:H9009+H8064" msd="Td+Ncmpa" norm="הַשָּׁמַיִם" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">הַשָּׁמַ֖יִם</w>
+        <w xml:id="len_gen_006" facs="#zone_len_gen_006_0" corresp="macula:o010010010061 macula:o010010010062" lemma="אֵת" lemmaRef="strongs:H9001+H0853" msd="C+To" norm="וְאֵת" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">וְאֵ֥ת</w>
+        <w xml:id="len_gen_007" facs="#zone_len_gen_007_0" corresp="macula:o010010010071 macula:o010010010072" lemma="אֶרֶץ" lemmaRef="strongs:H9009+H0776" msd="Td+Ncbsa" norm="הָאָרֶץ" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">הָאָֽרֶץ׃</w>
+      </ab>
+      <ab type="verse" n="GEN 1:2">
+        <w xml:id="len_gen_008" facs="#zone_len_gen_008_0" corresp="macula:o010010020011 macula:o010010020012 macula:o010010020013" lemma="אֶרֶץ" lemmaRef="strongs:H9001+H9009+H0776" msd="C+Td+Ncbsa" norm="וְהָאָרֶץ" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וְהָאָ֗רֶץ</w>
+        <w xml:id="len_gen_009" facs="#zone_len_gen_009_0" corresp="macula:o010010020021" lemma="הָיָה" lemmaRef="strongs:H1961" msd="Vqp3fs" norm="הָיְתָה" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">הָיְתָ֥ה</w>
+        <w xml:id="len_gen_010" facs="#zone_len_gen_010_0" corresp="macula:o010010020031" lemma="תֹּהוּ" lemmaRef="strongs:H8414" msd="Ncmsa" norm="תֹהוּ" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">תֹ֙הוּ֙</w>
+        <w xml:id="len_gen_011" facs="#zone_len_gen_011_0" corresp="macula:o010010020041 macula:o010010020042" lemma="בֹּהוּ" lemmaRef="strongs:H9001+H0922" msd="C+Ncmsa" norm="וָבֹהוּ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וָבֹ֔הוּ</w>
+        <w xml:id="len_gen_012" facs="#zone_len_gen_012_0" corresp="macula:o010010020051 macula:o010010020052" lemma="חֹשֶׁךְ" lemmaRef="strongs:H9001+H2822" msd="C+Ncmsa" norm="וְחֹשֶׁךְ" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וְחֹ֖שֶׁךְ</w>
+        <w xml:id="len_gen_013" facs="#zone_len_gen_013_0" corresp="macula:o010010020061 macula:o010010020071" lemma="עַל + פָּנִים" lemmaRef="strongs:H5921+H6440" msd="R+Ncbpc" norm="עַל־פְּנֵי" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">עַל־פְּנֵ֣י</w>
+        <w xml:id="len_gen_014" facs="#zone_len_gen_014_0" corresp="macula:o010010020081" lemma="תְּהוֹם" lemmaRef="strongs:H8415" msd="Ncbsa" norm="תְהוֹם" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">תְה֑וֹם</w>
+        <w xml:id="len_gen_015" facs="#zone_len_gen_015_0" corresp="macula:o010010020091 macula:o010010020092" lemma="רוּחַ" lemmaRef="strongs:H9001+H7307" msd="C+Ncbsc" norm="וְרוּחַ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וְר֣וּחַ</w>
+        <w xml:id="len_gen_016" facs="#zone_len_gen_016_0" corresp="macula:o010010020101" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">אֱלֹהִ֔ים</w>
+        <w xml:id="len_gen_017" facs="#zone_len_gen_017_0" corresp="macula:o010010020111" lemma="רָחַף" lemmaRef="strongs:H7363" msd="Vprfsa" norm="מְרַחֶפֶת" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">מְרַחֶ֖פֶת</w>
+        <w xml:id="len_gen_018" facs="#zone_len_gen_018_0" corresp="macula:o010010020121 macula:o010010020131" lemma="עַל + פָּנִים" lemmaRef="strongs:H5921+H6440" msd="R+Ncbpc" norm="עַל־פְּנֵי" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">עַל־פְּנֵ֥י</w>
+        <w xml:id="len_gen_019" facs="#zone_len_gen_019_0" corresp="macula:o010010020141 macula:o010010020142" lemma="מַיִם" lemmaRef="strongs:H9009+H4325" msd="Td+Ncmpa" norm="הַמָּיִם" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">הַמָּֽיִם׃</w>
+      </ab>
+      <ab type="verse" n="GEN 1:3">
+        <w xml:id="len_gen_020" facs="#zone_len_gen_020_0" corresp="macula:o010010030011 macula:o010010030012" lemma="אָמַר" lemmaRef="strongs:H9001+H0559" msd="C+Vqw3ms" norm="וַיֹּאמֶר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וַיֹּ֥אמֶר</w>
+        <w xml:id="len_gen_021" facs="#zone_len_gen_021_0" corresp="macula:o010010030021" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">אֱלֹהִ֖ים</w>
+        <w xml:id="len_gen_022" facs="#zone_len_gen_022_0" corresp="macula:o010010030031" lemma="הָיָה" lemmaRef="strongs:H1961" msd="Vqj3ms" norm="יְהִי" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">יְהִ֣י</w>
+        <w xml:id="len_gen_023" facs="#zone_len_gen_023_0" corresp="macula:o010010030041" lemma="אוֹר" lemmaRef="strongs:H0216" msd="Ncbsa" norm="אוֹר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">א֑וֹר</w>
+        <w xml:id="len_gen_024" facs="#zone_len_gen_024_0" corresp="macula:o010010030051 macula:o010010030052 macula:o010010030061" lemma="הָיָה + אוֹר" lemmaRef="strongs:H9001+H1961+H0216" msd="C+Vqw3ms+Ncbsa" norm="וַיְהִי־אוֹר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וַֽיְהִי־אֽוֹר׃</w>
+      </ab>
+      <ab type="verse" n="GEN 1:4">
+        <w xml:id="len_gen_025" facs="#zone_len_gen_025_0" corresp="macula:o010010040011 macula:o010010040012" lemma="רָאָה" lemmaRef="strongs:H9001+H7200" msd="C+Vqw3ms" norm="וַיַּרְא" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וַיַּ֧רְא</w>
+        <w xml:id="len_gen_026" facs="#zone_len_gen_026_0" corresp="macula:o010010040021" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">אֱלֹהִ֛ים</w>
+        <w xml:id="len_gen_027" facs="#zone_len_gen_027_0" corresp="macula:o010010040031 macula:o010010040041 macula:o010010040042" lemma="אֵת + אוֹר" lemmaRef="strongs:H0853+H9009+H0216" msd="To+Td+Ncbsa" norm="אֶת־הָאוֹר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">אֶת־הָא֖וֹר</w>
+        <w xml:id="len_gen_028" facs="#zone_len_gen_028_0" corresp="macula:o010010040051 macula:o010010040061" lemma="כִּי + טוֹב" lemmaRef="strongs:H3588+H2896" msd="C+Aamsa" norm="כִּי־טוֹב" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">כִּי־ט֑וֹב</w>
+        <w xml:id="len_gen_029" facs="#zone_len_gen_029_0" corresp="macula:o010010040071 macula:o010010040072" lemma="בָּדַל" lemmaRef="strongs:H9001+H0914" msd="C+Vhw3ms" norm="וַיַּבְדֵּל" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וַיַּבְדֵּ֣ל</w>
+        <w xml:id="len_gen_030" facs="#zone_len_gen_030_0" corresp="macula:o010010040081" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">אֱלֹהִ֔ים</w>
+        <w xml:id="len_gen_031" facs="#zone_len_gen_031_0" corresp="macula:o010010040091" lemma="בֵּין" lemmaRef="strongs:H0996" msd="R" norm="בֵּין" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">בֵּ֥ין</w>
+        <w xml:id="len_gen_032" facs="#zone_len_gen_032_0" corresp="macula:o010010040101 macula:o010010040102" lemma="אוֹר" lemmaRef="strongs:H9009+H0216" msd="Td+Ncbsa" norm="הָאוֹר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">הָא֖וֹר</w>
+        <w xml:id="len_gen_033" facs="#zone_len_gen_033_0" corresp="macula:o010010040111 macula:o010010040112" lemma="בֵּין" lemmaRef="strongs:H9001+H0996" msd="C+R" norm="וּבֵין" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וּבֵ֥ין</w>
+        <w xml:id="len_gen_034" facs="#zone_len_gen_034_0" corresp="macula:o010010040121 macula:o010010040122" lemma="חֹשֶׁךְ" lemmaRef="strongs:H9009+H2822" msd="Td+Ncmsa" norm="הַחֹשֶׁךְ" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">הַחֹֽשֶׁךְ׃</w>
+      </ab>
+      <ab type="verse" n="GEN 1:5">
+        <w xml:id="len_gen_035" facs="#zone_len_gen_035_0" corresp="macula:o010010050011 macula:o010010050012" lemma="קָרָא" lemmaRef="strongs:H9001+H7121" msd="C+Vqw3ms" norm="וַיִּקְרָא" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וַיִּקְרָ֨א</w>
+        <w xml:id="len_gen_036" facs="#zone_len_gen_036_0" corresp="macula:o010010050021" lemma="אֱלֹהִים" lemmaRef="strongs:H0430" msd="Ncmpa" norm="אֱלֹהִים" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">אֱלֹהִ֤ים</w>
+        <w xml:id="len_gen_037" facs="#zone_len_gen_037_0" corresp="macula:o010010050031 macula:o010010050032 macula:o010010050033" lemma="אוֹר" lemmaRef="strongs:H9005+H9009+H0216" msd="R+Td+Ncbsa" norm="לָאוֹר" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">לָא֣וֹר</w>
+        <w xml:id="len_gen_038" facs="#zone_len_gen_038_0" corresp="macula:o010010050041" lemma="יוֹם" lemmaRef="strongs:H3117" msd="Ncmsa" norm="יוֹם" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">י֔וֹם</w>
+        <w xml:id="len_gen_039" facs="#zone_len_gen_039_0" corresp="macula:o010010050051 macula:o010010050052 macula:o010010050053 macula:o010010050054" lemma="חֹשֶׁךְ" lemmaRef="strongs:H9001+H9005+H9009+H2822" msd="C+R+Td+Ncmsa" norm="וְלַחֹשֶׁךְ" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">וְלַחֹ֖שֶׁךְ</w>
+        <w xml:id="len_gen_040" facs="#zone_len_gen_040_0" corresp="macula:o010010050061" lemma="קָרָא" lemmaRef="strongs:H7121" msd="Vqp3ms" norm="קָרָא" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">קָ֣רָא</w>
+        <w xml:id="len_gen_041" facs="#zone_len_gen_041_0" corresp="macula:o010010050071" lemma="לַיְלָה" lemmaRef="strongs:H3915" msd="Ncmsa" norm="לָיְלָה" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">לָ֑יְלָה</w>
+        <w xml:id="len_gen_042" facs="#zone_len_gen_042_0" corresp="macula:o010010050081 macula:o010010050082 macula:o010010050091" lemma="הָיָה + עֶרֶב" lemmaRef="strongs:H9001+H1961+H6153" msd="C+Vqw3ms+Ncmsa" norm="וַיְהִי־עֶרֶב" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וַֽיְהִי־עֶ֥רֶב</w>
+        <w xml:id="len_gen_043" facs="#zone_len_gen_043_0" corresp="macula:o010010050101 macula:o010010050102 macula:o010010050111" lemma="הָיָה + בֹּקֶר" lemmaRef="strongs:H9001+H1961+H1242" msd="C+Vqw3ms+Ncmsa" norm="וַיְהִי־בֹקֶר" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">וַֽיְהִי־בֹ֖קֶר</w>
+        <w xml:id="len_gen_044" facs="#zone_len_gen_044_0" corresp="macula:o010010050121" lemma="יוֹם" lemmaRef="strongs:H3117" msd="Ncmsa" norm="יוֹם" type="exact" hand="#original" cert="0.96" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">י֥וֹם</w>
+        <w xml:id="len_gen_045" facs="#zone_len_gen_045_0" corresp="macula:o010010050131" lemma="אֶחָד" lemmaRef="strongs:H0259" msd="Acmsa" norm="אֶחָד" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">אֶחָֽד׃</w>
+      </ab>
+    </body>
+  </text>
+  <standOff>
+    <listAnnotation type="glosses">
+      <note target="#len_gen_001" xml:lang="en">In beginning</note>
+      <note target="#len_gen_002" xml:lang="en">created</note>
+      <note target="#len_gen_003" xml:lang="en">God</note>
+      <note target="#len_gen_004" xml:lang="en">[OBJ]</note>
+      <note target="#len_gen_005" xml:lang="en">the heavens</note>
+      <note target="#len_gen_006" xml:lang="en">and [OBJ]</note>
+      <note target="#len_gen_007" xml:lang="en">the earth</note>
+      <note target="#len_gen_008" xml:lang="en">And the earth</note>
+      <note target="#len_gen_009" xml:lang="en">was</note>
+      <note target="#len_gen_010" xml:lang="en">formlessness</note>
+      <note target="#len_gen_011" xml:lang="en">and void</note>
+      <note target="#len_gen_012" xml:lang="en">and darkness</note>
+      <note target="#len_gen_013" xml:lang="en">over face of</note>
+      <note target="#len_gen_014" xml:lang="en">deep</note>
+      <note target="#len_gen_015" xml:lang="en">and Spirit of</note>
+      <note target="#len_gen_016" xml:lang="en">God</note>
+      <note target="#len_gen_017" xml:lang="en">hovering</note>
+      <note target="#len_gen_018" xml:lang="en">over face of</note>
+      <note target="#len_gen_019" xml:lang="en">the waters</note>
+      <note target="#len_gen_020" xml:lang="en">And said</note>
+      <note target="#len_gen_021" xml:lang="en">God</note>
+      <note target="#len_gen_022" xml:lang="en">Let there be</note>
+      <note target="#len_gen_023" xml:lang="en">light</note>
+      <note target="#len_gen_024" xml:lang="en">and there was light</note>
+      <note target="#len_gen_025" xml:lang="en">And saw</note>
+      <note target="#len_gen_026" xml:lang="en">God</note>
+      <note target="#len_gen_027" xml:lang="en">[OBJ] the light</note>
+      <note target="#len_gen_028" xml:lang="en">that good</note>
+      <note target="#len_gen_029" xml:lang="en">and separated</note>
+      <note target="#len_gen_030" xml:lang="en">God</note>
+      <note target="#len_gen_031" xml:lang="en">between</note>
+      <note target="#len_gen_032" xml:lang="en">the light</note>
+      <note target="#len_gen_033" xml:lang="en">and between</note>
+      <note target="#len_gen_034" xml:lang="en">the darkness</note>
+      <note target="#len_gen_035" xml:lang="en">And called</note>
+      <note target="#len_gen_036" xml:lang="en">God</note>
+      <note target="#len_gen_037" xml:lang="en">to the light</note>
+      <note target="#len_gen_038" xml:lang="en">Day</note>
+      <note target="#len_gen_039" xml:lang="en">and to the darkness</note>
+      <note target="#len_gen_040" xml:lang="en">he called</note>
+      <note target="#len_gen_041" xml:lang="en">Night</note>
+      <note target="#len_gen_042" xml:lang="en">and there was evening</note>
+      <note target="#len_gen_043" xml:lang="en">and there was morning</note>
+      <note target="#len_gen_044" xml:lang="en">day</note>
+      <note target="#len_gen_045" xml:lang="en">one</note>
+    </listAnnotation>
+    <listAnnotation type="moe-experts">
+      <note target="#len_gen_001" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=בְּרֵאשִׁ֖ית; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_002" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=בָּרָ֣א; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_003" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=אֱלֹהִ֑ים; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_004" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=אֵ֥ת; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_005" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=הַשָּׁמַ֖יִם; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_006" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=וְאֵ֥ת; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_007" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=הָאָֽרֶץ׃; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_008" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=וְהָאָ֗רֶץ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_009" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=הָיְתָ֥ה; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_010" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=תֹ֙הוּ֙; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_011" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=וָבֹ֔הוּ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_012" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=וְחֹ֖שֶׁךְ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_013" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=עַל־פְּנֵ֣י; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_014" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=תְה֑וֹם; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_015" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=וְר֣וּחַ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_016" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אֱלֹהִ֔ים; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_017" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=מְרַחֶ֖פֶת; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_018" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=עַל־פְּנֵ֥י; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_019" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אלהים מרחפת על פני; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_020" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אלהים מרחפת על פני; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_021" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אֱלֹהִ֖ים; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_022" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=אלהים מרחפת על פני; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_023" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=המים ויאמר אלהים י; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_024" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=המים ויאמר אלהים י; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_025" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=המים ויאמר אלהים י; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_026" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=אֱלֹהִ֛ים; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_027" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אור ויהי אור וירא ; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_028" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=אור ויהי אור וירא ; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_029" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=אור ויהי אור וירא ; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_030" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=את האור כי טוב ויב; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_031" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=את האור כי טוב ויב; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_032" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=הָא֖וֹר; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_033" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=את האור כי טוב ויב; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_034" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=הַחֹֽשֶׁךְ׃; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_035" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=וַיִּקְרָ֨א; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_036" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=אֱלֹהִ֤ים; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_037" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=לָא֣וֹר; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_038" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=י֔וֹם; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_039" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=לאור יום וליחשך קר; edit_dist=1; damage=false; verdict=stain_uncertain; rationale=Hebrew consonant window mismatch across line-filler margin.</note>
+      <note target="#len_gen_040" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=קָ֣רָא; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_041" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=לָ֑יְלָה; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_042" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=וַֽיְהִי־עֶ֥רֶב; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_043" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=וַֽיְהִי־בֹ֖קֶר; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_044" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.96; layout_snr=0.99; vlm=י֥וֹם; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#len_gen_045" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=אֶחָֽד׃; edit_dist=0; damage=false; verdict=clean_match</note>
+    </listAnnotation>
+  </standOff>
+</TEI>

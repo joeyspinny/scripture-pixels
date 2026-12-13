@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Scripture Pixels: Open Word-Level Biblical Manuscript Alignment & Verification Ecosystem"
+message: "If you use Scripture Pixels, the .spix.json v1.1.0 specification, or the 2-Book Kraken CTC MoE Pilot datasets in your research, please cite this repository."
+type: software
+authors:
+  - alias: "joeyspinny"
+    name: "Joey Spinny"
+  - name: "Scripture Pixels Contributors"
+repository-code: "https://github.com/joeyspinny/scripture-pixels"
+url: "https://joeyspinny.github.io/scripture-pixels/"
+license: MIT
+keywords:
+  - biblical-manuscripts
+  - digital-humanities
+  - paleography
+  - forced-alignment
+  - kraken-ocr
+  - iiif
+  - w3c-web-annotation
+  - tei-xml
+  - scripture-burrito
+  - macula
+  - codex-vaticanus
+  - leningrad-codex
+version: "1.1.0"
+date-released: "2026-12-13"

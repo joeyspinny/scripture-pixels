@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="spix-vaticanus-p1349-jhn-1-1-8">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Codex Vaticanus — p. 1349 (fol. 675r, Col. 3)</title>
+      </titleStmt>
+      <publicationStmt>
+        <availability>
+          <licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0-1.0</licence>
+          <p>Copyright © Biblioteca Apostolica Vaticana (IIIF canvas p1353). Standoff alignment coordinates are CC0-1.0 and reference the institutional IIIF surface without claiming rights over the scan.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <institution>Biblioteca Apostolica Vaticana</institution>
+            <idno>Biblioteca Apostolica Vaticana, Vat.gr.1209 (GA 03 / B)</idno>
+            <msName>Codex Vaticanus</msName>
+          </msIdentifier>
+          <history>
+            <origin>
+              <origDate>c. 300–325 CE</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="scripture-pixels" version="1.1.0">
+          <label>Scripture Pixels Exporter</label>
+        </application>
+      </appInfo>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="vaticanus-vat-gr-1209-p1349" ulx="0" uly="0" lrx="1600" lry="1705" n="p. 1349 (fol. 675r, Col. 3)" corresp="https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/canvas/p1353">
+      <graphic url="https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1209/Vat.gr.1209_1353_pa_1349.jp2" width="1600px" height="1705px"/>
+      <zone xml:id="zone_vat_jhn_001_0" ulx="956" uly="230" lrx="1049" lry="255" points="956,229.65 1049.01,230.35 1049.01,255.36 956,254.64" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_002_0" ulx="1046" uly="230" lrx="1127" lry="255" points="1046,230 1126.99,230 1126.99,255 1046,255" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_003_0" ulx="1126" uly="231" lrx="1170" lry="255" points="1126,230.99 1170,230.99 1170,255 1126,255" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_004_0" ulx="1167" uly="230" lrx="1189" lry="251" points="1166.99,230 1189.01,230 1189.01,250.99 1166.99,250.99" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_005_0" ulx="1185" uly="234" lrx="1279" lry="251" points="1184.99,233.99 1278.99,233.99 1278.99,250.99 1184.99,250.99" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_006_0" ulx="1280" uly="230" lrx="1329" lry="255" points="1280,230.35 1328.99,229.65 1328.99,254.64 1280,255.36" n="col:2;line:0"/>
+      <zone xml:id="zone_vat_jhn_007_0" ulx="1011" uly="251" lrx="1031" lry="279" points="1010.99,251.3 1031.01,252.7 1031.01,278.7 1010.99,277.3" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_008_0" ulx="1029" uly="251" lrx="1104" lry="287" points="1028.99,250.99 1104,250.99 1104,287 1028.99,287" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_009_0" ulx="1103" uly="251" lrx="1159" lry="287" points="1102.99,251.35 1158.99,250.65 1158.99,286.64 1102.99,287.34" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_010_0" ulx="1157" uly="252" lrx="1232" lry="287" points="1157.01,251.66 1232,252.36 1232,287.34 1157.01,286.64" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_011_0" ulx="1231" uly="252" lrx="1291" lry="288" points="1231.01,252.48 1291.01,253.53 1291.01,287.53 1231.01,286.47" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_012_0" ulx="1287" uly="251" lrx="1325" lry="275" points="1286.99,251.35 1324.99,250.65 1324.99,274.66 1286.99,275.36" n="col:2;line:1"/>
+      <zone xml:id="zone_vat_jhn_013_0" ulx="1010" uly="284" lrx="1058" lry="310" points="1010,284.34 1058,283.64 1058,309.65 1010,310.34" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_014_0" ulx="1057" uly="285" lrx="1096" lry="310" points="1057.01,285.35 1096,284.65 1096,309.65 1057.01,310.34" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_015_0" ulx="1098" uly="283" lrx="1138" lry="310" points="1098,283 1138,283 1138,310 1098,310" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_016_0" ulx="1139" uly="284" lrx="1158" lry="311" points="1139.01,284.29 1158,285.71 1158,310.7 1139.01,309.3" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_017_0" ulx="1159" uly="283" lrx="1249" lry="309" points="1158.99,283 1249.01,283 1249.01,309 1158.99,309" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_018_0" ulx="1251" uly="284" lrx="1336" lry="309" points="1250.99,284 1336,284 1336,309 1250.99,309" n="col:2;line:2"/>
+      <zone xml:id="zone_vat_jhn_019_0" ulx="1009" uly="305" lrx="1052" lry="336" points="1008.99,305.3 1052,306.7 1052,335.7 1008.99,334.3" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_020_0" ulx="1048" uly="306" lrx="1089" lry="333" points="1048,306 1089.01,306 1089.01,333 1048,333" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_021_0" ulx="1089" uly="306" lrx="1166" lry="336" points="1089.01,306 1166,306 1166,336 1089.01,336" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_022_0" ulx="1163" uly="308" lrx="1238" lry="336" points="1163.01,308.01 1238,308.01 1238,336 1163.01,336" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_023_0" ulx="1238" uly="307" lrx="1286" lry="335" points="1238,307.17 1286,306.83 1286,334.83 1238,335.17" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_024_0" ulx="1282" uly="307" lrx="1328" lry="334" points="1282,307.34 1328,306.64 1328,333.65 1282,334.35" n="col:2;line:3"/>
+      <zone xml:id="zone_vat_jhn_025_0" ulx="1009" uly="332" lrx="1115" lry="358" points="1008.99,332.36 1115.01,331.66 1115.01,357.66 1008.99,358.36" n="col:2;line:4"/>
+      <zone xml:id="zone_vat_jhn_026_0" ulx="1115" uly="331" lrx="1135" lry="350" points="1115.01,331.3 1134.99,332.7 1134.99,349.7 1115.01,348.3" n="col:2;line:4"/>
+      <zone xml:id="zone_vat_jhn_027_0" ulx="1134" uly="331" lrx="1228" lry="361" points="1134,332.7 1228,331.3 1228,359.29 1134,360.69" n="col:2;line:4"/>
+      <zone xml:id="zone_vat_jhn_028_0" ulx="1224" uly="333" lrx="1320" lry="360" points="1224,332.65 1320,333.34 1320,360.35 1224,359.65" n="col:2;line:4"/>
+      <zone xml:id="zone_vat_jhn_028_1" ulx="1000" uly="357" lrx="1044" lry="387" points="1000,357.13 1044,358.87 1044,386.88 1000,385.13" n="col:2;line:5"/>
+      <zone xml:id="zone_vat_jhn_029_0" ulx="1043" uly="356" lrx="1090" lry="375" points="1042.99,356.34 1090,355.65 1090,374.66 1042.99,375.36" n="col:2;line:5"/>
+      <zone xml:id="zone_vat_jhn_030_0" ulx="1087" uly="356" lrx="1172" lry="386" points="1086.99,356.34 1172,355.65 1172,385.65 1086.99,386.35" n="col:2;line:5"/>
+      <zone xml:id="zone_vat_jhn_031_0" ulx="1168" uly="356" lrx="1275" lry="386" points="1168,357.88 1275.01,356.12 1275.01,384.12 1168,385.88" n="col:2;line:5"/>
+      <zone xml:id="zone_vat_jhn_032_0" ulx="1273" uly="358" lrx="1321" lry="386" points="1273.01,358 1321.01,358 1321.01,385.99 1273.01,385.99" n="col:2;line:5"/>
+      <zone xml:id="zone_vat_jhn_032_1" ulx="1008" uly="382" lrx="1091" lry="404" points="1008,383.69 1091.01,382.3 1091.01,402.29 1008,403.69" n="col:2;line:6"/>
+      <zone xml:id="zone_vat_jhn_033_0" ulx="1092" uly="382" lrx="1167" lry="403" points="1092,382.01 1166.99,382.01 1166.99,402.99 1092,402.99" n="col:2;line:6"/>
+      <zone xml:id="zone_vat_jhn_034_0" ulx="1163" uly="382" lrx="1201" lry="399" points="1163.01,382.01 1200.99,382.01 1200.99,399 1163.01,399" n="col:2;line:6"/>
+      <zone xml:id="zone_vat_jhn_035_0" ulx="1198" uly="382" lrx="1210" lry="400" points="1198,382.35 1210,381.65 1210,399.65 1198,400.35" n="col:2;line:6"/>
+      <zone xml:id="zone_vat_jhn_036_0" ulx="1206" uly="383" lrx="1326" lry="403" points="1206,382.99 1326,382.99 1326,402.99 1206,402.99" n="col:2;line:6"/>
+      <zone xml:id="zone_vat_jhn_037_0" ulx="1008" uly="399" lrx="1048" lry="424" points="1008,398.65 1048,399.35 1048,424.36 1008,423.66" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_038_0" ulx="1049" uly="399" lrx="1142" lry="435" points="1049.01,399.35 1142,398.65 1142,434.66 1049.01,435.35" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_039_0" ulx="1142" uly="398" lrx="1211" lry="436" points="1142,399.87 1210.99,398.12 1210.99,434.13 1142,435.88" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_040_0" ulx="1213" uly="399" lrx="1252" lry="433" points="1213.01,398.65 1252,399.35 1252,433.34 1213.01,432.64" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_041_0" ulx="1250" uly="402" lrx="1303" lry="435" points="1250,402 1302.99,402 1302.99,435 1250,435" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_042_0" ulx="1301" uly="400" lrx="1321" lry="423" points="1300.99,399.99 1321.01,399.99 1321.01,422.99 1300.99,422.99" n="col:2;line:7"/>
+      <zone xml:id="zone_vat_jhn_043_0" ulx="1009" uly="433" lrx="1083" lry="452" points="1008.99,433 1083.01,433 1083.01,452 1008.99,452" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_044_0" ulx="1082" uly="431" lrx="1136" lry="450" points="1082,431.35 1136,430.65 1136,449.64 1082,450.34" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_045_0" ulx="1132" uly="431" lrx="1169" lry="452" points="1132,431.13 1168.99,432.88 1168.99,451.88 1132,450.12" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_046_0" ulx="1169" uly="431" lrx="1234" lry="452" points="1168.99,431.01 1234,431.01 1234,452 1168.99,452" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_047_0" ulx="1362" uly="412" lrx="1397" lry="440" points="1362,412.13 1397.01,413.87 1397.01,439.87 1362,438.12" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_048_0" ulx="1395" uly="415" lrx="1477" lry="441" points="1394.99,415.36 1476.99,414.66 1476.99,440.66 1394.99,441.36" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_049_0" ulx="1231" uly="432" lrx="1296" lry="452" points="1231.01,431.65 1296,432.35 1296,452.35 1231.01,451.65" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_050_0" ulx="1292" uly="432" lrx="1333" lry="452" points="1292,432.35 1333.01,431.65 1333.01,451.65 1292,452.35" n="col:2;line:8"/>
+      <zone xml:id="zone_vat_jhn_051_0" ulx="998" uly="448" lrx="1080" lry="478" points="998,449.52 1080,448.48 1080,476.48 998,477.52" n="col:2;line:9"/>
+      <zone xml:id="zone_vat_jhn_052_0" ulx="1082" uly="449" lrx="1122" lry="475" points="1082,448.65 1122,449.35 1122,475.35 1082,474.65" n="col:2;line:9"/>
+      <zone xml:id="zone_vat_jhn_053_0" ulx="1122" uly="449" lrx="1168" lry="478" points="1122,449.13 1168,450.87 1168,477.88 1122,476.12" n="col:2;line:9"/>
+      <zone xml:id="zone_vat_jhn_054_0" ulx="1170" uly="448" lrx="1282" lry="477" points="1170,447.65 1282,448.35 1282,477.35 1170,476.65" n="col:2;line:9"/>
+      <zone xml:id="zone_vat_jhn_055_0" ulx="1279" uly="447" lrx="1332" lry="478" points="1278.99,447.12 1332,448.88 1332,477.88 1278.99,476.12" n="col:2;line:9"/>
+      <zone xml:id="zone_vat_jhn_055_1" ulx="998" uly="473" lrx="1059" lry="507" points="998,472.83 1058.99,473.17 1058.99,507.17 998,506.83" n="col:2;line:10"/>
+      <zone xml:id="zone_vat_jhn_056_0" ulx="1059" uly="473" lrx="1110" lry="498" points="1058.99,473.34 1110,472.64 1110,497.66 1058.99,498.35" n="col:2;line:10"/>
+      <zone xml:id="zone_vat_jhn_057_0" ulx="1113" uly="473" lrx="1132" lry="505" points="1113.01,473.34 1132,472.64 1132,504.65 1113.01,505.34" n="col:2;line:10"/>
+      <zone xml:id="zone_vat_jhn_058_0" ulx="1129" uly="473" lrx="1229" lry="504" points="1128.99,473.34 1228.99,472.64 1228.99,503.66 1128.99,504.36" n="col:2;line:10"/>
+      <zone xml:id="zone_vat_jhn_059_0" ulx="1228" uly="472" lrx="1317" lry="508" points="1228,473.7 1316.99,472.3 1316.99,506.3 1228,507.7" n="col:2;line:10"/>
+      <zone xml:id="zone_vat_jhn_060_0" ulx="1004" uly="502" lrx="1047" lry="530" points="1004,503.71 1047.01,502.29 1047.01,528.29 1004,529.69" n="col:2;line:11"/>
+      <zone xml:id="zone_vat_jhn_061_0" ulx="1047" uly="504" lrx="1231" lry="532" points="1047.01,504 1231.01,504 1231.01,531.99 1047.01,531.99" n="col:2;line:11"/>
+      <zone xml:id="zone_vat_jhn_062_0" ulx="1229" uly="505" lrx="1328" lry="522" points="1228.99,505.34 1328,504.65 1328,521.64 1228.99,522.34" n="col:2;line:11"/>
+      <zone xml:id="zone_vat_jhn_062_1" ulx="999" uly="532" lrx="1045" lry="550" points="999.01,532.3 1044.99,533.7 1044.99,549.69 999.01,548.29" n="col:2;line:12"/>
+      <zone xml:id="zone_vat_jhn_063_0" ulx="1045" uly="528" lrx="1209" lry="558" points="1044.99,527.65 1208.99,528.35 1208.99,558.35 1044.99,557.65" n="col:2;line:12"/>
+      <zone xml:id="zone_vat_jhn_064_0" ulx="1205" uly="529" lrx="1335" lry="557" points="1205.01,529.35 1334.99,528.65 1334.99,556.65 1205.01,557.35" n="col:2;line:12"/>
+      <zone xml:id="zone_vat_jhn_064_1" ulx="1008" uly="554" lrx="1113" lry="582" points="1008,554.01 1113.01,554.01 1113.01,582 1008,582" n="col:2;line:13"/>
+      <zone xml:id="zone_vat_jhn_065_0" ulx="1115" uly="555" lrx="1190" lry="582" points="1115.01,554.65 1190,555.35 1190,582.34 1115.01,581.64" n="col:2;line:13"/>
+      <zone xml:id="zone_vat_jhn_066_0" ulx="1188" uly="556" lrx="1228" lry="579" points="1188,556 1228,556 1228,579 1188,579" n="col:2;line:13"/>
+      <zone xml:id="zone_vat_jhn_067_0" ulx="1228" uly="555" lrx="1330" lry="582" points="1228,554.99 1330,554.99 1330,582 1228,582" n="col:2;line:13"/>
+      <zone xml:id="zone_vat_jhn_068_0" ulx="1007" uly="580" lrx="1098" lry="607" points="1007.01,580.35 1098,579.65 1098,606.66 1007.01,607.36" n="col:2;line:14"/>
+      <zone xml:id="zone_vat_jhn_069_0" ulx="1100" uly="578" lrx="1224" lry="607" points="1100,578.35 1224,577.65 1224,606.66 1100,607.36" n="col:2;line:14"/>
+      <zone xml:id="zone_vat_jhn_070_0" ulx="1222" uly="578" lrx="1322" lry="604" points="1222,578 1322,578 1322,604 1222,604" n="col:2;line:14"/>
+      <zone xml:id="zone_vat_jhn_071_0" ulx="1007" uly="603" lrx="1112" lry="630" points="1007.01,603.35 1112,602.65 1112,629.66 1007.01,630.36" n="col:2;line:15"/>
+      <zone xml:id="zone_vat_jhn_072_0" ulx="1113" uly="605" lrx="1156" lry="623" points="1113.01,605.17 1156,604.83 1156,622.82 1113.01,623.18" n="col:2;line:15"/>
+      <zone xml:id="zone_vat_jhn_073_0" ulx="1152" uly="604" lrx="1325" lry="631" points="1152,604.35 1324.99,603.66 1324.99,630.65 1152,631.34" n="col:2;line:15"/>
+      <zone xml:id="zone_vat_jhn_074_0" ulx="1002" uly="628" lrx="1042" lry="655" points="1002,627.64 1042,628.34 1042,655.35 1002,654.65" n="col:2;line:16"/>
+      <zone xml:id="zone_vat_jhn_075_0" ulx="1042" uly="627" lrx="1221" lry="655" points="1042,627.35 1221.01,626.66 1221.01,654.65 1042,655.35" n="col:2;line:16"/>
+      <zone xml:id="zone_vat_jhn_076_0" ulx="1219" uly="627" lrx="1291" lry="655" points="1218.99,627 1291.01,627 1291.01,654.99 1218.99,654.99" n="col:2;line:16"/>
+      <zone xml:id="zone_vat_jhn_077_0" ulx="1287" uly="628" lrx="1338" lry="654" points="1286.99,627.64 1338,628.34 1338,654.34 1286.99,653.65" n="col:2;line:16"/>
+      <zone xml:id="zone_vat_jhn_078_0" ulx="998" uly="650" lrx="1119" lry="680" points="998,651.7 1118.99,650.3 1118.99,678.3 998,679.7" n="col:2;line:17"/>
+      <zone xml:id="zone_vat_jhn_079_0" ulx="1117" uly="651" lrx="1158" lry="672" points="1116.99,650.65 1158,651.34 1158,672.35 1116.99,671.65" n="col:2;line:17"/>
+      <zone xml:id="zone_vat_jhn_080_0" ulx="1160" uly="650" lrx="1302" lry="680" points="1160,651.7 1302,650.3 1302,678.3 1160,679.7" n="col:2;line:17"/>
+      <zone xml:id="zone_vat_jhn_081_0" ulx="1303" uly="651" lrx="1335" lry="667" points="1302.99,651.34 1334.99,650.65 1334.99,666.65 1302.99,667.35" n="col:2;line:17"/>
+      <zone xml:id="zone_vat_jhn_081_1" ulx="1008" uly="675" lrx="1191" lry="704" points="1008,674.65 1191.01,675.35 1191.01,704.35 1008,703.65" n="col:2;line:18"/>
+      <zone xml:id="zone_vat_jhn_082_0" ulx="1193" uly="677" lrx="1224" lry="694" points="1192.99,677 1224,677 1224,694 1192.99,694" n="col:2;line:18"/>
+      <zone xml:id="zone_vat_jhn_083_0" ulx="1225" uly="675" lrx="1321" lry="704" points="1224.99,674.99 1321.01,674.99 1321.01,703.99 1224.99,703.99" n="col:2;line:18"/>
+      <zone xml:id="zone_vat_jhn_084_0" ulx="999" uly="701" lrx="1072" lry="721" points="999.01,701.3 1072,702.7 1072,720.7 999.01,719.31" n="col:2;line:19"/>
+      <zone xml:id="zone_vat_jhn_085_0" ulx="1073" uly="700" lrx="1115" lry="719" points="1073.01,699.65 1115.01,700.35 1115.01,719.36 1073.01,718.66" n="col:2;line:19"/>
+      <zone xml:id="zone_vat_jhn_086_0" ulx="1117" uly="700" lrx="1228" lry="719" points="1116.99,700.35 1228,699.65 1228,718.66 1116.99,719.36" n="col:2;line:19"/>
+      <zone xml:id="zone_vat_jhn_087_0" ulx="1229" uly="700" lrx="1273" lry="721" points="1228.99,701.69 1273.01,700.29 1273.01,719.31 1228.99,720.7" n="col:2;line:19"/>
+      <zone xml:id="zone_vat_jhn_088_0" ulx="1271" uly="700" lrx="1338" lry="720" points="1271.01,700 1338,700 1338,720 1271.01,720" n="col:2;line:19"/>
+      <zone xml:id="zone_vat_jhn_089_0" ulx="1007" uly="716" lrx="1071" lry="753" points="1007.01,715.66 1071.01,716.36 1071.01,753.35 1007.01,752.66" n="col:2;line:20"/>
+      <zone xml:id="zone_vat_jhn_090_0" ulx="1071" uly="715" lrx="1121" lry="754" points="1071.01,715.3 1121.01,716.7 1121.01,753.7 1071.01,752.3" n="col:2;line:20"/>
+      <zone xml:id="zone_vat_jhn_091_0" ulx="1117" uly="716" lrx="1300" lry="753" points="1116.99,716.36 1300,715.66 1300,752.66 1116.99,753.35" n="col:2;line:20"/>
+      <zone xml:id="zone_vat_jhn_092_0" ulx="1298" uly="715" lrx="1338" lry="754" points="1298,715.13 1338,716.87 1338,753.88 1298,752.13" n="col:2;line:20"/>
+      <zone xml:id="zone_vat_jhn_092_1" ulx="1008" uly="749" lrx="1043" lry="780" points="1008,750.88 1042.99,749.13 1042.99,778.13 1008,779.87" n="col:2;line:21"/>
+      <zone xml:id="zone_vat_jhn_093_0" ulx="1039" uly="751" lrx="1097" lry="779" points="1039.01,751.34 1097.01,750.64 1097.01,778.66 1039.01,779.36" n="col:2;line:21"/>
+      <zone xml:id="zone_vat_jhn_094_0" ulx="1093" uly="749" lrx="1201" lry="779" points="1092.99,749.35 1200.99,748.65 1200.99,778.66 1092.99,779.36" n="col:2;line:21"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="grc">
+    <body>
+      <ab type="verse" n="JHN 1:1">
+        <w xml:id="vat_jhn_001" facs="#zone_vat_jhn_001_0" corresp="macula:n43001001001" lemma="ἐν" lemmaRef="strongs:G1722" msd="PREP" norm="ἐν" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΕΝ</w>
+        <w xml:id="vat_jhn_002" facs="#zone_vat_jhn_002_0" corresp="macula:n43001001002" lemma="ἀρχή" lemmaRef="strongs:G0746" msd="N-DSF" norm="ἀρχῇ" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΑΡΧΗ</w>
+        <w xml:id="vat_jhn_003" facs="#zone_vat_jhn_003_0" corresp="macula:n43001001003" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΗΝ</w>
+        <w xml:id="vat_jhn_004" facs="#zone_vat_jhn_004_0" corresp="macula:n43001001004" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSM" norm="ὁ" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">Ο</w>
+        <w xml:id="vat_jhn_005" facs="#zone_vat_jhn_005_0" corresp="macula:n43001001005" lemma="λόγος" lemmaRef="strongs:G3056" msd="N-NSM" norm="λόγος" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΛΟΓΟΣ</w>
+        <w xml:id="vat_jhn_006" facs="#zone_vat_jhn_006_0" corresp="macula:n43001001006" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΚΑΙ</w>
+        <w xml:id="vat_jhn_007" facs="#zone_vat_jhn_007_0" corresp="macula:n43001001007" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSM" norm="ὁ" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">Ο</w>
+        <w xml:id="vat_jhn_008" facs="#zone_vat_jhn_008_0" corresp="macula:n43001001008" lemma="λόγος" lemmaRef="strongs:G3056" msd="N-NSM" norm="λόγος" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΛΟΓΟΣ</w>
+        <w xml:id="vat_jhn_009" facs="#zone_vat_jhn_009_0" corresp="macula:n43001001009" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΗΝ</w>
+        <w xml:id="vat_jhn_010" facs="#zone_vat_jhn_010_0" corresp="macula:n43001001010" lemma="πρός" lemmaRef="strongs:G4314" msd="PREP" norm="πρός" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΠΡΟΣ</w>
+        <w xml:id="vat_jhn_011" facs="#zone_vat_jhn_011_0" corresp="macula:n43001001011" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-ASM" norm="τόν" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΤΟΝ</w>
+        <w xml:id="vat_jhn_012" facs="#zone_vat_jhn_012_0" corresp="macula:n43001001012" lemma="θεός" lemmaRef="strongs:G2316" msd="N-ASM" norm="θεόν" type="nomen_sacrum" hand="#original" cert="1" ana="#rel-nomen_sacrum #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa"><abbr type="nomSac">Θ̅Ν̅</abbr></w>
+        <w xml:id="vat_jhn_013" facs="#zone_vat_jhn_013_0" corresp="macula:n43001001013" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΚΑΙ</w>
+        <w xml:id="vat_jhn_014" facs="#zone_vat_jhn_014_0" corresp="macula:n43001001014" lemma="θεός" lemmaRef="strongs:G2316" msd="N-NSM" norm="θεός" type="nomen_sacrum" hand="#original" cert="1" ana="#rel-nomen_sacrum #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa"><abbr type="nomSac">Θ̅Σ̅</abbr></w>
+        <w xml:id="vat_jhn_015" facs="#zone_vat_jhn_015_0" corresp="macula:n43001001015" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΗΝ</w>
+        <w xml:id="vat_jhn_016" facs="#zone_vat_jhn_016_0" corresp="macula:n43001001016" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSM" norm="ὁ" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">Ο</w>
+        <w xml:id="vat_jhn_017" facs="#zone_vat_jhn_017_0" corresp="macula:n43001001017" lemma="λόγος" lemmaRef="strongs:G3056" msd="N-NSM" norm="λόγος" type="exact" hand="#original" cert="1" ana="#rel-exact #hand-original #status-human_verified #tier-tier1_consensus #verdict-clean_match" resp="scripture-pixels-qa">ΛΟΓΟΣ</w>
+      </ab>
+      <ab type="verse" n="JHN 1:2">
+        <w xml:id="vat_jhn_018" facs="#zone_vat_jhn_018_0" corresp="macula:n43001002001" lemma="οὗτος" lemmaRef="strongs:G3778" msd="D-NSM" norm="οὗτος" type="exact" hand="#original" cert="0.893" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΟΥΤΟΣ</w>
+        <w xml:id="vat_jhn_019" facs="#zone_vat_jhn_019_0" corresp="macula:n43001002002" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="0.883" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΗΝ</w>
+        <w xml:id="vat_jhn_020" facs="#zone_vat_jhn_020_0" corresp="macula:n43001002003" lemma="ἐν" lemmaRef="strongs:G1722" msd="PREP" norm="ἐν" type="exact" hand="#original" cert="0.899" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΝ</w>
+        <w xml:id="vat_jhn_021" facs="#zone_vat_jhn_021_0" corresp="macula:n43001002004" lemma="ἀρχή" lemmaRef="strongs:G0746" msd="N-DSF" norm="ἀρχῇ" type="exact" hand="#original" cert="0.942" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΡΧΗ</w>
+        <w xml:id="vat_jhn_022" facs="#zone_vat_jhn_022_0" corresp="macula:n43001002005" lemma="πρός" lemmaRef="strongs:G4314" msd="PREP" norm="πρός" type="exact" hand="#original" cert="0.878" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΠΡΟΣ</w>
+        <w xml:id="vat_jhn_023" facs="#zone_vat_jhn_023_0" corresp="macula:n43001002006" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-ASM" norm="τόν" type="exact" hand="#original" cert="0.914" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΤΟΝ</w>
+        <w xml:id="vat_jhn_024" facs="#zone_vat_jhn_024_0" corresp="macula:n43001002007" lemma="θεός" lemmaRef="strongs:G2316" msd="N-ASM" norm="θεόν" type="nomen_sacrum" hand="#original" cert="0.849" ana="#rel-nomen_sacrum #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match"><abbr type="nomSac">Θ̅Ν̅</abbr></w>
+      </ab>
+      <ab type="verse" n="JHN 1:3">
+        <w xml:id="vat_jhn_025" facs="#zone_vat_jhn_025_0" corresp="macula:n43001003001" lemma="πᾶς" lemmaRef="strongs:G3956" msd="A-NPN" norm="πάντα" type="exact" hand="#original" cert="0.858" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΠΑΝΤΑ</w>
+        <w xml:id="vat_jhn_026" facs="#zone_vat_jhn_026_0" corresp="macula:n43001003002" lemma="διά" lemmaRef="strongs:G1223" msd="PREP" norm="δι’" type="orthographic" hand="#original" cert="0.877" ana="#rel-orthographic #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΔΙ</w>
+        <w xml:id="vat_jhn_027" facs="#zone_vat_jhn_027_0" corresp="macula:n43001003003" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-GSM" norm="αὐτοῦ" type="exact" hand="#original" cert="0.835" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΥΤΟΥ</w>
+        <w xml:id="vat_jhn_028" facs="#zone_vat_jhn_028_0 #zone_vat_jhn_028_1" corresp="macula:n43001003004" lemma="γίνομαι" lemmaRef="strongs:G1096" msd="V-2ADI-3S" norm="ἐγένετο" type="exact" hand="#original" cert="0.889" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΓΕΝΕΤΟ</w>
+        <w xml:id="vat_jhn_029" facs="#zone_vat_jhn_029_0" corresp="macula:n43001003005" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="0.902" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΚΑΙ</w>
+        <w xml:id="vat_jhn_030" facs="#zone_vat_jhn_030_0" corresp="macula:n43001003006" lemma="χωρίς" lemmaRef="strongs:G5565" msd="ADV" norm="χωρίς" type="exact" hand="#original" cert="0.94" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΧΩΡΙΣ</w>
+        <w xml:id="vat_jhn_031" facs="#zone_vat_jhn_031_0" corresp="macula:n43001003007" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-GSM" norm="αὐτοῦ" type="exact" hand="#original" cert="0.832" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΥΤΟΥ</w>
+        <w xml:id="vat_jhn_032" facs="#zone_vat_jhn_032_0 #zone_vat_jhn_032_1" corresp="macula:n43001003008" lemma="γίνομαι" lemmaRef="strongs:G1096" msd="V-2ADI-3S" norm="ἐγένετο" type="exact" hand="#original" cert="0.865" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-orthographic">ΕΓΕΝΕΤΟ</w>
+        <w xml:id="vat_jhn_033" facs="#zone_vat_jhn_033_0" corresp="macula:n43001003009" lemma="οὐδέ" lemmaRef="strongs:G3761" msd="CONJ-N" norm="οὐδέ" type="exact" hand="#original" cert="0.943" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΟΥΔΕ</w>
+        <w xml:id="vat_jhn_034" facs="#zone_vat_jhn_034_0" corresp="macula:n43001003010" lemma="εἷς" lemmaRef="strongs:G1520" msd="A-NSN" norm="ἕν" type="exact" hand="#original" cert="0.851" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΝ</w>
+        <w xml:id="vat_jhn_035" facs="#zone_vat_jhn_035_0" corresp="macula:n43001003011" lemma="ὅς" lemmaRef="strongs:G3739" msd="R-NSN" norm="ὅ" type="exact" hand="#original" cert="0.833" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">Ο</w>
+        <w xml:id="vat_jhn_036" facs="#zone_vat_jhn_036_0" corresp="macula:n43001003012" lemma="γίνομαι" lemmaRef="strongs:G1096" msd="V-2RAI-3S" norm="γέγονεν" type="orthographic" hand="#original" cert="0.867" ana="#rel-orthographic #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΓΕΓΟΝΕ</w>
+      </ab>
+      <ab type="verse" n="JHN 1:4">
+        <w xml:id="vat_jhn_037" facs="#zone_vat_jhn_037_0" corresp="macula:n43001004001" lemma="ἐν" lemmaRef="strongs:G1722" msd="PREP" norm="ἐν" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΝ</w>
+        <w xml:id="vat_jhn_038" facs="#zone_vat_jhn_038_0" corresp="macula:n43001004002" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-DSM" norm="αὐτῷ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΥΤΩ</w>
+        <w xml:id="vat_jhn_039" facs="#zone_vat_jhn_039_0" corresp="macula:n43001004003" lemma="ζωή" lemmaRef="strongs:G2222" msd="N-NSF" norm="ζωή" type="exact" hand="#original" cert="0.935" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΖΩΗ</w>
+        <w xml:id="vat_jhn_040" facs="#zone_vat_jhn_040_0" corresp="macula:n43001004004" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΗΝ</w>
+        <w xml:id="vat_jhn_041" facs="#zone_vat_jhn_041_0" corresp="macula:n43001004005" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΚΑΙ</w>
+        <w xml:id="vat_jhn_042" facs="#zone_vat_jhn_042_0" corresp="macula:n43001004006" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSF" norm="ἡ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">Η</w>
+        <w xml:id="vat_jhn_043" facs="#zone_vat_jhn_043_0" corresp="macula:n43001004007" lemma="ζωή" lemmaRef="strongs:G2222" msd="N-NSF" norm="ζωή" type="exact" hand="#original" cert="0.933" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΖΩΗ</w>
+        <w xml:id="vat_jhn_044" facs="#zone_vat_jhn_044_0" corresp="macula:n43001004008" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΗΝ</w>
+        <w xml:id="vat_jhn_045" facs="#zone_vat_jhn_045_0" corresp="macula:n43001004009" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSN" norm="τό" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΤΟ</w>
+        <w xml:id="vat_jhn_046" facs="#zone_vat_jhn_046_0" corresp="macula:n43001004010" lemma="φῶς" lemmaRef="strongs:G5457" msd="N-NSN" norm="φῶς" type="exact" hand="#original" cert="0.902" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΦΩΣ</w>
+        <w xml:id="vat_jhn_047" facs="#zone_vat_jhn_047_0" corresp="macula:n43001004011" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-GPM" norm="τῶν" type="variant" hand="#corrector_1" cert="0.78" ana="#rel-variant #hand-corrector_1 #status-needs_review #tier-tier3_philological #verdict-marginalia_insertion">των</w>
+        <w xml:id="vat_jhn_048" facs="#zone_vat_jhn_048_0" corresp="macula:n43001004012" lemma="ἄνθρωπος" lemmaRef="strongs:G0444" msd="N-GPM" norm="ἀνθρώπων" type="variant" hand="#corrector_1" cert="0.78" ana="#rel-variant #hand-corrector_1 #status-needs_review #tier-tier3_philological #verdict-marginalia_insertion">ανθρωπων</w>
+      </ab>
+      <ab type="verse" n="JHN 1:5">
+        <w xml:id="vat_jhn_049" facs="#zone_vat_jhn_049_0" corresp="macula:n43001005001" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="0.812" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΚΑΙ</w>
+        <w xml:id="vat_jhn_050" facs="#zone_vat_jhn_050_0" corresp="macula:n43001005002" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSN" norm="τό" type="exact" hand="#original" cert="0.87" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΤΟ</w>
+        <w xml:id="vat_jhn_051" facs="#zone_vat_jhn_051_0" corresp="macula:n43001005003" lemma="φῶς" lemmaRef="strongs:G5457" msd="N-NSN" norm="φῶς" type="exact" hand="#original" cert="0.874" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΦΩΣ</w>
+        <w xml:id="vat_jhn_052" facs="#zone_vat_jhn_052_0" corresp="macula:n43001005004" lemma="ἐν" lemmaRef="strongs:G1722" msd="PREP" norm="ἐν" type="exact" hand="#original" cert="0.947" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΕΝ</w>
+        <w xml:id="vat_jhn_053" facs="#zone_vat_jhn_053_0" corresp="macula:n43001005005" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-DSF" norm="τῇ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΤΗ</w>
+        <w xml:id="vat_jhn_054" facs="#zone_vat_jhn_054_0" corresp="macula:n43001005006" lemma="σκοτία" lemmaRef="strongs:G4653" msd="N-DSF" norm="σκοτίᾳ" type="exact" hand="#original" cert="0.833" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΣΚΟΤΙΑ</w>
+        <w xml:id="vat_jhn_055" facs="#zone_vat_jhn_055_0 #zone_vat_jhn_055_1" corresp="macula:n43001005007" lemma="φαίνω" lemmaRef="strongs:G5316" msd="V-PAI-3S" norm="φαίνει" type="exact" hand="#original" cert="0.888" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΦΑΙΝΕΙ</w>
+        <w xml:id="vat_jhn_056" facs="#zone_vat_jhn_056_0" corresp="macula:n43001005008" lemma="καί" lemmaRef="strongs:G2532" msd="CONJ" norm="καί" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΚΑΙ</w>
+        <w xml:id="vat_jhn_057" facs="#zone_vat_jhn_057_0" corresp="macula:n43001005009" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSF" norm="ἡ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">Η</w>
+        <w xml:id="vat_jhn_058" facs="#zone_vat_jhn_058_0" corresp="macula:n43001005010" lemma="σκοτία" lemmaRef="strongs:G4653" msd="N-NSF" norm="σκοτία" type="exact" hand="#original" cert="0.67" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΣΚΟΤΙΑ</w>
+        <w xml:id="vat_jhn_059" facs="#zone_vat_jhn_059_0" corresp="macula:n43001005011" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-ASN" norm="αὐτό" type="exact" hand="#original" cert="0.67" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΑΥΤΟ</w>
+        <w xml:id="vat_jhn_060" facs="#zone_vat_jhn_060_0" corresp="macula:n43001005012" lemma="οὐ" lemmaRef="strongs:G3756" msd="PRT-N" norm="οὐ" type="exact" hand="#original" cert="0.872" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΟΥ</w>
+        <w xml:id="vat_jhn_061" facs="#zone_vat_jhn_061_0" corresp="macula:n43001005013" lemma="καταλαμβάνω" lemmaRef="strongs:G2638" msd="V-2AAI-3S" norm="κατέλαβεν" type="exact" hand="#original" cert="0.907" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΚΑΤΕΛΑΒΕΝ</w>
+      </ab>
+      <ab type="verse" n="JHN 1:6">
+        <w xml:id="vat_jhn_062" facs="#zone_vat_jhn_062_0 #zone_vat_jhn_062_1" corresp="macula:n43001006001" lemma="γίνομαι" lemmaRef="strongs:G1096" msd="V-2ADI-3S" norm="ἐγένετο" type="exact" hand="#original" cert="0.905" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-stain_uncertain">ΕΓΕΝΕΤΟ</w>
+        <w xml:id="vat_jhn_063" facs="#zone_vat_jhn_063_0" corresp="macula:n43001006002" lemma="ἄνθρωπος" lemmaRef="strongs:G0444" msd="N-NSM" norm="ἄνθρωπος" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΝΘΡΩΠΟΣ</w>
+        <w xml:id="vat_jhn_064" facs="#zone_vat_jhn_064_0 #zone_vat_jhn_064_1" corresp="macula:n43001006003" lemma="ἀποστέλλω" lemmaRef="strongs:G0649" msd="V-RPP-NSM" norm="ἀπεσταλμένος" type="exact" hand="#original" cert="0.934" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΠΕΣΤΑΛΜΕΝΟΣ</w>
+        <w xml:id="vat_jhn_065" facs="#zone_vat_jhn_065_0" corresp="macula:n43001006004" lemma="παρά" lemmaRef="strongs:G3844" msd="PREP" norm="παρά" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΠΑΡΑ</w>
+        <w xml:id="vat_jhn_066" facs="#zone_vat_jhn_066_0" corresp="macula:n43001006005" lemma="θεός" lemmaRef="strongs:G2316" msd="N-GSM" norm="θεοῦ" type="nomen_sacrum" hand="#original" cert="0.912" ana="#rel-nomen_sacrum #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match"><abbr type="nomSac">Θ̅Υ̅</abbr></w>
+        <w xml:id="vat_jhn_067" facs="#zone_vat_jhn_067_0" corresp="macula:n43001006006" lemma="ὄνομα" lemmaRef="strongs:G3686" msd="N-NSN" norm="ὄνομα" type="exact" hand="#original" cert="0.907" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΟΝΟΜΑ</w>
+        <w xml:id="vat_jhn_068" facs="#zone_vat_jhn_068_0" corresp="macula:n43001006007" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-DSM" norm="αὐτῷ" type="exact" hand="#original" cert="0.942" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΥΤΩ</w>
+        <w xml:id="vat_jhn_069" facs="#zone_vat_jhn_069_0" corresp="macula:n43001006008" lemma="Ἰωάννης" lemmaRef="strongs:G2491" msd="N-NSM" norm="Ἰωάννης" type="orthographic" hand="#original" cert="0.95" ana="#rel-orthographic #hand-original #status-needs_review #tier-tier2_anomaly #verdict-orthographic">ΙΩΑΝΗΣ</w>
+      </ab>
+      <ab type="verse" n="JHN 1:7">
+        <w xml:id="vat_jhn_070" facs="#zone_vat_jhn_070_0" corresp="macula:n43001007001" lemma="οὗτος" lemmaRef="strongs:G3778" msd="D-NSM" norm="οὗτος" type="exact" hand="#original" cert="0.824" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΟΥΤΟΣ</w>
+        <w xml:id="vat_jhn_071" facs="#zone_vat_jhn_071_0" corresp="macula:n43001007002" lemma="ἔρχομαι" lemmaRef="strongs:G2064" msd="V-2AAI-3S" norm="ἦλθεν" type="exact" hand="#original" cert="0.935" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΗΛΘΕΝ</w>
+        <w xml:id="vat_jhn_072" facs="#zone_vat_jhn_072_0" corresp="macula:n43001007003" lemma="εἰς" lemmaRef="strongs:G1519" msd="PREP" norm="εἰς" type="exact" hand="#original" cert="0.924" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΙΣ</w>
+        <w xml:id="vat_jhn_073" facs="#zone_vat_jhn_073_0" corresp="macula:n43001007004" lemma="μαρτυρία" lemmaRef="strongs:G3141" msd="N-ASF" norm="μαρτυρίαν" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΜΑΡΤΥΡΙΑΝ</w>
+        <w xml:id="vat_jhn_074" facs="#zone_vat_jhn_074_0" corresp="macula:n43001007005" lemma="ἵνα" lemmaRef="strongs:G2443" msd="CONJ" norm="ἵνα" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΙΝΑ</w>
+        <w xml:id="vat_jhn_075" facs="#zone_vat_jhn_075_0" corresp="macula:n43001007006" lemma="μαρτυρέω" lemmaRef="strongs:G3140" msd="V-AAS-3S" norm="μαρτυρήσῃ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΜΑΡΤΥΡΗΣΗ</w>
+        <w xml:id="vat_jhn_076" facs="#zone_vat_jhn_076_0" corresp="macula:n43001007007" lemma="περί" lemmaRef="strongs:G4012" msd="PREP" norm="περί" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΠΕΡΙ</w>
+        <w xml:id="vat_jhn_077" facs="#zone_vat_jhn_077_0" corresp="macula:n43001007008" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-GSN" norm="τοῦ" type="exact" hand="#original" cert="0.891" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΤΟΥ</w>
+        <w xml:id="vat_jhn_078" facs="#zone_vat_jhn_078_0" corresp="macula:n43001007009" lemma="φῶς" lemmaRef="strongs:G5457" msd="N-GSN" norm="φωτός" type="exact" hand="#original" cert="0.911" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΦΩΤΟΣ</w>
+        <w xml:id="vat_jhn_079" facs="#zone_vat_jhn_079_0" corresp="macula:n43001007010" lemma="ἵνα" lemmaRef="strongs:G2443" msd="CONJ" norm="ἵνα" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-orthographic">ΙΝΑ</w>
+        <w xml:id="vat_jhn_080" facs="#zone_vat_jhn_080_0" corresp="macula:n43001007011" lemma="πᾶς" lemmaRef="strongs:G3956" msd="A-NPM" norm="πάντες" type="exact" hand="#original" cert="0.948" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΠΑΝΤΕΣ</w>
+        <w xml:id="vat_jhn_081" facs="#zone_vat_jhn_081_0 #zone_vat_jhn_081_1" corresp="macula:n43001007012" lemma="πιστεύω" lemmaRef="strongs:G4100" msd="V-AAS-3P" norm="πιστεύσωσιν" type="exact" hand="#original" cert="0.91" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-orthographic">ΠΙΣΤΕΥΣΩΣΙΝ</w>
+        <w xml:id="vat_jhn_082" facs="#zone_vat_jhn_082_0" corresp="macula:n43001007013" lemma="διά" lemmaRef="strongs:G1223" msd="PREP" norm="δι’" type="orthographic" hand="#original" cert="0.858" ana="#rel-orthographic #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΔΙ</w>
+        <w xml:id="vat_jhn_083" facs="#zone_vat_jhn_083_0" corresp="macula:n43001007014" lemma="αὐτός" lemmaRef="strongs:G0846" msd="P-GSM" norm="αὐτοῦ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΥΤΟΥ</w>
+      </ab>
+      <ab type="verse" n="JHN 1:8">
+        <w xml:id="vat_jhn_084" facs="#zone_vat_jhn_084_0" corresp="macula:n43001008001" lemma="οὐ" lemmaRef="strongs:G3756" msd="PRT-N" norm="οὐκ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΟΥΚ</w>
+        <w xml:id="vat_jhn_085" facs="#zone_vat_jhn_085_0" corresp="macula:n43001008002" lemma="εἰμί" lemmaRef="strongs:G1510" msd="V-IAI-3S" norm="ἦν" type="exact" hand="#original" cert="0.917" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΗΝ</w>
+        <w xml:id="vat_jhn_086" facs="#zone_vat_jhn_086_0" corresp="macula:n43001008003" lemma="ἐκεῖνος" lemmaRef="strongs:G1565" msd="D-NSM" norm="ἐκεῖνος" type="exact" hand="#original" cert="0.942" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΕΚΕΙΝΟΣ</w>
+        <w xml:id="vat_jhn_087" facs="#zone_vat_jhn_087_0" corresp="macula:n43001008004" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-NSN" norm="τό" type="exact" hand="#original" cert="0.915" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΤΟ</w>
+        <w xml:id="vat_jhn_088" facs="#zone_vat_jhn_088_0" corresp="macula:n43001008005" lemma="φῶς" lemmaRef="strongs:G5457" msd="N-NSN" norm="φῶς" type="exact" hand="#original" cert="0.866" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΦΩΣ</w>
+        <w xml:id="vat_jhn_089" facs="#zone_vat_jhn_089_0" corresp="macula:n43001008006" lemma="ἀλλά" lemmaRef="strongs:G0235" msd="CONJ" norm="ἀλλ’" type="orthographic" hand="#original" cert="0.95" ana="#rel-orthographic #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΑΛΛ</w>
+        <w xml:id="vat_jhn_090" facs="#zone_vat_jhn_090_0" corresp="macula:n43001008007" lemma="ἵνα" lemmaRef="strongs:G2443" msd="CONJ" norm="ἵνα" type="exact" hand="#original" cert="0.927" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΙΝΑ</w>
+        <w xml:id="vat_jhn_091" facs="#zone_vat_jhn_091_0" corresp="macula:n43001008008" lemma="μαρτυρέω" lemmaRef="strongs:G3140" msd="V-AAS-3S" norm="μαρτυρήσῃ" type="exact" hand="#original" cert="0.95" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΜΑΡΤΥΡΗΣΗ</w>
+        <w xml:id="vat_jhn_092" facs="#zone_vat_jhn_092_0 #zone_vat_jhn_092_1" corresp="macula:n43001008009" lemma="περί" lemmaRef="strongs:G4012" msd="PREP" norm="περί" type="exact" hand="#original" cert="0.936" ana="#rel-exact #hand-original #status-needs_review #tier-tier2_anomaly #verdict-orthographic">ΠΕΡΙ</w>
+        <w xml:id="vat_jhn_093" facs="#zone_vat_jhn_093_0" corresp="macula:n43001008010" lemma="ὁ" lemmaRef="strongs:G3588" msd="T-GSN" norm="τοῦ" type="exact" hand="#original" cert="0.907" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΤΟΥ</w>
+        <w xml:id="vat_jhn_094" facs="#zone_vat_jhn_094_0" corresp="macula:n43001008011" lemma="φῶς" lemmaRef="strongs:G5457" msd="N-GSN" norm="φωτός" type="exact" hand="#original" cert="0.908" ana="#rel-exact #hand-original #status-moe_consensus #tier-tier1_consensus #verdict-clean_match">ΦΩΤΟΣ</w>
+      </ab>
+    </body>
+  </text>
+  <standOff>
+    <listAnnotation type="glosses">
+      <note target="#vat_jhn_001" xml:lang="en">In</note>
+      <note target="#vat_jhn_002" xml:lang="en">beginning</note>
+      <note target="#vat_jhn_003" xml:lang="en">was</note>
+      <note target="#vat_jhn_004" xml:lang="en">the</note>
+      <note target="#vat_jhn_005" xml:lang="en">Word</note>
+      <note target="#vat_jhn_006" xml:lang="en">and</note>
+      <note target="#vat_jhn_007" xml:lang="en">the</note>
+      <note target="#vat_jhn_008" xml:lang="en">Word</note>
+      <note target="#vat_jhn_009" xml:lang="en">was</note>
+      <note target="#vat_jhn_010" xml:lang="en">with</note>
+      <note target="#vat_jhn_011" xml:lang="en">the</note>
+      <note target="#vat_jhn_012" xml:lang="en">God</note>
+      <note target="#vat_jhn_013" xml:lang="en">and</note>
+      <note target="#vat_jhn_014" xml:lang="en">God</note>
+      <note target="#vat_jhn_015" xml:lang="en">was</note>
+      <note target="#vat_jhn_016" xml:lang="en">the</note>
+      <note target="#vat_jhn_017" xml:lang="en">Word</note>
+      <note target="#vat_jhn_018" xml:lang="en">This one</note>
+      <note target="#vat_jhn_019" xml:lang="en">was</note>
+      <note target="#vat_jhn_020" xml:lang="en">in</note>
+      <note target="#vat_jhn_021" xml:lang="en">beginning</note>
+      <note target="#vat_jhn_022" xml:lang="en">with</note>
+      <note target="#vat_jhn_023" xml:lang="en">the</note>
+      <note target="#vat_jhn_024" xml:lang="en">God</note>
+      <note target="#vat_jhn_025" xml:lang="en">All things</note>
+      <note target="#vat_jhn_026" xml:lang="en">through</note>
+      <note target="#vat_jhn_027" xml:lang="en">Him</note>
+      <note target="#vat_jhn_028" xml:lang="en">came into being</note>
+      <note target="#vat_jhn_029" xml:lang="en">and</note>
+      <note target="#vat_jhn_030" xml:lang="en">apart from</note>
+      <note target="#vat_jhn_031" xml:lang="en">Him</note>
+      <note target="#vat_jhn_032" xml:lang="en">came into being</note>
+      <note target="#vat_jhn_033" xml:lang="en">not even</note>
+      <note target="#vat_jhn_034" xml:lang="en">one thing</note>
+      <note target="#vat_jhn_035" xml:lang="en">that which</note>
+      <note target="#vat_jhn_036" xml:lang="en">has come into being</note>
+      <note target="#vat_jhn_037" xml:lang="en">in</note>
+      <note target="#vat_jhn_038" xml:lang="en">Him</note>
+      <note target="#vat_jhn_039" xml:lang="en">life</note>
+      <note target="#vat_jhn_040" xml:lang="en">was</note>
+      <note target="#vat_jhn_041" xml:lang="en">and</note>
+      <note target="#vat_jhn_042" xml:lang="en">the</note>
+      <note target="#vat_jhn_043" xml:lang="en">life</note>
+      <note target="#vat_jhn_044" xml:lang="en">was</note>
+      <note target="#vat_jhn_045" xml:lang="en">the</note>
+      <note target="#vat_jhn_046" xml:lang="en">light</note>
+      <note target="#vat_jhn_047" xml:lang="en">of the</note>
+      <note target="#vat_jhn_048" xml:lang="en">men / humanity</note>
+      <note target="#vat_jhn_049" xml:lang="en">and</note>
+      <note target="#vat_jhn_050" xml:lang="en">the</note>
+      <note target="#vat_jhn_051" xml:lang="en">light</note>
+      <note target="#vat_jhn_052" xml:lang="en">in</note>
+      <note target="#vat_jhn_053" xml:lang="en">the</note>
+      <note target="#vat_jhn_054" xml:lang="en">darkness</note>
+      <note target="#vat_jhn_055" xml:lang="en">shines</note>
+      <note target="#vat_jhn_056" xml:lang="en">and</note>
+      <note target="#vat_jhn_057" xml:lang="en">the</note>
+      <note target="#vat_jhn_058" xml:lang="en">darkness</note>
+      <note target="#vat_jhn_059" xml:lang="en">it</note>
+      <note target="#vat_jhn_060" xml:lang="en">not</note>
+      <note target="#vat_jhn_061" xml:lang="en">overcame / comprehended</note>
+      <note target="#vat_jhn_062" xml:lang="en">Came into being</note>
+      <note target="#vat_jhn_063" xml:lang="en">a man</note>
+      <note target="#vat_jhn_064" xml:lang="en">having been sent</note>
+      <note target="#vat_jhn_065" xml:lang="en">from</note>
+      <note target="#vat_jhn_066" xml:lang="en">God</note>
+      <note target="#vat_jhn_067" xml:lang="en">name</note>
+      <note target="#vat_jhn_068" xml:lang="en">to him</note>
+      <note target="#vat_jhn_069" xml:lang="en">John</note>
+      <note target="#vat_jhn_070" xml:lang="en">This one</note>
+      <note target="#vat_jhn_071" xml:lang="en">came</note>
+      <note target="#vat_jhn_072" xml:lang="en">for</note>
+      <note target="#vat_jhn_073" xml:lang="en">testimony</note>
+      <note target="#vat_jhn_074" xml:lang="en">so that</note>
+      <note target="#vat_jhn_075" xml:lang="en">he might testify</note>
+      <note target="#vat_jhn_076" xml:lang="en">concerning</note>
+      <note target="#vat_jhn_077" xml:lang="en">the</note>
+      <note target="#vat_jhn_078" xml:lang="en">light</note>
+      <note target="#vat_jhn_079" xml:lang="en">so that</note>
+      <note target="#vat_jhn_080" xml:lang="en">all</note>
+      <note target="#vat_jhn_081" xml:lang="en">might believe</note>
+      <note target="#vat_jhn_082" xml:lang="en">through</note>
+      <note target="#vat_jhn_083" xml:lang="en">him</note>
+      <note target="#vat_jhn_084" xml:lang="en">Not</note>
+      <note target="#vat_jhn_085" xml:lang="en">was</note>
+      <note target="#vat_jhn_086" xml:lang="en">that one</note>
+      <note target="#vat_jhn_087" xml:lang="en">the</note>
+      <note target="#vat_jhn_088" xml:lang="en">light</note>
+      <note target="#vat_jhn_089" xml:lang="en">but</note>
+      <note target="#vat_jhn_090" xml:lang="en">so that</note>
+      <note target="#vat_jhn_091" xml:lang="en">he might testify</note>
+      <note target="#vat_jhn_092" xml:lang="en">concerning</note>
+      <note target="#vat_jhn_093" xml:lang="en">the</note>
+      <note target="#vat_jhn_094" xml:lang="en">light</note>
+    </listAnnotation>
+    <listAnnotation type="moe-experts">
+      <note target="#vat_jhn_001" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=ΕΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_002" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.799; vlm=ΑΡΧΗ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_003" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.932; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_004" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.714; vlm=Ο; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_005" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.717; vlm=ΛΟΓΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_006" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.779; vlm=ΚΑΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_007" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.956; vlm=Ο; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_008" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.968; vlm=ΛΟΓΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_009" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_010" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.944; vlm=ΠΡΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_011" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.917; vlm=ΤΟΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_012" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.934; vlm=ΘΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_013" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.714; vlm=ΚΑΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_014" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.824; vlm=ΘΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_015" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.99; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_016" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.982; vlm=Ο; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_017" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=1; layout_snr=0.955; vlm=ΛΟΓΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_018" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.893; layout_snr=0.975; vlm=ΟΥΤΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_019" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.883; layout_snr=0.86; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_020" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.899; layout_snr=0.99; vlm=ΕΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_021" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.942; layout_snr=0.99; vlm=ΑΡΧΗ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_022" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.878; layout_snr=0.881; vlm=ΠΡΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_023" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.914; layout_snr=0.99; vlm=ΤΟΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_024" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.849; layout_snr=0.88; vlm=ΘΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_025" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.858; layout_snr=0.854; vlm=ΠΑΝΤΑ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_026" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.877; layout_snr=0.936; vlm=ΔΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_027" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.835; layout_snr=0.798; vlm=ΑΥΤΟΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_028" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.889; layout_snr=0.946; vlm=ΕΓΕΝΕΤΟ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_029" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.902; layout_snr=0.96; vlm=ΚΑΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_030" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.94; layout_snr=0.99; vlm=ΧΩΡΙΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_031" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.832; layout_snr=0.796; vlm=ΑΥΤΟΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_032" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.865; layout_snr=0.779; edit_dist=1; damage=false; verdict=orthographic; rationale=Minor diplomatic character discrepancy in blind strip read.</note>
+      <note target="#vat_jhn_033" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.943; layout_snr=0.99; vlm=ΟΥΔΕ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_034" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.851; layout_snr=0.839; vlm=ΕΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_035" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.833; layout_snr=0.757; vlm=Ο; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_036" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.867; layout_snr=0.886; vlm=ΓΕΓΟΝΕ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_037" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΕΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_038" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΑΥΤΩ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_039" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.935; layout_snr=0.99; vlm=ΖΩΗ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_040" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_041" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΚΑΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_042" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=Η; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_043" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.933; layout_snr=0.99; vlm=ΖΩΗ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_044" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΗΝ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_045" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΤΟ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_046" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.902; layout_snr=0.99; vlm=ΦΩΣ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_047" type="moe-expert" subtype="tier3_philological">tier=tier3_philological; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.78; layout_snr=0.892; edit_dist=1; damage=true; verdict=marginalia_insertion; rationale=Outer-margin corrector_1 insertion (⁘ τῶν ἀνθρώπων) isolated from main column.</note>
+      <note target="#vat_jhn_048" type="moe-expert" subtype="tier3_philological">tier=tier3_philological; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.78; layout_snr=0.834; edit_dist=1; damage=true; verdict=marginalia_insertion; rationale=Outer-margin corrector_1 insertion (⁘ τῶν ἀνθρώπων) isolated from main column.</note>
+      <note target="#vat_jhn_049" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.812; layout_snr=0.758; vlm=ΚΑΙ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_050" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.87; layout_snr=0.968; vlm=ΤΟ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_051" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.874; layout_snr=0.945; vlm=ΦΩΣ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_052" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.947; layout_snr=0.99; vlm=ΕΝ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_053" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΤΗ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_054" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.833; layout_snr=0.815; vlm=ΣΚΟΤΙΑ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_055" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.888; layout_snr=0.939; vlm=ΦΑΙΝΕΙ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_056" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΚΑΙ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_057" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=Η; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_058" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.67; layout_snr=0.955; vlm=ΣΚΟΤΙΑ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_059" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.67; layout_snr=0.91; vlm=ΑΥΤΟ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_060" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.872; layout_snr=0.901; vlm=ΟΥ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_061" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.907; layout_snr=0.99; vlm=ΚΑΤΕΛΑΒΕΝ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_062" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.905; layout_snr=0.904; vlm=ΕΓΕΝΕΤΟ; edit_dist=0; damage=true; verdict=stain_uncertain; rationale=Parchment yellow stain obscures ink strokes on line 10 (John 1:5).</note>
+      <note target="#vat_jhn_063" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΑΝΘΡΩΠΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_064" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.934; layout_snr=0.99; vlm=ΑΠΕΣΤΑΛΜΕΝΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_065" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΠΑΡΑ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_066" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.912; layout_snr=0.99; vlm=ΘΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_067" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.907; layout_snr=0.96; vlm=ΟΝΟΜΑ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_068" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.942; layout_snr=0.99; vlm=ΑΥΤΩ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_069" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; edit_dist=1; damage=false; verdict=orthographic; rationale=Minor diplomatic character discrepancy in blind strip read.</note>
+      <note target="#vat_jhn_070" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.824; layout_snr=0.796; vlm=ΟΥΤΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_071" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.935; layout_snr=0.99; vlm=ΗΛΘΕΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_072" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.924; layout_snr=0.99; vlm=ΕΙΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_073" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΜΑΡΤΥΡΙΑΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_074" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΙΝΑ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_075" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΜΑΡΤΥΡΗΣΗ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_076" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΠΕΡΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_077" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.891; layout_snr=0.875; vlm=ΤΟΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_078" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.911; layout_snr=0.976; vlm=ΦΩΤΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_079" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; edit_dist=1; damage=false; verdict=orthographic; rationale=Minor diplomatic character discrepancy in blind strip read.</note>
+      <note target="#vat_jhn_080" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.948; layout_snr=0.99; vlm=ΠΑΝΤΕΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_081" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.91; layout_snr=0.986; edit_dist=1; damage=false; verdict=orthographic; rationale=Minor diplomatic character discrepancy in blind strip read.</note>
+      <note target="#vat_jhn_082" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.858; layout_snr=0.884; vlm=ΔΙ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_083" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΑΥΤΟΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_084" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΟΥΚ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_085" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.917; layout_snr=0.99; vlm=ΗΝ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_086" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.942; layout_snr=0.99; vlm=ΕΚΕΙΝΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_087" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.915; layout_snr=0.99; vlm=ΤΟ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_088" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.866; layout_snr=0.896; vlm=ΦΩΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_089" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΑΛΛ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_090" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.927; layout_snr=0.99; vlm=ΙΝΑ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_091" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.95; layout_snr=0.99; vlm=ΜΑΡΤΥΡΗΣΗ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_092" type="moe-expert" subtype="tier2_anomaly">tier=tier2_anomaly; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.936; layout_snr=0.933; edit_dist=1; damage=false; verdict=orthographic; rationale=Minor diplomatic character discrepancy in blind strip read.</note>
+      <note target="#vat_jhn_093" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.907; layout_snr=0.983; vlm=ΤΟΥ; edit_dist=0; damage=false; verdict=clean_match</note>
+      <note target="#vat_jhn_094" type="moe-expert" subtype="tier1_consensus">tier=tier1_consensus; aligner=script_specialist_viterbi_dp_v1; aligner_score=0.908; layout_snr=0.99; vlm=ΦΩΤΟΣ; edit_dist=0; damage=false; verdict=clean_match</note>
+    </listAnnotation>
+  </standOff>
+</TEI>

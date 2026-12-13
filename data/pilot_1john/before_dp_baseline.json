@@ -1,0 +1,15 @@
+{
+  "aligner_method": "script_specialist_viterbi_dp_v1",
+  "total_words": 2137,
+  "moe_consensus_count": 1916,
+  "needs_review_count": 221,
+  "approximate_count": 0,
+  "consensus_rate_pct": 89.66,
+  "tier1_consensus_count": 1916,
+  "tier2_anomaly_count": 62,
+  "tier3_philological_count": 159,
+  "mean_aligner_score": 0.8549,
+  "mean_confidence": 0.888,
+  "mean_snr": 0.8891,
+  "pass2_judge_strips": 115
+}

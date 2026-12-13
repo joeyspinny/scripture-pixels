@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scripture Pixels Studio — Word-Level Manuscript Alignment &amp; Verification</title>
+  <meta name="description" content="Interactive archival studio for inspecting, verifying, and exporting word-level pixel alignments on ancient biblical manuscripts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="studio-shell" id="studioShell">
+    <!-- Slim 52px Top Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-left">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M7 9.5h10M7 14.5h6"/>
+            <polygon points="13.5,12.5 18.5,12.5 17.5,16.5 13.5,16.5" fill="currentColor" fill-opacity="0.18"/>
+          </svg>
+          <h1 class="brand-title">Scripture Pixels Studio</h1>
+        </div>
+
+        <div class="topbar-divider" aria-hidden="true"></div>
+
+        <div class="witness-picker-wrap">
+          <label for="witnessSelect" class="sr-only">Select manuscript witness</label>
+          <select id="witnessSelect" class="witness-select" aria-label="Manuscript witness"></select>
+          <svg class="witness-picker-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4.5 6.5L8 10l3.5-3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </select>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button type="button" id="progressJumpBtn" class="progress-trigger" title="Jump to next unverified word (N)">
+          <span class="progress-track" aria-hidden="true">
+            <span class="progress-fill" id="progressFill" style="width: 0%"></span>
+          </span>
+          <span class="progress-label" id="progressLabel">0 / 0 verified</span>
+        </button>
+
+        <button type="button" id="openExportBtn" class="topbar-btn topbar-btn-primary">
+          <span class="topbar-badge-dot" id="editsBadgeDot" aria-hidden="true"></span>
+          <span>Export &amp; PR</span>
+        </button>
+
+        <button type="button" id="openGuideBtn" class="topbar-btn topbar-btn-icon" aria-label="Study guide and keyboard shortcuts" title="Guide &amp; shortcuts (?)">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.5"/>
+            <path d="M6.2 6.2a1.8 1.8 0 0 1 3.4.8c0 1.2-1.6 1.4-1.6 2.5"/>
+            <circle cx="8" cy="12" r="0.6" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Split Workspace: Manuscript Canvas (left/center) + Reading & Inspector Rail (right) -->
+    <main class="workspace">
+      <section class="canvas-stage" id="canvasStage" aria-label="Interactive manuscript folio canvas">
+        <div class="canvas-viewport" id="canvasViewport">
+          <div class="canvas-transform" id="canvasTransform">
+            <div class="manuscript-frame" id="manuscriptFrame">
+              <img id="manuscriptImg" class="manuscript-image" alt="Manuscript folio photograph" draggable="false">
+              <svg id="polygonLayer" class="polygon-layer" xmlns="http://www.w3.org/2000/svg" aria-label="Word alignment polygons"></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Manuscript Caption -->
+        <div class="canvas-caption" id="canvasCaption">
+          <span class="canvas-caption-folio" id="captionFolio">Loading witness…</span>
+          <span class="canvas-caption-sep" aria-hidden="true">·</span>
+          <span class="canvas-caption-meta" id="captionMeta"></span>
+        </div>
+
+        <!-- Dismissible Interactive Cue (P9) -->
+        <div class="canvas-hint-cue" id="canvasHintCue" role="status">
+          <span>Click ink or text to inspect · Drag to pan · Scroll to zoom</span>
+          <button type="button" class="canvas-hint-close" id="dismissHintBtn" aria-label="Dismiss hint">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Context-Scoped Polygon Edit Bar -->
+        <div class="canvas-edit-bar" id="canvasEditBar" role="status">
+          <span class="edit-mode-dot" aria-hidden="true"></span>
+          <span>Drag corner vertices to adjust · Click edge midpoint to add point</span>
+          <button type="button" class="mini-btn" id="addRegionBtn">+ Split Region</button>
+        </div>
+
+        <!-- Quiet Polygon Status Legend -->
+        <div class="canvas-legend" aria-hidden="true">
+          <span class="legend-item"><span class="legend-swatch verified"></span>Verified</span>
+          <span class="legend-item"><span class="legend-swatch moe"></span>MoE</span>
+          <span class="legend-item"><span class="legend-swatch auto"></span>Review</span>
+          <span class="legend-item"><span class="legend-swatch flagged"></span>Flagged</span>
+        </div>
+
+        <!-- Grouped Floating Control Bar: Overlay Mode + Camera Controls (P3) -->
+        <div class="canvas-controls" role="toolbar" aria-label="Canvas overlay and zoom controls">
+          <div class="control-group" role="group" aria-label="Overlay visibility">
+            <button type="button" class="seg-btn is-active" data-overlay="all">All</button>
+            <button type="button" class="seg-btn" data-overlay="verse">Verse</button>
+            <button type="button" class="seg-btn" data-overlay="word">Word</button>
+            <button type="button" class="seg-btn" data-overlay="off">Off</button>
+          </div>
+          <div class="control-divider" aria-hidden="true"></div>
+          <div class="control-group" role="group" aria-label="Zoom and focus">
+            <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="Zoom out" title="Zoom out (-)">−</button>
+            <span class="zoom-readout" id="zoomReadout">100%</span>
+            <button type="button" class="zoom-btn" id="zoomInBtn" aria-label="Zoom in" title="Zoom in (+)">+</button>
+            <button type="button" class="zoom-btn" id="zoomFitBtn" title="Fit folio to view (0)">Fit</button>
+            <button type="button" class="zoom-btn" id="zoomFocusBtn" title="Zoom to active word (Z)">Focus</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Focused Side Rail: Canonical Text Flow + Active Word Inspector -->
+      <aside class="side-rail" id="sideRail" data-mobile-tab="reading" aria-label="Passage text and word inspector">
+        <div class="mobile-rail-tabs" role="tablist" aria-label="Rail sections">
+          <button type="button" class="mobile-rail-tab is-active" role="tab" aria-selected="true" data-mobile-panel="reading">Passage Text</button>
+          <button type="button" class="mobile-rail-tab" role="tab" aria-selected="false" data-mobile-panel="inspector">Word Inspector</button>
+        </div>
+
+        <!-- Top Pane: Canonical / Diplomatic Word Flow + Scoped Triage Controls -->
+        <section class="reading-pane" aria-label="Aligned passage words">
+          <div class="reading-header">
+            <div class="queue-filter" role="group" aria-label="Queue filter">
+              <button type="button" class="queue-seg-btn is-active" id="filterAllBtn" data-queue-filter="all">All</button>
+              <button type="button" class="queue-seg-btn" id="filterExceptionsBtn" data-queue-filter="exceptions">Exceptions <span class="queue-count" id="exceptionsCount">(0)</span></button>
+            </div>
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.8"/>
+                <path d="M10.8 10.8L14 14" stroke-linecap="round"/>
+              </svg>
+              <label for="wordSearchInput" class="sr-only">Filter or jump to word, gloss, verse, or MACULA ID</label>
+              <input id="wordSearchInput" class="search-input" type="search" placeholder="Word, gloss, verse, ID…" autocomplete="off">
+              <button type="button" id="searchClearBtn" class="search-clear" aria-label="Clear search">&times;</button>
+            </div>
+          </div>
+
+          <!-- Context-Scoped Chapter & Folio Jumper (only shown for multi-chapter / multi-folio witnesses, UX P2) -->
+          <div class="book-nav-bar" id="bookNavBar" aria-label="Chapter and folio navigation">
+            <div class="chapter-pills" id="chapterPills" role="group" aria-label="Chapters"></div>
+            <div class="folio-select-wrap" id="folioSelectWrap">
+              <label for="folioSelect" class="sr-only">Jump to manuscript folio</label>
+              <select id="folioSelect" class="folio-select" aria-label="Manuscript folio"></select>
+            </div>
+          </div>
+
+          <div class="reading-scroll" id="readingScroll"></div>
+        </section>
+
+        <!-- Bottom Pane: Active Word Inspector & Community Verification Flywheel -->
+        <section class="inspector-pane" aria-label="Active word inspector">
+          <div class="inspector-scroll" id="inspectorScroll"></div>
+          <div class="inspector-footer">
+            <span class="footer-hint" id="footerSessionHint">Saved locally in browser</span>
+            <div class="exception-stepper" role="group" aria-label="Exception queue navigation">
+              <button type="button" id="prevExceptionBtn" class="btn btn-secondary btn-compact" title="Previous exception ([)" aria-label="Previous exception">‹</button>
+              <button type="button" id="nextExceptionBtn" class="btn btn-secondary btn-compact" title="Next exception (])">Next Exception ›</button>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="studio-toast" id="studioToast" role="status" aria-live="polite"></div>
+
+  <!-- Portaled Overlays (Appended / managed at document.body level for P5 compliance) -->
+  <div class="portal-backdrop" id="exportBackdrop" role="dialog" aria-modal="true" aria-labelledby="exportDrawerTitle">
+    <div class="export-drawer">
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title" id="exportDrawerTitle">Open-Standards Export &amp; PR Patch</h2>
+          <p class="drawer-subtitle" id="exportDrawerSubtitle">Live output reflecting all verified polygons and flags in this session.</p>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeExportBtn" aria-label="Close export drawer">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-tabs" role="tablist" aria-label="Export standard format">
+        <button type="button" class="drawer-tab is-active" role="tab" aria-selected="true" data-export-format="w3c">W3C Web Annotation</button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" data-export-format="burrito">Scripture Burrito</button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" data-export-format="tei">TEI XML</button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" data-export-format="patch">GitHub PR Patch</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="export-meta-bar">
+          <span id="exportFormatNote">IIIF Canvas + SvgSelector JSON-LD</span>
+          <span class="mono-code" id="exportSizeBadge">0 KB</span>
+        </div>
+        <div class="export-code-wrap">
+          <pre class="export-code" id="exportCodeOutput"></pre>
+        </div>
+      </div>
+
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-subtle" id="resetSessionBtn">Reset Local Edits</button>
+        <div class="drawer-footer-actions">
+          <button type="button" class="btn btn-secondary" id="copyExportBtn">Copy Output</button>
+          <button type="button" class="btn btn-primary" id="downloadExportBtn" style="flex: 0 0 auto;">Download File</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="portal-backdrop is-centered" id="guideBackdrop" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+    <div class="guide-modal">
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title" id="guideModalTitle">Verification Guide &amp; Shortcuts</h2>
+          <p class="drawer-subtitle">Kraken CTC + 4-Expert MoE consensus &amp; exception-queue triage keeps verification fast and honest.</p>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeGuideBtn" aria-label="Close guide">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/>
+          </svg>
+        </button>
+      </div>
+      <div class="guide-body">
+        <ol class="guide-steps">
+          <li><strong>Triage exceptions first:</strong> Switch to <em>Exceptions</em> in the reading rail and step through only the 2–5% uncertain tokens flagged by the 4-Expert Consensus Gate.</li>
+          <li><strong>Approve clean lines in 1 click:</strong> On calm sage <em>MoE Consensus</em> lines, click <em>Approve Clean Line</em> to promote all tokens on that line to <em>Human Verified</em> at once.</li>
+          <li><strong>Verify or flag honestly:</strong> Drag polygon vertices onto ink to confirm, or choose <em>Can't match / Flag</em> when parchment is stained, damaged, or omitted.</li>
+          <li><strong>Export open standards:</strong> Open <em>Export &amp; PR</em> for live multi-folio W3C Web Annotations, Scripture Burrito, TEI XML, or a GitHub PR diff.</li>
+        </ol>
+
+        <div class="shortcut-grid">
+          <kbd>[</kbd><span>Previous exception in queue</span>
+          <kbd>]</kbd><span>Next exception in queue</span>
+          <kbd>←</kbd><span>Previous word</span>
+          <kbd>→</kbd><span>Next word</span>
+          <kbd>N</kbd><span>Next unverified / exception word</span>
+          <kbd>E</kbd><span>Enter / toggle polygon edit mode</span>
+          <kbd>F</kbd><span>Open honest flag escape hatch</span>
+          <kbd>Z</kbd><span>Zoom to active word</span>
+          <kbd>0</kbd><span>Fit full folio to canvas</span>
+          <kbd>Esc</kbd><span>Close modal, edit mode, or search</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional external scripts replaced inline during standalone build -->
+  <script src="browser_exporters.js"></script>
+  <script src="studio_data.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>

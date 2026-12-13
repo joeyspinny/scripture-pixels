@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 22 (for Python-JS parity tests)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run exporter unit & Python-JS parity tests
+        run: python3 -m unittest exporters/test_exporters.py -v
+
+      - name: Validate every .spix.json dataset in data/
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/spix-ci-exports
+          count=0
+          while IFS= read -r -d '' file; do
+            echo "Validating & exporting: $file"
+            python3 exporters/export_all.py "$file" --out-dir /tmp/spix-ci-exports
+            count=$((count + 1))
+          done < <(find data -name "*.spix.json" -print0 | sort -z)
+          echo "Validated and exported $count .spix.json files cleanly."
+          test "$count" -gt 0

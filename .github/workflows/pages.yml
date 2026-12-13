@@ -1,0 +1,58 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "data/**/*.spix.json"
+      - "data/**/exports/**"
+      - "data/pilot_2book_metrics.json"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Stage Pages bundle with downloadable datasets & exports
+        run: |
+          rm -rf _site
+          mkdir -p _site/data
+          cp -a docs/. _site/
+          touch _site/.nojekyll
+          cp data/*.spix.json _site/data/ || true
+          cp data/pilot_2book_metrics.json _site/data/ || true
+          mkdir -p _site/data/exports _site/data/pilot_jonah/exports _site/data/pilot_1john/exports
+          cp data/exports/* _site/data/exports/ || true
+          cp data/pilot_jonah/*.spix.json data/pilot_jonah/pilot_metrics.json _site/data/pilot_jonah/ || true
+          cp data/pilot_jonah/exports/* _site/data/pilot_jonah/exports/ || true
+          cp data/pilot_1john/*.spix.json data/pilot_1john/pilot_metrics.json _site/data/pilot_1john/ || true
+          cp data/pilot_1john/exports/* _site/data/pilot_1john/exports/ || true
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-13T22:44:35Z",
+  "kraken_engine": {
+    "library": "kraken 7.3 + PyTorch 2.14",
+    "model": "small-models-for-glam/kraken-ppocrv6-small",
+    "aligner_method": "kraken_ctc_wfst_v1",
+    "measured_cpu_sec_per_line_hebrew": 0.289,
+    "measured_cpu_sec_per_line_greek": 0.35
+  },
+  "ot_jonah_complete": {
+    "pilot_scope": {
+      "book": "Jonah (Yonah / יונה)",
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "total_verses": 48,
+      "verses_covered": 48,
+      "folios": 3,
+      "columns": 7,
+      "lines": 156,
+      "total_words": 688,
+      "macula_morphemes": 1081
+    },
+    "aligner_telemetry": {
+      "aligner_method": "kraken_ctc_wfst_v1",
+      "kraken_model": "small-models-for-glam/kraken-ppocrv6-small",
+      "kraken_inference_seconds": 0.0,
+      "mean_aligner_score": 0.9465,
+      "mean_confidence": 0.9698,
+      "mean_layout_snr": 0.99
+    },
+    "consensus_summary": {
+      "moe_consensus_count": 676,
+      "needs_review_count": 12,
+      "approximate_count": 0,
+      "total_exceptions_count": 12,
+      "consensus_rate_pct": 98.26,
+      "exception_rate_pct": 1.74,
+      "tier1_consensus_count": 676,
+      "tier2_anomaly_count": 3,
+      "tier3_philological_count": 9
+    },
+    "gemini_telemetry": {
+      "model": "gemini-3.1-flash-lite",
+      "pass1_blind_strips": 41,
+      "pass2_judge_strips": 15,
+      "judge_trigger_rate_pct": 36.59,
+      "pass1_input_tokens": 97006,
+      "pass1_output_tokens": 13185,
+      "pass2_input_tokens": 34611,
+      "pass2_output_tokens": 9277,
+      "total_input_tokens": 131617,
+      "total_output_tokens": 22462,
+      "mean_strip_latency_s": 2.313,
+      "p95_strip_latency_s": 3.746,
+      "standard_api_cost_usd": 0.0666,
+      "batch_api_cost_usd_50pct_discount": 0.0333,
+      "wall_clock_seconds": 24.59
+    },
+    "generated_at": "2026-12-13T22:33:19Z"
+  },
+  "nt_1john_complete": {
+    "pilot_scope": {
+      "book": "1 John (Epistola Iohannis I)",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "total_verses": 105,
+      "verses_covered": 105,
+      "folios": 6,
+      "columns": 14,
+      "lines": 573,
+      "total_words": 2137,
+      "nomen_sacrum_count": 90,
+      "split_word_count": 257
+    },
+    "aligner_telemetry": {
+      "aligner_method": "kraken_ctc_wfst_v1",
+      "kraken_model": "small-models-for-glam/kraken-ppocrv6-small",
+      "kraken_inference_seconds": 0.0,
+      "lines_inferred": 0,
+      "lines_cached": 573,
+      "mean_aligner_score": 0.9198,
+      "mean_confidence": 0.9224,
+      "mean_layout_snr": 0.8913
+    },
+    "before_vs_after": {
+      "before_dp": {
+        "aligner_method": "script_specialist_viterbi_dp_v1",
+        "total_words": 2137,
+        "moe_consensus_count": 1916,
+        "needs_review_count": 221,
+        "approximate_count": 0,
+        "consensus_rate_pct": 89.66,
+        "tier1_consensus_count": 1916,
+        "tier2_anomaly_count": 62,
+        "tier3_philological_count": 159,
+        "mean_aligner_score": 0.8549,
+        "mean_confidence": 0.888,
+        "mean_snr": 0.8891,
+        "pass2_judge_strips": 115
+      },
+      "after_kraken_ctc": {
+        "aligner_method": "kraken_ctc_wfst_v1",
+        "total_words": 2137,
+        "moe_consensus_count": 1945,
+        "needs_review_count": 191,
+        "approximate_count": 1,
+        "consensus_rate_pct": 91.02,
+        "tier1_consensus_count": 1945,
+        "tier2_anomaly_count": 58,
+        "tier3_philological_count": 134,
+        "mean_aligner_score": 0.9198,
+        "mean_confidence": 0.9224,
+        "mean_snr": 0.8913,
+        "pass2_judge_strips": 114
+      },
+      "delta": {
+        "consensus_rate_lift_pct_pts": 1.36,
+        "moe_consensus_words_delta": 29,
+        "mean_aligner_score_delta": 0.0649,
+        "mean_confidence_delta": 0.0344
+      }
+    },
+    "consensus_summary": {
+      "moe_consensus_count": 1945,
+      "needs_review_count": 191,
+      "approximate_count": 1,
+      "total_exceptions_count": 192,
+      "consensus_rate_pct": 91.02,
+      "exception_rate_pct": 8.98,
+      "tier1_consensus_count": 1945,
+      "tier2_anomaly_count": 58,
+      "tier3_philological_count": 134
+    },
+    "gemini_telemetry": {
+      "model": "gemini-3.1-flash-lite",
+      "pass1_blind_strips": 150,
+      "pass2_judge_strips": 114,
+      "judge_trigger_rate_pct": 76.0,
+      "pass1_input_tokens": 712220,
+      "pass1_output_tokens": 46285,
+      "pass2_input_tokens": 236562,
+      "pass2_output_tokens": 52800,
+      "total_input_tokens": 948782,
+      "total_output_tokens": 99085,
+      "mean_strip_latency_s": 2.099,
+      "p95_strip_latency_s": 3.388,
+      "standard_api_cost_usd": 0.3858,
+      "batch_api_cost_usd_50pct_discount": 0.1929,
+      "wall_clock_seconds": 53.62
+    },
+    "full_bible_projection": {
+      "scope": "Complete Bible (~1,205 folios: Leningrad B19a OT + Vaticanus/Sinaiticus NT)",
+      "estimated_folios": 1205,
+      "estimated_strips": 28000,
+      "estimated_words": 443000,
+      "projected_judge_strips": 21280,
+      "projected_input_tokens": 177105973,
+      "projected_output_tokens": 18495867,
+      "projected_batch_api_cost_usd": 36.01,
+      "projected_single_gpu_ctc_hours": 3.5,
+      "projected_batch_api_wall_clock_hours": 1.8,
+      "estimated_auto_ship_words": 403219,
+      "estimated_scholar_exception_words": 39781,
+      "manual_hours_saved_factor": "750x–1,200x"
+    },
+    "anomalies_sample": [
+      {
+        "id": "vat_1jn_0001",
+        "verse_ref": "1JN 1:1",
+        "expected": "Ο",
+        "vlm_blind_text": null,
+        "verdict": "variant_or_omission",
+        "rationale": "The manuscript begins with the letter Eta (Η) as part of the phrase 'ΗΝ ΑΠ ΑΡΧΗΣ', whereas the expected diplomatic text for this specific token position was 'Ο'. This is a genuine variant in the manuscript tradition.",
+        "tier": "tier3_philological",
+        "snr": 0.99
+      },
+      {
+        "id": "vat_1jn_0009",
+        "verse_ref": "1JN 1:1",
+        "expected": "ΤΟΙΣ",
+        "vlm_blind_text": "ΤΙΣ",
+        "verdict": "orthographic",
+        "rationale": "The manuscript reads 'ΤΙΣ' (TIS) instead of the canonical 'ΤΟΙΣ' (TOIS). This is a common itacism/orthographic variation where the omicron-iota diphthong is simplified to an iota.",
+        "tier": "tier3_philological",
+        "snr": 0.836
+      },
+      {
+        "id": "vat_1jn_0023",
+        "verse_ref": "1JN 1:1",
+        "expected": "ΖΩΗΣ",
+        "vlm_blind_text": "ΖΗΣ",
+        "verdict": "orthographic",
+        "rationale": "The ink clearly shows the omega (Ω) between the zeta and the iota, correcting the blind read of ZΗΣ.",
+        "tier": "tier3_philological",
+        "snr": 0.966
+      },
+      {
+        "id": "vat_1jn_0029",
+        "verse_ref": "1JN 1:2",
+        "expected": "ΕΩΡΑΚΑΜΕΝ",
+        "vlm_blind_text": "ΟΡΑΚΑΜΕΝ",
+        "verdict": "orthographic",
+        "rationale": "The ink shows the epsilon (Ε) preceding the omega, confirming the standard spelling ΕΩΡΑΚΑΜΕΝ rather than the blind read ΟΡΑΚΑΜΕΝ.",
+        "tier": "tier3_philological",
+        "snr": 0.97
+      },
+      {
+        "id": "vat_1jn_0038",
+        "verse_ref": "1JN 1:2",
+        "expected": "ΑΙΩΝΙΟΝ",
+        "vlm_blind_text": "ΑΙΩΝΙ",
+        "verdict": "variant_or_omission",
+        "rationale": "The manuscript clearly reads ΑΙΩΝΙ, omitting the final ON found in the canonical text.",
+        "tier": "tier3_philological",
+        "snr": 0.99
+      },
+      {
+        "id": "vat_1jn_0050",
+        "verse_ref": "1JN 1:3",
+        "expected": "ΑΚΗΚΟΑΜΕΝ",
+        "vlm_blind_text": "ΑΚΥΚΟΑΜΕΝ",
+        "verdict": "orthographic",
+        "rationale": "The manuscript clearly reads ΑΚΗΚΟΑΜΕΝ. The blind read 'ΑΚΥΚΟΑΜΕΝ' is an error; the ink shows an Eta, not a Upsilon. This is a clean reading of the text.",
+        "tier": "tier3_philological",
+        "snr": 0.99
+      },
+      {
+        "id": "vat_1jn_0093",
+        "verse_ref": "1JN 1:5",
+        "expected": "ΑΚΗΚΟΑΜΕΝ",
+        "vlm_blind_text": "ΑΚΗΚΟΑΜΕ",
+        "verdict": "orthographic",
+        "rationale": "The manuscript omits the final nu (movable nu) in AKHKOAME.",
+        "tier": "tier3_philological",
+        "snr": 0.91
+      },
+      {
+        "id": "vat_1jn_0106",
+        "verse_ref": "1JN 1:5",
+        "expected": "ΕΝ",
+        "vlm_blind_text": null,
+        "verdict": "boundary_shift",
+        "rationale": "The token is correctly identified in the sequence but was flagged due to alignment drift in the surrounding context.",
+        "tier": "tier2_anomaly",
+        "snr": 0.99
+      },
+      {
+        "id": "vat_1jn_0108",
+        "verse_ref": "1JN 1:5",
+        "expected": "ΟΥΚ",
+        "vlm_blind_text": "ΟΥΚΝΕ",
+        "verdict": "boundary_shift",
+        "rationale": "The diplomatic read shows OY at the end of line 2, but the token alignment is misaligned with the subsequent line.",
+        "tier": "tier2_anomaly",
+        "snr": 0.713
+      },
+      {
+        "id": "vat_1jn_0109",
+        "verse_ref": "1JN 1:5",
+        "expected": "ΕΣΤΙΝ",
+        "vlm_blind_text": "ΕΣΤΙΝΑΥΤΩ",
+        "verdict": "boundary_shift",
+        "rationale": "The token boundary includes extra characters from the following line due to an alignment error.",
+        "tier": "tier2_anomaly",
+        "snr": 0.943
+      },
+      {
+        "id": "vat_1jn_0115",
+        "verse_ref": "1JN 1:6",
+        "expected": "ΕΧΟΜΕΝ",
+        "vlm_blind_text": "ΕΧΟΜΕ",
+        "verdict": "orthographic",
+        "rationale": "The manuscript shows the abbreviated form ΕΧΟΜΕ (missing the final nu), which is a common scribal practice in this hand.",
+        "tier": "tier3_philological",
+        "snr": 0.953
+      },
+      {
+        "id": "vat_1jn_0133",
+        "verse_ref": "1JN 1:7",
+        "expected": "ΦΩΤΙ",
+        "vlm_blind_text": "ΦΩΤΙΠΕ",
+        "verdict": "boundary_shift",
+        "rationale": "The token boundary for ΦΩΤΙ is correct, but the diplomatic read includes the start of the next word ΠΕ (from ΠΕΡΙΠΑΤΩΜΕΝ) which is incorrectly attached to the preceding token in the blind read.",
+        "tier": "tier2_anomaly",
+        "snr": 0.942
+      }
+    ],
+    "generated_at": "2026-12-13T22:42:30Z"
+  },
+  "nt_1john_before_vs_after_kraken_ctc": {
+    "before_dp": {
+      "aligner_method": "script_specialist_viterbi_dp_v1",
+      "total_words": 2137,
+      "moe_consensus_count": 1916,
+      "needs_review_count": 221,
+      "approximate_count": 0,
+      "consensus_rate_pct": 89.66,
+      "tier1_consensus_count": 1916,
+      "tier2_anomaly_count": 62,
+      "tier3_philological_count": 159,
+      "mean_aligner_score": 0.8549,
+      "mean_confidence": 0.888,
+      "mean_snr": 0.8891,
+      "pass2_judge_strips": 115
+    },
+    "after_kraken_ctc": {
+      "aligner_method": "kraken_ctc_wfst_v1",
+      "total_words": 2137,
+      "moe_consensus_count": 1945,
+      "needs_review_count": 191,
+      "approximate_count": 1,
+      "consensus_rate_pct": 91.02,
+      "tier1_consensus_count": 1945,
+      "tier2_anomaly_count": 58,
+      "tier3_philological_count": 134,
+      "mean_aligner_score": 0.9198,
+      "mean_confidence": 0.9224,
+      "mean_snr": 0.8913,
+      "pass2_judge_strips": 114
+    },
+    "delta": {
+      "consensus_rate_lift_pct_pts": 1.36,
+      "moe_consensus_words_delta": 29,
+      "mean_aligner_score_delta": 0.0649,
+      "mean_confidence_delta": 0.0344
+    }
+  },
+  "combined_2book_summary": {
+    "books_completed": [
+      "Jonah (OT, Ch. 1-4)",
+      "1 John (NT, Ch. 1-5)"
+    ],
+    "total_verses": 153,
+    "verses_covered": 153,
+    "folios": 9,
+    "columns": 21,
+    "lines": 729,
+    "total_words": 2825,
+    "macula_jonah_morphemes": 1081,
+    "moe_consensus_count": 2621,
+    "total_exceptions_count": 204,
+    "combined_consensus_rate_pct": 92.78,
+    "combined_gemini_input_tokens": 1080399,
+    "combined_gemini_output_tokens": 121547,
+    "combined_batch_api_cost_usd": 0.2262
+  },
+  "full_bible_66_projection": {
+    "manifest_books": 66,
+    "ot_books": 39,
+    "nt_books": 27,
+    "manifest_chapters": 1189,
+    "estimated_folios": 1205,
+    "estimated_lines": 97605,
+    "estimated_strips": 25573,
+    "estimated_words": 443000,
+    "projected_2vcpu_ctc_hours": 8.95,
+    "projected_1gpu_ctc_hours": 0.33,
+    "projected_gemini_batch_cost_usd": 30.29,
+    "estimated_auto_ship_words": 411010,
+    "estimated_scholar_exception_words": 31990
+  }
+}

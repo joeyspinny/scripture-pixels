@@ -1,0 +1,6800 @@
+{
+  "schema_version": "1.1.0",
+  "document_id": "spix-vaticanus-p1349-jhn-1-1-8",
+  "license": "CC0-1.0",
+  "generated_at": "2026-12-13T19:17:39Z",
+  "generator": "scripture-pixels-moe-pipeline/1.1.0",
+  "witness": {
+    "witness_id": "codex_vaticanus",
+    "name": "Codex Vaticanus",
+    "shelfmark": "Biblioteca Apostolica Vaticana, Vat.gr.1209 (GA 03 / B)",
+    "tradition": "NT",
+    "language": "grc",
+    "script": "greek_majuscule",
+    "date_range": "c. 300–325 CE",
+    "holding_institution": "Biblioteca Apostolica Vaticana",
+    "license_note": "IIIF manifest and folio scan served by Biblioteca Apostolica Vaticana (DigiVatLib); standoff word-pixel alignment coordinates CC0-1.0.",
+    "reading_direction": "ltr",
+    "catalog_uri": "https://digi.vatlib.it/view/MSS_Vat.gr.1209"
+  },
+  "surface": {
+    "surface_id": "vaticanus-vat-gr-1209-p1349",
+    "folio": "p. 1349 (fol. 675r, Col. 3)",
+    "iiif_manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json",
+    "iiif_canvas": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/canvas/p1353",
+    "iiif_image_service": "https://digi.vatlib.it/iiifimage/MSS_Vat.gr.1209/Vat.gr.1209_1353_pa_1349.jp2",
+    "fallback_image_url": "images/vaticanus_p1349.jpg",
+    "copyright_note": "Copyright © Biblioteca Apostolica Vaticana (IIIF canvas p1353). Standoff alignment coordinates are CC0-1.0 and reference the institutional IIIF surface without claiming rights over the scan.",
+    "image_width": 1600,
+    "image_height": 1705,
+    "sha256": "16098ca828dc7f81d72265d364b513eaf6831b38b992f432e87b817921718b45",
+    "columns": [
+      {
+        "index": 0,
+        "bbox": [
+          0.11812,
+          0.13959,
+          0.20875,
+          0.66041
+        ]
+      },
+      {
+        "index": 1,
+        "bbox": [
+          0.36875,
+          0.13959,
+          0.21688,
+          0.66041
+        ]
+      },
+      {
+        "index": 2,
+        "bbox": [
+          0.60125,
+          0.13959,
+          0.23438,
+          0.66041
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "index": 0,
+        "column_index": 2,
+        "bbox": [
+          0.59875,
+          0.13607,
+          0.23062,
+          0.01232
+        ]
+      },
+      {
+        "index": 1,
+        "column_index": 2,
+        "bbox": [
+          0.60062,
+          0.14839,
+          0.22625,
+          0.01877
+        ]
+      },
+      {
+        "index": 2,
+        "column_index": 2,
+        "bbox": [
+          0.60625,
+          0.16716,
+          0.2275,
+          0.01349
+        ]
+      },
+      {
+        "index": 3,
+        "column_index": 2,
+        "bbox": [
+          0.6075,
+          0.18065,
+          0.22125,
+          0.01525
+        ]
+      },
+      {
+        "index": 4,
+        "column_index": 2,
+        "bbox": [
+          0.63187,
+          0.19589,
+          0.19187,
+          0.01408
+        ]
+      },
+      {
+        "index": 5,
+        "column_index": 2,
+        "bbox": [
+          0.62625,
+          0.20997,
+          0.1975,
+          0.01525
+        ]
+      },
+      {
+        "index": 6,
+        "column_index": 2,
+        "bbox": [
+          0.63125,
+          0.22522,
+          0.19625,
+          0.00997
+        ]
+      },
+      {
+        "index": 7,
+        "column_index": 2,
+        "bbox": [
+          0.63125,
+          0.23519,
+          0.19312,
+          0.01877
+        ]
+      },
+      {
+        "index": 8,
+        "column_index": 2,
+        "bbox": [
+          0.63187,
+          0.25396,
+          0.2,
+          0.00997
+        ]
+      },
+      {
+        "index": 9,
+        "column_index": 2,
+        "bbox": [
+          0.62375,
+          0.26393,
+          0.2075,
+          0.01466
+        ]
+      },
+      {
+        "index": 10,
+        "column_index": 2,
+        "bbox": [
+          0.625,
+          0.27859,
+          0.19687,
+          0.0176
+        ]
+      },
+      {
+        "index": 11,
+        "column_index": 2,
+        "bbox": [
+          0.60188,
+          0.29619,
+          0.22687,
+          0.01466
+        ]
+      },
+      {
+        "index": 12,
+        "column_index": 2,
+        "bbox": [
+          0.62375,
+          0.31085,
+          0.20938,
+          0.01525
+        ]
+      },
+      {
+        "index": 13,
+        "column_index": 2,
+        "bbox": [
+          0.63125,
+          0.3261,
+          0.19875,
+          0.01408
+        ]
+      },
+      {
+        "index": 14,
+        "column_index": 2,
+        "bbox": [
+          0.63062,
+          0.34018,
+          0.20813,
+          0.01466
+        ]
+      },
+      {
+        "index": 15,
+        "column_index": 2,
+        "bbox": [
+          0.63062,
+          0.35484,
+          0.19625,
+          0.01408
+        ]
+      },
+      {
+        "index": 16,
+        "column_index": 2,
+        "bbox": [
+          0.6275,
+          0.36891,
+          0.20875,
+          0.01408
+        ]
+      },
+      {
+        "index": 17,
+        "column_index": 2,
+        "bbox": [
+          0.62438,
+          0.38299,
+          0.205,
+          0.01408
+        ]
+      },
+      {
+        "index": 18,
+        "column_index": 2,
+        "bbox": [
+          0.63125,
+          0.39707,
+          0.19312,
+          0.01466
+        ]
+      },
+      {
+        "index": 19,
+        "column_index": 2,
+        "bbox": [
+          0.62562,
+          0.41173,
+          0.2175,
+          0.00938
+        ]
+      },
+      {
+        "index": 20,
+        "column_index": 2,
+        "bbox": [
+          0.63062,
+          0.42111,
+          0.21,
+          0.01935
+        ]
+      },
+      {
+        "index": 21,
+        "column_index": 2,
+        "bbox": [
+          0.63125,
+          0.44047,
+          0.21188,
+          0.01525
+        ]
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "vat_jhn_001",
+      "sequence_index": 0,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001001"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "In",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.5975,
+              0.13469
+            ],
+            [
+              0.65563,
+              0.1351
+            ],
+            [
+              0.65563,
+              0.14977
+            ],
+            [
+              0.5975,
+              0.14935
+            ]
+          ],
+          "bbox": [
+            0.5975,
+            0.13469,
+            0.05813,
+            0.01508
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Illuminated blue/gold rubricated initial Ε in left gutter + Ν at column start"
+    },
+    {
+      "id": "vat_jhn_002",
+      "sequence_index": 1,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001002"
+      ],
+      "diplomatic_text": "ΑΡΧΗ",
+      "normalized_text": "ἀρχῇ",
+      "lemma": "ἀρχή",
+      "gloss_en": "beginning",
+      "strongs": "G0746",
+      "morphology": "N-DSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65375,
+              0.1349
+            ],
+            [
+              0.70437,
+              0.1349
+            ],
+            [
+              0.70437,
+              0.14956
+            ],
+            [
+              0.65375,
+              0.14956
+            ]
+          ],
+          "bbox": [
+            0.65375,
+            0.1349,
+            0.05062,
+            0.01466
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.799,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΡΧΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_003",
+      "sequence_index": 2,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001003"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70375,
+              0.13548
+            ],
+            [
+              0.73125,
+              0.13548
+            ],
+            [
+              0.73125,
+              0.14956
+            ],
+            [
+              0.70375,
+              0.14956
+            ]
+          ],
+          "bbox": [
+            0.70375,
+            0.13548,
+            0.0275,
+            0.01408
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.932,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_004",
+      "sequence_index": 3,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001004"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72937,
+              0.1349
+            ],
+            [
+              0.74313,
+              0.1349
+            ],
+            [
+              0.74313,
+              0.14721
+            ],
+            [
+              0.72937,
+              0.14721
+            ]
+          ],
+          "bbox": [
+            0.72937,
+            0.1349,
+            0.01376,
+            0.01231
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.714,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_005",
+      "sequence_index": 4,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001005"
+      ],
+      "diplomatic_text": "ΛΟΓΟΣ",
+      "normalized_text": "λόγος",
+      "lemma": "λόγος",
+      "gloss_en": "Word",
+      "strongs": "G3056",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.74062,
+              0.13724
+            ],
+            [
+              0.79937,
+              0.13724
+            ],
+            [
+              0.79937,
+              0.14721
+            ],
+            [
+              0.74062,
+              0.14721
+            ]
+          ],
+          "bbox": [
+            0.74062,
+            0.13724,
+            0.05875,
+            0.00997
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.717,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΛΟΓΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_006",
+      "sequence_index": 5,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001006"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.8,
+              0.1351
+            ],
+            [
+              0.83062,
+              0.13469
+            ],
+            [
+              0.83062,
+              0.14935
+            ],
+            [
+              0.8,
+              0.14977
+            ]
+          ],
+          "bbox": [
+            0.8,
+            0.13469,
+            0.03062,
+            0.01508
+          ],
+          "line_index": 0,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.779,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_007",
+      "sequence_index": 6,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001007"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63187,
+              0.14739
+            ],
+            [
+              0.64438,
+              0.14821
+            ],
+            [
+              0.64438,
+              0.16346
+            ],
+            [
+              0.63187,
+              0.16264
+            ]
+          ],
+          "bbox": [
+            0.63187,
+            0.14739,
+            0.01251,
+            0.01607
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.956,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_008",
+      "sequence_index": 7,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001008"
+      ],
+      "diplomatic_text": "ΛΟΓΟΣ",
+      "normalized_text": "λόγος",
+      "lemma": "λόγος",
+      "gloss_en": "Word",
+      "strongs": "G3056",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.64312,
+              0.14721
+            ],
+            [
+              0.69,
+              0.14721
+            ],
+            [
+              0.69,
+              0.16833
+            ],
+            [
+              0.64312,
+              0.16833
+            ]
+          ],
+          "bbox": [
+            0.64312,
+            0.14721,
+            0.04688,
+            0.02112
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.968,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΛΟΓΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_009",
+      "sequence_index": 8,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001009"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68937,
+              0.14742
+            ],
+            [
+              0.72437,
+              0.14701
+            ],
+            [
+              0.72437,
+              0.16812
+            ],
+            [
+              0.68937,
+              0.16853
+            ]
+          ],
+          "bbox": [
+            0.68937,
+            0.14701,
+            0.035,
+            0.02152
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_010",
+      "sequence_index": 9,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001010"
+      ],
+      "diplomatic_text": "ΠΡΟΣ",
+      "normalized_text": "πρός",
+      "lemma": "πρός",
+      "gloss_en": "with",
+      "strongs": "G4314",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72313,
+              0.1476
+            ],
+            [
+              0.77,
+              0.14801
+            ],
+            [
+              0.77,
+              0.16853
+            ],
+            [
+              0.72313,
+              0.16812
+            ]
+          ],
+          "bbox": [
+            0.72313,
+            0.1476,
+            0.04687,
+            0.02093
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.944,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΡΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_011",
+      "sequence_index": 10,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001011"
+      ],
+      "diplomatic_text": "ΤΟΝ",
+      "normalized_text": "τόν",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76938,
+              0.14808
+            ],
+            [
+              0.80688,
+              0.1487
+            ],
+            [
+              0.80688,
+              0.16864
+            ],
+            [
+              0.76938,
+              0.16802
+            ]
+          ],
+          "bbox": [
+            0.76938,
+            0.14808,
+            0.0375,
+            0.02056
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.917,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_012",
+      "sequence_index": 11,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001012"
+      ],
+      "diplomatic_text": "Θ̅Ν̅",
+      "normalized_text": "θεόν",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-ASM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.80437,
+              0.14742
+            ],
+            [
+              0.82812,
+              0.14701
+            ],
+            [
+              0.82812,
+              0.16109
+            ],
+            [
+              0.80437,
+              0.1615
+            ]
+          ],
+          "bbox": [
+            0.80437,
+            0.14701,
+            0.02375,
+            0.01449
+          ],
+          "line_index": 1,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.934,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Nomen sacrum contraction ΘΝ with supralinear bar"
+    },
+    {
+      "id": "vat_jhn_013",
+      "sequence_index": 12,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001013"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63125,
+              0.16677
+            ],
+            [
+              0.66125,
+              0.16636
+            ],
+            [
+              0.66125,
+              0.18161
+            ],
+            [
+              0.63125,
+              0.18202
+            ]
+          ],
+          "bbox": [
+            0.63125,
+            0.16636,
+            0.03,
+            0.01566
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.714,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_014",
+      "sequence_index": 13,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001014"
+      ],
+      "diplomatic_text": "Θ̅Σ̅",
+      "normalized_text": "θεός",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-NSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.66063,
+              0.16736
+            ],
+            [
+              0.685,
+              0.16695
+            ],
+            [
+              0.685,
+              0.18161
+            ],
+            [
+              0.66063,
+              0.18202
+            ]
+          ],
+          "bbox": [
+            0.66063,
+            0.16695,
+            0.02437,
+            0.01507
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.824,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Nomen sacrum contraction ΘΣ with supralinear bar"
+    },
+    {
+      "id": "vat_jhn_015",
+      "sequence_index": 14,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001015"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68625,
+              0.16598
+            ],
+            [
+              0.71125,
+              0.16598
+            ],
+            [
+              0.71125,
+              0.18182
+            ],
+            [
+              0.68625,
+              0.18182
+            ]
+          ],
+          "bbox": [
+            0.68625,
+            0.16598,
+            0.025,
+            0.01584
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_016",
+      "sequence_index": 15,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001016"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὁ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.71188,
+              0.16674
+            ],
+            [
+              0.72375,
+              0.16757
+            ],
+            [
+              0.72375,
+              0.18223
+            ],
+            [
+              0.71188,
+              0.18141
+            ]
+          ],
+          "bbox": [
+            0.71188,
+            0.16674,
+            0.01187,
+            0.01549
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.982,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_017",
+      "sequence_index": 16,
+      "verse_ref": "JHN 1:1",
+      "canonical_word_ids": [
+        "n43001001017"
+      ],
+      "diplomatic_text": "ΛΟΓΟΣ",
+      "normalized_text": "λόγος",
+      "lemma": "λόγος",
+      "gloss_en": "Word",
+      "strongs": "G3056",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72437,
+              0.16598
+            ],
+            [
+              0.78063,
+              0.16598
+            ],
+            [
+              0.78063,
+              0.18123
+            ],
+            [
+              0.72437,
+              0.18123
+            ]
+          ],
+          "bbox": [
+            0.72437,
+            0.16598,
+            0.05626,
+            0.01525
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.955,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΛΟΓΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_018",
+      "sequence_index": 17,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002001"
+      ],
+      "diplomatic_text": "ΟΥΤΟΣ",
+      "normalized_text": "οὗτος",
+      "lemma": "οὗτος",
+      "gloss_en": "This one",
+      "strongs": "G3778",
+      "morphology": "D-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.78187,
+              0.16657
+            ],
+            [
+              0.835,
+              0.16657
+            ],
+            [
+              0.835,
+              0.18123
+            ],
+            [
+              0.78187,
+              0.18123
+            ]
+          ],
+          "bbox": [
+            0.78187,
+            0.16657,
+            0.05313,
+            0.01466
+          ],
+          "line_index": 2,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.893,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.975,
+          "aligner_score": 0.893,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΤΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_019",
+      "sequence_index": 18,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002002"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63062,
+              0.17906
+            ],
+            [
+              0.6575,
+              0.17988
+            ],
+            [
+              0.6575,
+              0.19689
+            ],
+            [
+              0.63062,
+              0.19607
+            ]
+          ],
+          "bbox": [
+            0.63062,
+            0.17906,
+            0.02688,
+            0.01783
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.883,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.86,
+          "aligner_score": 0.883,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_020",
+      "sequence_index": 19,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002003"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.655,
+              0.17947
+            ],
+            [
+              0.68063,
+              0.17947
+            ],
+            [
+              0.68063,
+              0.19531
+            ],
+            [
+              0.655,
+              0.19531
+            ]
+          ],
+          "bbox": [
+            0.655,
+            0.17947,
+            0.02563,
+            0.01584
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.899,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.899,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_021",
+      "sequence_index": 20,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002004"
+      ],
+      "diplomatic_text": "ΑΡΧΗ",
+      "normalized_text": "ἀρχῇ",
+      "lemma": "ἀρχή",
+      "gloss_en": "beginning",
+      "strongs": "G0746",
+      "morphology": "N-DSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68063,
+              0.17947
+            ],
+            [
+              0.72875,
+              0.17947
+            ],
+            [
+              0.72875,
+              0.19707
+            ],
+            [
+              0.68063,
+              0.19707
+            ]
+          ],
+          "bbox": [
+            0.68063,
+            0.17947,
+            0.04812,
+            0.0176
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.942,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.942,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΡΧΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_022",
+      "sequence_index": 21,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002005"
+      ],
+      "diplomatic_text": "ΠΡΟΣ",
+      "normalized_text": "πρός",
+      "lemma": "πρός",
+      "gloss_en": "with",
+      "strongs": "G4314",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72688,
+              0.18065
+            ],
+            [
+              0.77375,
+              0.18065
+            ],
+            [
+              0.77375,
+              0.19707
+            ],
+            [
+              0.72688,
+              0.19707
+            ]
+          ],
+          "bbox": [
+            0.72688,
+            0.18065,
+            0.04687,
+            0.01642
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.878,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.881,
+          "aligner_score": 0.878,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΡΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_023",
+      "sequence_index": 22,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002006"
+      ],
+      "diplomatic_text": "ΤΟΝ",
+      "normalized_text": "τόν",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-ASM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.77375,
+              0.18016
+            ],
+            [
+              0.80375,
+              0.17996
+            ],
+            [
+              0.80375,
+              0.19638
+            ],
+            [
+              0.77375,
+              0.19658
+            ]
+          ],
+          "bbox": [
+            0.77375,
+            0.17996,
+            0.03,
+            0.01662
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.914,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.914,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_024",
+      "sequence_index": 23,
+      "verse_ref": "JHN 1:2",
+      "canonical_word_ids": [
+        "n43001002007"
+      ],
+      "diplomatic_text": "Θ̅Ν̅",
+      "normalized_text": "θεόν",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-ASM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.80125,
+              0.18026
+            ],
+            [
+              0.83,
+              0.17985
+            ],
+            [
+              0.83,
+              0.19569
+            ],
+            [
+              0.80125,
+              0.1961
+            ]
+          ],
+          "bbox": [
+            0.80125,
+            0.17985,
+            0.02875,
+            0.01625
+          ],
+          "line_index": 3,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.849,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.88,
+          "aligner_score": 0.849,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Nomen sacrum contraction ΘΝ with supralinear bar"
+    },
+    {
+      "id": "vat_jhn_025",
+      "sequence_index": 24,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003001"
+      ],
+      "diplomatic_text": "ΠΑΝΤΑ",
+      "normalized_text": "πάντα",
+      "lemma": "πᾶς",
+      "gloss_en": "All things",
+      "strongs": "G3956",
+      "morphology": "A-NPN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63062,
+              0.19493
+            ],
+            [
+              0.69688,
+              0.19452
+            ],
+            [
+              0.69688,
+              0.20977
+            ],
+            [
+              0.63062,
+              0.21018
+            ]
+          ],
+          "bbox": [
+            0.63062,
+            0.19452,
+            0.06626,
+            0.01566
+          ],
+          "line_index": 4,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.858,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.854,
+          "aligner_score": 0.858,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΑΝΤΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_026",
+      "sequence_index": 25,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003002"
+      ],
+      "diplomatic_text": "ΔΙ",
+      "normalized_text": "δι’",
+      "lemma": "διά",
+      "gloss_en": "through",
+      "strongs": "G1223",
+      "morphology": "PREP",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69688,
+              0.19431
+            ],
+            [
+              0.70937,
+              0.19513
+            ],
+            [
+              0.70937,
+              0.2051
+            ],
+            [
+              0.69688,
+              0.20428
+            ]
+          ],
+          "bbox": [
+            0.69688,
+            0.19431,
+            0.01249,
+            0.01079
+          ],
+          "line_index": 4,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.877,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.936,
+          "aligner_score": 0.877,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΔΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Scriptio continua elision (ΔΙΑΥΤΟΥ)"
+    },
+    {
+      "id": "vat_jhn_027",
+      "sequence_index": 26,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003003"
+      ],
+      "diplomatic_text": "ΑΥΤΟΥ",
+      "normalized_text": "αὐτοῦ",
+      "lemma": "αὐτός",
+      "gloss_en": "Him",
+      "strongs": "G0846",
+      "morphology": "P-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70875,
+              0.19513
+            ],
+            [
+              0.7675,
+              0.19431
+            ],
+            [
+              0.7675,
+              0.21073
+            ],
+            [
+              0.70875,
+              0.21155
+            ]
+          ],
+          "bbox": [
+            0.70875,
+            0.19431,
+            0.05875,
+            0.01724
+          ],
+          "line_index": 4,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.835,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.798,
+          "aligner_score": 0.835,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_028",
+      "sequence_index": 27,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003004"
+      ],
+      "diplomatic_text": "ΕΓΕΝΕΤΟ",
+      "normalized_text": "ἐγένετο",
+      "lemma": "γίνομαι",
+      "gloss_en": "came into being",
+      "strongs": "G1096",
+      "morphology": "V-2ADI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.765,
+              0.1951
+            ],
+            [
+              0.825,
+              0.19551
+            ],
+            [
+              0.825,
+              0.21135
+            ],
+            [
+              0.765,
+              0.21094
+            ]
+          ],
+          "bbox": [
+            0.765,
+            0.1951,
+            0.06,
+            0.01625
+          ],
+          "line_index": 4,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.625,
+              0.20946
+            ],
+            [
+              0.6525,
+              0.21048
+            ],
+            [
+              0.6525,
+              0.22691
+            ],
+            [
+              0.625,
+              0.22588
+            ]
+          ],
+          "bbox": [
+            0.625,
+            0.20946,
+            0.0275,
+            0.01745
+          ],
+          "line_index": 5,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.889,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.946,
+          "aligner_score": 0.889,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΓΕΝΕΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Wraps across lines 4–5 (ΕΓΕΝΕ | ΤΟ)"
+    },
+    {
+      "id": "vat_jhn_029",
+      "sequence_index": 28,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003005"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65187,
+              0.209
+            ],
+            [
+              0.68125,
+              0.20859
+            ],
+            [
+              0.68125,
+              0.21974
+            ],
+            [
+              0.65187,
+              0.22015
+            ]
+          ],
+          "bbox": [
+            0.65187,
+            0.20859,
+            0.02938,
+            0.01156
+          ],
+          "line_index": 5,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.902,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.96,
+          "aligner_score": 0.902,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_030",
+      "sequence_index": 29,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003006"
+      ],
+      "diplomatic_text": "ΧΩΡΙΣ",
+      "normalized_text": "χωρίς",
+      "lemma": "χωρίς",
+      "gloss_en": "apart from",
+      "strongs": "G5565",
+      "morphology": "ADV",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.67937,
+              0.209
+            ],
+            [
+              0.7325,
+              0.20859
+            ],
+            [
+              0.7325,
+              0.22619
+            ],
+            [
+              0.67937,
+              0.2266
+            ]
+          ],
+          "bbox": [
+            0.67937,
+            0.20859,
+            0.05313,
+            0.01801
+          ],
+          "line_index": 5,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.94,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.94,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΧΩΡΙΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_031",
+      "sequence_index": 30,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003007"
+      ],
+      "diplomatic_text": "ΑΥΤΟΥ",
+      "normalized_text": "αὐτοῦ",
+      "lemma": "αὐτός",
+      "gloss_en": "Him",
+      "strongs": "G0846",
+      "morphology": "P-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.73,
+              0.2099
+            ],
+            [
+              0.79688,
+              0.20887
+            ],
+            [
+              0.79688,
+              0.22529
+            ],
+            [
+              0.73,
+              0.22632
+            ]
+          ],
+          "bbox": [
+            0.73,
+            0.20887,
+            0.06688,
+            0.01745
+          ],
+          "line_index": 5,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.832,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.796,
+          "aligner_score": 0.832,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_032",
+      "sequence_index": 31,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003008"
+      ],
+      "diplomatic_text": "ΕΓΕΝΕΤΟ",
+      "normalized_text": "ἐγένετο",
+      "lemma": "γίνομαι",
+      "gloss_en": "came into being",
+      "strongs": "G1096",
+      "morphology": "V-2ADI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.79563,
+              0.20997
+            ],
+            [
+              0.82563,
+              0.20997
+            ],
+            [
+              0.82563,
+              0.22639
+            ],
+            [
+              0.79563,
+              0.22639
+            ]
+          ],
+          "bbox": [
+            0.79563,
+            0.20997,
+            0.03,
+            0.01642
+          ],
+          "line_index": 5,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63,
+              0.22504
+            ],
+            [
+              0.68188,
+              0.22422
+            ],
+            [
+              0.68188,
+              0.23595
+            ],
+            [
+              0.63,
+              0.23677
+            ]
+          ],
+          "bbox": [
+            0.63,
+            0.22422,
+            0.05188,
+            0.01255
+          ],
+          "line_index": 6,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.865,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.779,
+          "aligner_score": 0.865,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "Minor diplomatic character discrepancy in blind strip read.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Wraps across lines 5–6 (ΕΓΕ | ΝΕΤΟ)"
+    },
+    {
+      "id": "vat_jhn_033",
+      "sequence_index": 32,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003009"
+      ],
+      "diplomatic_text": "ΟΥΔΕ",
+      "normalized_text": "οὐδέ",
+      "lemma": "οὐδέ",
+      "gloss_en": "not even",
+      "strongs": "G3761",
+      "morphology": "CONJ-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6825,
+              0.22405
+            ],
+            [
+              0.72937,
+              0.22405
+            ],
+            [
+              0.72937,
+              0.23636
+            ],
+            [
+              0.6825,
+              0.23636
+            ]
+          ],
+          "bbox": [
+            0.6825,
+            0.22405,
+            0.04687,
+            0.01231
+          ],
+          "line_index": 6,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.943,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.943,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΔΕ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_034",
+      "sequence_index": 33,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003010"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἕν",
+      "lemma": "εἷς",
+      "gloss_en": "one thing",
+      "strongs": "G1520",
+      "morphology": "A-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72688,
+              0.22405
+            ],
+            [
+              0.75062,
+              0.22405
+            ],
+            [
+              0.75062,
+              0.23402
+            ],
+            [
+              0.72688,
+              0.23402
+            ]
+          ],
+          "bbox": [
+            0.72688,
+            0.22405,
+            0.02374,
+            0.00997
+          ],
+          "line_index": 6,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.851,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.839,
+          "aligner_score": 0.851,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_035",
+      "sequence_index": 34,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003011"
+      ],
+      "diplomatic_text": "Ο",
+      "normalized_text": "ὅ",
+      "lemma": "ὅς",
+      "gloss_en": "that which",
+      "strongs": "G3739",
+      "morphology": "R-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.74875,
+              0.22425
+            ],
+            [
+              0.75625,
+              0.22384
+            ],
+            [
+              0.75625,
+              0.2344
+            ],
+            [
+              0.74875,
+              0.23481
+            ]
+          ],
+          "bbox": [
+            0.74875,
+            0.22384,
+            0.0075,
+            0.01097
+          ],
+          "line_index": 6,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.833,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.757,
+          "aligner_score": 0.833,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_036",
+      "sequence_index": 35,
+      "verse_ref": "JHN 1:3",
+      "canonical_word_ids": [
+        "n43001003012"
+      ],
+      "diplomatic_text": "ΓΕΓΟΝΕ",
+      "normalized_text": "γέγονεν",
+      "lemma": "γίνομαι",
+      "gloss_en": "has come into being",
+      "strongs": "G1096",
+      "morphology": "V-2RAI-3S",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.75375,
+              0.22463
+            ],
+            [
+              0.82875,
+              0.22463
+            ],
+            [
+              0.82875,
+              0.23636
+            ],
+            [
+              0.75375,
+              0.23636
+            ]
+          ],
+          "bbox": [
+            0.75375,
+            0.22463,
+            0.075,
+            0.01173
+          ],
+          "line_index": 6,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.867,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.886,
+          "aligner_score": 0.867,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΓΕΓΟΝΕ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Written without movable nu (ΓΕΓΟΝΕ)"
+    },
+    {
+      "id": "vat_jhn_037",
+      "sequence_index": 36,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004001"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63,
+              0.23381
+            ],
+            [
+              0.655,
+              0.23422
+            ],
+            [
+              0.655,
+              0.24889
+            ],
+            [
+              0.63,
+              0.24848
+            ]
+          ],
+          "bbox": [
+            0.63,
+            0.23381,
+            0.025,
+            0.01508
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_038",
+      "sequence_index": 37,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004002"
+      ],
+      "diplomatic_text": "ΑΥΤΩ",
+      "normalized_text": "αὐτῷ",
+      "lemma": "αὐτός",
+      "gloss_en": "Him",
+      "strongs": "G0846",
+      "morphology": "P-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65563,
+              0.23422
+            ],
+            [
+              0.71375,
+              0.23381
+            ],
+            [
+              0.71375,
+              0.25493
+            ],
+            [
+              0.65563,
+              0.25534
+            ]
+          ],
+          "bbox": [
+            0.65563,
+            0.23381,
+            0.05812,
+            0.02153
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_039",
+      "sequence_index": 38,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004003"
+      ],
+      "diplomatic_text": "ΖΩΗ",
+      "normalized_text": "ζωή",
+      "lemma": "ζωή",
+      "gloss_en": "life",
+      "strongs": "G2222",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.71375,
+              0.23453
+            ],
+            [
+              0.75687,
+              0.2335
+            ],
+            [
+              0.75687,
+              0.25462
+            ],
+            [
+              0.71375,
+              0.25565
+            ]
+          ],
+          "bbox": [
+            0.71375,
+            0.2335,
+            0.04312,
+            0.02215
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.935,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.935,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΖΩΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_040",
+      "sequence_index": 39,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004004"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.75813,
+              0.23381
+            ],
+            [
+              0.7825,
+              0.23422
+            ],
+            [
+              0.7825,
+              0.25416
+            ],
+            [
+              0.75813,
+              0.25375
+            ]
+          ],
+          "bbox": [
+            0.75813,
+            0.23381,
+            0.02437,
+            0.02035
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_041",
+      "sequence_index": 40,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004005"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.78125,
+              0.23578
+            ],
+            [
+              0.81437,
+              0.23578
+            ],
+            [
+              0.81437,
+              0.25513
+            ],
+            [
+              0.78125,
+              0.25513
+            ]
+          ],
+          "bbox": [
+            0.78125,
+            0.23578,
+            0.03312,
+            0.01935
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_042",
+      "sequence_index": 41,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004006"
+      ],
+      "diplomatic_text": "Η",
+      "normalized_text": "ἡ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.81312,
+              0.2346
+            ],
+            [
+              0.82563,
+              0.2346
+            ],
+            [
+              0.82563,
+              0.24809
+            ],
+            [
+              0.81312,
+              0.24809
+            ]
+          ],
+          "bbox": [
+            0.81312,
+            0.2346,
+            0.01251,
+            0.01349
+          ],
+          "line_index": 7,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Η",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_043",
+      "sequence_index": 42,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004007"
+      ],
+      "diplomatic_text": "ΖΩΗ",
+      "normalized_text": "ζωή",
+      "lemma": "ζωή",
+      "gloss_en": "life",
+      "strongs": "G2222",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63062,
+              0.25396
+            ],
+            [
+              0.67688,
+              0.25396
+            ],
+            [
+              0.67688,
+              0.2651
+            ],
+            [
+              0.63062,
+              0.2651
+            ]
+          ],
+          "bbox": [
+            0.63062,
+            0.25396,
+            0.04626,
+            0.01114
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.933,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.933,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΖΩΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_044",
+      "sequence_index": 43,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004008"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.67625,
+              0.25299
+            ],
+            [
+              0.71,
+              0.25258
+            ],
+            [
+              0.71,
+              0.26372
+            ],
+            [
+              0.67625,
+              0.26413
+            ]
+          ],
+          "bbox": [
+            0.67625,
+            0.25258,
+            0.03375,
+            0.01155
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_045",
+      "sequence_index": 44,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004009"
+      ],
+      "diplomatic_text": "ΤΟ",
+      "normalized_text": "τό",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7075,
+              0.25286
+            ],
+            [
+              0.73062,
+              0.25389
+            ],
+            [
+              0.73062,
+              0.26503
+            ],
+            [
+              0.7075,
+              0.264
+            ]
+          ],
+          "bbox": [
+            0.7075,
+            0.25286,
+            0.02312,
+            0.01217
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_046",
+      "sequence_index": 45,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004010"
+      ],
+      "diplomatic_text": "ΦΩΣ",
+      "normalized_text": "φῶς",
+      "lemma": "φῶς",
+      "gloss_en": "light",
+      "strongs": "G5457",
+      "morphology": "N-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.73062,
+              0.25279
+            ],
+            [
+              0.77125,
+              0.25279
+            ],
+            [
+              0.77125,
+              0.2651
+            ],
+            [
+              0.73062,
+              0.2651
+            ]
+          ],
+          "bbox": [
+            0.73062,
+            0.25279,
+            0.04063,
+            0.01231
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.902,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.902,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΩΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Original hand omitted τῶν ἀνθρώπων here; corrector added it in right margin"
+    },
+    {
+      "id": "vat_jhn_047",
+      "sequence_index": 46,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004011"
+      ],
+      "diplomatic_text": "των",
+      "normalized_text": "τῶν",
+      "lemma": "ὁ",
+      "gloss_en": "of the",
+      "strongs": "G3588",
+      "morphology": "T-GPM",
+      "relation": "variant",
+      "scribe_hand": "corrector_1",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.85125,
+              0.24172
+            ],
+            [
+              0.87313,
+              0.24274
+            ],
+            [
+              0.87313,
+              0.25799
+            ],
+            [
+              0.85125,
+              0.25696
+            ]
+          ],
+          "bbox": [
+            0.85125,
+            0.24172,
+            0.02188,
+            0.01627
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.78,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.892,
+          "aligner_score": 0.78,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": true,
+          "judge_verdict": "marginalia_insertion",
+          "judge_rationale": "Outer-margin corrector_1 insertion (⁘ τῶν ἀνθρώπων) isolated from main column.",
+          "consensus_tier": "tier3_philological"
+        }
+      },
+      "notes": "Omitted by original hand B*; added in right margin next to line 8 with insertion sign"
+    },
+    {
+      "id": "vat_jhn_048",
+      "sequence_index": 47,
+      "verse_ref": "JHN 1:4",
+      "canonical_word_ids": [
+        "n43001004012"
+      ],
+      "diplomatic_text": "ανθρωπων",
+      "normalized_text": "ἀνθρώπων",
+      "lemma": "ἄνθρωπος",
+      "gloss_en": "men / humanity",
+      "strongs": "G0444",
+      "morphology": "N-GPM",
+      "relation": "variant",
+      "scribe_hand": "corrector_1",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.87187,
+              0.24361
+            ],
+            [
+              0.92312,
+              0.2432
+            ],
+            [
+              0.92312,
+              0.25845
+            ],
+            [
+              0.87187,
+              0.25886
+            ]
+          ],
+          "bbox": [
+            0.87187,
+            0.2432,
+            0.05125,
+            0.01566
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.78,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.834,
+          "aligner_score": 0.78,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": true,
+          "judge_verdict": "marginalia_insertion",
+          "judge_rationale": "Outer-margin corrector_1 insertion (⁘ τῶν ἀνθρώπων) isolated from main column.",
+          "consensus_tier": "tier3_philological"
+        }
+      },
+      "notes": "Marginal correction adjacent to line 8 (abbreviated ανθρ̅ωπ̅)"
+    },
+    {
+      "id": "vat_jhn_049",
+      "sequence_index": 48,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005001"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76938,
+              0.25317
+            ],
+            [
+              0.81,
+              0.25358
+            ],
+            [
+              0.81,
+              0.26531
+            ],
+            [
+              0.76938,
+              0.2649
+            ]
+          ],
+          "bbox": [
+            0.76938,
+            0.25317,
+            0.04062,
+            0.01214
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.812,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.758,
+          "aligner_score": 0.812,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_050",
+      "sequence_index": 49,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005002"
+      ],
+      "diplomatic_text": "ΤΟ",
+      "normalized_text": "τό",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.8075,
+              0.25358
+            ],
+            [
+              0.83313,
+              0.25317
+            ],
+            [
+              0.83313,
+              0.2649
+            ],
+            [
+              0.8075,
+              0.26531
+            ]
+          ],
+          "bbox": [
+            0.8075,
+            0.25317,
+            0.02563,
+            0.01214
+          ],
+          "line_index": 8,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.87,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.968,
+          "aligner_score": 0.87,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_051",
+      "sequence_index": 50,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005003"
+      ],
+      "diplomatic_text": "ΦΩΣ",
+      "normalized_text": "φῶς",
+      "lemma": "φῶς",
+      "gloss_en": "light",
+      "strongs": "G5457",
+      "morphology": "N-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62375,
+              0.26365
+            ],
+            [
+              0.675,
+              0.26304
+            ],
+            [
+              0.675,
+              0.27946
+            ],
+            [
+              0.62375,
+              0.28007
+            ]
+          ],
+          "bbox": [
+            0.62375,
+            0.26304,
+            0.05125,
+            0.01703
+          ],
+          "line_index": 9,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.874,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.945,
+          "aligner_score": 0.874,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΩΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_052",
+      "sequence_index": 51,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005004"
+      ],
+      "diplomatic_text": "ΕΝ",
+      "normalized_text": "ἐν",
+      "lemma": "ἐν",
+      "gloss_en": "in",
+      "strongs": "G1722",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.67625,
+              0.26314
+            ],
+            [
+              0.70125,
+              0.26355
+            ],
+            [
+              0.70125,
+              0.2788
+            ],
+            [
+              0.67625,
+              0.27839
+            ]
+          ],
+          "bbox": [
+            0.67625,
+            0.26314,
+            0.025,
+            0.01566
+          ],
+          "line_index": 9,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.947,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.947,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_053",
+      "sequence_index": 52,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005005"
+      ],
+      "diplomatic_text": "ΤΗ",
+      "normalized_text": "τῇ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-DSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70125,
+              0.26342
+            ],
+            [
+              0.73,
+              0.26444
+            ],
+            [
+              0.73,
+              0.28028
+            ],
+            [
+              0.70125,
+              0.27925
+            ]
+          ],
+          "bbox": [
+            0.70125,
+            0.26342,
+            0.02875,
+            0.01686
+          ],
+          "line_index": 9,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_054",
+      "sequence_index": 53,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005006"
+      ],
+      "diplomatic_text": "ΣΚΟΤΙΑ",
+      "normalized_text": "σκοτίᾳ",
+      "lemma": "σκοτία",
+      "gloss_en": "darkness",
+      "strongs": "G4653",
+      "morphology": "N-DSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.73125,
+              0.26255
+            ],
+            [
+              0.80125,
+              0.26296
+            ],
+            [
+              0.80125,
+              0.27997
+            ],
+            [
+              0.73125,
+              0.27956
+            ]
+          ],
+          "bbox": [
+            0.73125,
+            0.26255,
+            0.07,
+            0.01742
+          ],
+          "line_index": 9,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.833,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.815,
+          "aligner_score": 0.833,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΣΚΟΤΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_055",
+      "sequence_index": 54,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005007"
+      ],
+      "diplomatic_text": "ΦΑΙΝΕΙ",
+      "normalized_text": "φαίνει",
+      "lemma": "φαίνω",
+      "gloss_en": "shines",
+      "strongs": "G5316",
+      "morphology": "V-PAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.79937,
+              0.26224
+            ],
+            [
+              0.8325,
+              0.26327
+            ],
+            [
+              0.8325,
+              0.28028
+            ],
+            [
+              0.79937,
+              0.27925
+            ]
+          ],
+          "bbox": [
+            0.79937,
+            0.26224,
+            0.03313,
+            0.01804
+          ],
+          "line_index": 9,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62375,
+              0.27732
+            ],
+            [
+              0.66187,
+              0.27752
+            ],
+            [
+              0.66187,
+              0.29746
+            ],
+            [
+              0.62375,
+              0.29726
+            ]
+          ],
+          "bbox": [
+            0.62375,
+            0.27732,
+            0.03812,
+            0.02014
+          ],
+          "line_index": 10,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.888,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.939,
+          "aligner_score": 0.888,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΑΙΝΕΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Wraps across lines 9–10 (ΦΑΙ | ΝΕΙ)"
+    },
+    {
+      "id": "vat_jhn_056",
+      "sequence_index": 55,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005008"
+      ],
+      "diplomatic_text": "ΚΑΙ",
+      "normalized_text": "καί",
+      "lemma": "καί",
+      "gloss_en": "and",
+      "strongs": "G2532",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.66187,
+              0.27762
+            ],
+            [
+              0.69375,
+              0.27721
+            ],
+            [
+              0.69375,
+              0.29188
+            ],
+            [
+              0.66187,
+              0.29229
+            ]
+          ],
+          "bbox": [
+            0.66187,
+            0.27721,
+            0.03188,
+            0.01508
+          ],
+          "line_index": 10,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_057",
+      "sequence_index": 56,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005009"
+      ],
+      "diplomatic_text": "Η",
+      "normalized_text": "ἡ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69563,
+              0.27762
+            ],
+            [
+              0.7075,
+              0.27721
+            ],
+            [
+              0.7075,
+              0.29598
+            ],
+            [
+              0.69563,
+              0.29639
+            ]
+          ],
+          "bbox": [
+            0.69563,
+            0.27721,
+            0.01187,
+            0.01918
+          ],
+          "line_index": 10,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "Η",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_058",
+      "sequence_index": 57,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005010"
+      ],
+      "diplomatic_text": "ΣΚΟΤΙΑ",
+      "normalized_text": "σκοτία",
+      "lemma": "σκοτία",
+      "gloss_en": "darkness",
+      "strongs": "G4653",
+      "morphology": "N-NSF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70562,
+              0.27762
+            ],
+            [
+              0.76812,
+              0.27721
+            ],
+            [
+              0.76812,
+              0.2954
+            ],
+            [
+              0.70562,
+              0.29581
+            ]
+          ],
+          "bbox": [
+            0.70562,
+            0.27721,
+            0.0625,
+            0.0186
+          ],
+          "line_index": 10,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.67,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.955,
+          "aligner_score": 0.67,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΣΚΟΤΙΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Partially obscured by parchment yellow stain; verify ink bounds"
+    },
+    {
+      "id": "vat_jhn_059",
+      "sequence_index": 58,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005011"
+      ],
+      "diplomatic_text": "ΑΥΤΟ",
+      "normalized_text": "αὐτό",
+      "lemma": "αὐτός",
+      "gloss_en": "it",
+      "strongs": "G0846",
+      "morphology": "P-ASN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7675,
+              0.27783
+            ],
+            [
+              0.82312,
+              0.27701
+            ],
+            [
+              0.82312,
+              0.29695
+            ],
+            [
+              0.7675,
+              0.29777
+            ]
+          ],
+          "bbox": [
+            0.7675,
+            0.27701,
+            0.05562,
+            0.02076
+          ],
+          "line_index": 10,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.67,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.91,
+          "aligner_score": 0.67,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Under yellow parchment stain on line 10; lower confidence"
+    },
+    {
+      "id": "vat_jhn_060",
+      "sequence_index": 59,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005012"
+      ],
+      "diplomatic_text": "ΟΥ",
+      "normalized_text": "οὐ",
+      "lemma": "οὐ",
+      "gloss_en": "not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6275,
+              0.29543
+            ],
+            [
+              0.65438,
+              0.2946
+            ],
+            [
+              0.65438,
+              0.30985
+            ],
+            [
+              0.6275,
+              0.31067
+            ]
+          ],
+          "bbox": [
+            0.6275,
+            0.2946,
+            0.02688,
+            0.01607
+          ],
+          "line_index": 11,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.872,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.901,
+          "aligner_score": 0.872,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_061",
+      "sequence_index": 60,
+      "verse_ref": "JHN 1:5",
+      "canonical_word_ids": [
+        "n43001005013"
+      ],
+      "diplomatic_text": "ΚΑΤΕΛΑΒΕΝ",
+      "normalized_text": "κατέλαβεν",
+      "lemma": "καταλαμβάνω",
+      "gloss_en": "overcame / comprehended",
+      "strongs": "G2638",
+      "morphology": "V-2AAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65438,
+              0.2956
+            ],
+            [
+              0.76938,
+              0.2956
+            ],
+            [
+              0.76938,
+              0.31202
+            ],
+            [
+              0.65438,
+              0.31202
+            ]
+          ],
+          "bbox": [
+            0.65438,
+            0.2956,
+            0.115,
+            0.01642
+          ],
+          "line_index": 11,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.907,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.907,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΚΑΤΕΛΑΒΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_062",
+      "sequence_index": 61,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006001"
+      ],
+      "diplomatic_text": "ΕΓΕΝΕΤΟ",
+      "normalized_text": "ἐγένετο",
+      "lemma": "γίνομαι",
+      "gloss_en": "Came into being",
+      "strongs": "G1096",
+      "morphology": "V-2ADI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76812,
+              0.29639
+            ],
+            [
+              0.83,
+              0.29598
+            ],
+            [
+              0.83,
+              0.30595
+            ],
+            [
+              0.76812,
+              0.30636
+            ]
+          ],
+          "bbox": [
+            0.76812,
+            0.29598,
+            0.06188,
+            0.01038
+          ],
+          "line_index": 11,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62438,
+              0.3122
+            ],
+            [
+              0.65312,
+              0.31302
+            ],
+            [
+              0.65312,
+              0.3224
+            ],
+            [
+              0.62438,
+              0.32158
+            ]
+          ],
+          "bbox": [
+            0.62438,
+            0.3122,
+            0.02874,
+            0.0102
+          ],
+          "line_index": 12,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.905,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.904,
+          "aligner_score": 0.905,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΓΕΝΕΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": true,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Parchment yellow stain obscures ink strokes on line 10 (John 1:5).",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Wraps across lines 11–12 (ΕΓΕΝΕ | ΤΟ)"
+    },
+    {
+      "id": "vat_jhn_063",
+      "sequence_index": 62,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006002"
+      ],
+      "diplomatic_text": "ΑΝΘΡΩΠΟΣ",
+      "normalized_text": "ἄνθρωπος",
+      "lemma": "ἄνθρωπος",
+      "gloss_en": "a man",
+      "strongs": "G0444",
+      "morphology": "N-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65312,
+              0.30947
+            ],
+            [
+              0.75562,
+              0.30988
+            ],
+            [
+              0.75562,
+              0.32748
+            ],
+            [
+              0.65312,
+              0.32707
+            ]
+          ],
+          "bbox": [
+            0.65312,
+            0.30947,
+            0.1025,
+            0.01801
+          ],
+          "line_index": 12,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΝΘΡΩΠΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_064",
+      "sequence_index": 63,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006003"
+      ],
+      "diplomatic_text": "ΑΠΕΣΤΑΛΜΕΝΟΣ",
+      "normalized_text": "ἀπεσταλμένος",
+      "lemma": "ἀποστέλλω",
+      "gloss_en": "having been sent",
+      "strongs": "G0649",
+      "morphology": "V-RPP-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.75313,
+              0.31047
+            ],
+            [
+              0.83437,
+              0.31006
+            ],
+            [
+              0.83437,
+              0.32648
+            ],
+            [
+              0.75313,
+              0.32689
+            ]
+          ],
+          "bbox": [
+            0.75313,
+            0.31006,
+            0.08124,
+            0.01683
+          ],
+          "line_index": 12,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63,
+              0.32493
+            ],
+            [
+              0.69563,
+              0.32493
+            ],
+            [
+              0.69563,
+              0.34135
+            ],
+            [
+              0.63,
+              0.34135
+            ]
+          ],
+          "bbox": [
+            0.63,
+            0.32493,
+            0.06563,
+            0.01642
+          ],
+          "line_index": 13,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.934,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.934,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΠΕΣΤΑΛΜΕΝΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Wraps across lines 12–13 (ΑΠΕΣΤΑΛ | ΜΕΝΟΣ)"
+    },
+    {
+      "id": "vat_jhn_065",
+      "sequence_index": 64,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006004"
+      ],
+      "diplomatic_text": "ΠΑΡΑ",
+      "normalized_text": "παρά",
+      "lemma": "παρά",
+      "gloss_en": "from",
+      "strongs": "G3844",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69688,
+              0.32531
+            ],
+            [
+              0.74375,
+              0.32572
+            ],
+            [
+              0.74375,
+              0.34155
+            ],
+            [
+              0.69688,
+              0.34114
+            ]
+          ],
+          "bbox": [
+            0.69688,
+            0.32531,
+            0.04687,
+            0.01624
+          ],
+          "line_index": 13,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΑΡΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_066",
+      "sequence_index": 65,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006005"
+      ],
+      "diplomatic_text": "Θ̅Υ̅",
+      "normalized_text": "θεοῦ",
+      "lemma": "θεός",
+      "gloss_en": "God",
+      "strongs": "G2316",
+      "morphology": "N-GSM",
+      "relation": "nomen_sacrum",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7425,
+              0.3261
+            ],
+            [
+              0.7675,
+              0.3261
+            ],
+            [
+              0.7675,
+              0.33959
+            ],
+            [
+              0.7425,
+              0.33959
+            ]
+          ],
+          "bbox": [
+            0.7425,
+            0.3261,
+            0.025,
+            0.01349
+          ],
+          "line_index": 13,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.912,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.912,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΘΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Nomen sacrum contraction ΘΥ with supralinear bar"
+    },
+    {
+      "id": "vat_jhn_067",
+      "sequence_index": 66,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006006"
+      ],
+      "diplomatic_text": "ΟΝΟΜΑ",
+      "normalized_text": "ὄνομα",
+      "lemma": "ὄνομα",
+      "gloss_en": "name",
+      "strongs": "G3686",
+      "morphology": "N-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7675,
+              0.32551
+            ],
+            [
+              0.83125,
+              0.32551
+            ],
+            [
+              0.83125,
+              0.34135
+            ],
+            [
+              0.7675,
+              0.34135
+            ]
+          ],
+          "bbox": [
+            0.7675,
+            0.32551,
+            0.06375,
+            0.01584
+          ],
+          "line_index": 13,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.907,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.96,
+          "aligner_score": 0.907,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΝΟΜΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_068",
+      "sequence_index": 67,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006007"
+      ],
+      "diplomatic_text": "ΑΥΤΩ",
+      "normalized_text": "αὐτῷ",
+      "lemma": "αὐτός",
+      "gloss_en": "to him",
+      "strongs": "G0846",
+      "morphology": "P-DSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62938,
+              0.34038
+            ],
+            [
+              0.68625,
+              0.33997
+            ],
+            [
+              0.68625,
+              0.35581
+            ],
+            [
+              0.62938,
+              0.35622
+            ]
+          ],
+          "bbox": [
+            0.62938,
+            0.33997,
+            0.05687,
+            0.01625
+          ],
+          "line_index": 14,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.942,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.942,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΩ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_069",
+      "sequence_index": 68,
+      "verse_ref": "JHN 1:6",
+      "canonical_word_ids": [
+        "n43001006008"
+      ],
+      "diplomatic_text": "ΙΩΑΝΗΣ",
+      "normalized_text": "Ἰωάννης",
+      "lemma": "Ἰωάννης",
+      "gloss_en": "John",
+      "strongs": "G2491",
+      "morphology": "N-NSM",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6875,
+              0.33921
+            ],
+            [
+              0.765,
+              0.3388
+            ],
+            [
+              0.765,
+              0.35581
+            ],
+            [
+              0.6875,
+              0.35622
+            ]
+          ],
+          "bbox": [
+            0.6875,
+            0.3388,
+            0.0775,
+            0.01742
+          ],
+          "line_index": 14,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "Minor diplomatic character discrepancy in blind strip read.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Alexandrian orthography with single nu (ΙΩΑΝΗΣ)"
+    },
+    {
+      "id": "vat_jhn_070",
+      "sequence_index": 69,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007001"
+      ],
+      "diplomatic_text": "ΟΥΤΟΣ",
+      "normalized_text": "οὗτος",
+      "lemma": "οὗτος",
+      "gloss_en": "This one",
+      "strongs": "G3778",
+      "morphology": "D-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76375,
+              0.339
+            ],
+            [
+              0.82625,
+              0.339
+            ],
+            [
+              0.82625,
+              0.35425
+            ],
+            [
+              0.76375,
+              0.35425
+            ]
+          ],
+          "bbox": [
+            0.76375,
+            0.339,
+            0.0625,
+            0.01525
+          ],
+          "line_index": 14,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.824,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.796,
+          "aligner_score": 0.824,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΤΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_071",
+      "sequence_index": 70,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007002"
+      ],
+      "diplomatic_text": "ΗΛΘΕΝ",
+      "normalized_text": "ἦλθεν",
+      "lemma": "ἔρχομαι",
+      "gloss_en": "came",
+      "strongs": "G2064",
+      "morphology": "V-2AAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62938,
+              0.35387
+            ],
+            [
+              0.695,
+              0.35346
+            ],
+            [
+              0.695,
+              0.3693
+            ],
+            [
+              0.62938,
+              0.36971
+            ]
+          ],
+          "bbox": [
+            0.62938,
+            0.35346,
+            0.06562,
+            0.01625
+          ],
+          "line_index": 15,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.935,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.935,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΛΘΕΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_072",
+      "sequence_index": 71,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007003"
+      ],
+      "diplomatic_text": "ΕΙΣ",
+      "normalized_text": "εἰς",
+      "lemma": "εἰς",
+      "gloss_en": "for",
+      "strongs": "G1519",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69563,
+              0.35494
+            ],
+            [
+              0.7225,
+              0.35474
+            ],
+            [
+              0.7225,
+              0.36529
+            ],
+            [
+              0.69563,
+              0.3655
+            ]
+          ],
+          "bbox": [
+            0.69563,
+            0.35474,
+            0.02687,
+            0.01076
+          ],
+          "line_index": 15,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.924,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.924,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΙΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_073",
+      "sequence_index": 72,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007004"
+      ],
+      "diplomatic_text": "ΜΑΡΤΥΡΙΑΝ",
+      "normalized_text": "μαρτυρίαν",
+      "lemma": "μαρτυρία",
+      "gloss_en": "testimony",
+      "strongs": "G3141",
+      "morphology": "N-ASF",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72,
+              0.35446
+            ],
+            [
+              0.82812,
+              0.35405
+            ],
+            [
+              0.82812,
+              0.36988
+            ],
+            [
+              0.72,
+              0.37029
+            ]
+          ],
+          "bbox": [
+            0.72,
+            0.35405,
+            0.10812,
+            0.01624
+          ],
+          "line_index": 15,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΜΑΡΤΥΡΙΑΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_074",
+      "sequence_index": 73,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007005"
+      ],
+      "diplomatic_text": "ΙΝΑ",
+      "normalized_text": "ἵνα",
+      "lemma": "ἵνα",
+      "gloss_en": "so that",
+      "strongs": "G2443",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62625,
+              0.36812
+            ],
+            [
+              0.65125,
+              0.36853
+            ],
+            [
+              0.65125,
+              0.38437
+            ],
+            [
+              0.62625,
+              0.38396
+            ]
+          ],
+          "bbox": [
+            0.62625,
+            0.36812,
+            0.025,
+            0.01625
+          ],
+          "line_index": 16,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΙΝΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_075",
+      "sequence_index": 74,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007006"
+      ],
+      "diplomatic_text": "ΜΑΡΤΥΡΗΣΗ",
+      "normalized_text": "μαρτυρήσῃ",
+      "lemma": "μαρτυρέω",
+      "gloss_en": "he might testify",
+      "strongs": "G3140",
+      "morphology": "V-AAS-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65125,
+              0.36795
+            ],
+            [
+              0.76313,
+              0.36754
+            ],
+            [
+              0.76313,
+              0.38396
+            ],
+            [
+              0.65125,
+              0.38437
+            ]
+          ],
+          "bbox": [
+            0.65125,
+            0.36754,
+            0.11188,
+            0.01683
+          ],
+          "line_index": 16,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΜΑΡΤΥΡΗΣΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_076",
+      "sequence_index": 75,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007007"
+      ],
+      "diplomatic_text": "ΠΕΡΙ",
+      "normalized_text": "περί",
+      "lemma": "περί",
+      "gloss_en": "concerning",
+      "strongs": "G4012",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76187,
+              0.36774
+            ],
+            [
+              0.80688,
+              0.36774
+            ],
+            [
+              0.80688,
+              0.38416
+            ],
+            [
+              0.76187,
+              0.38416
+            ]
+          ],
+          "bbox": [
+            0.76187,
+            0.36774,
+            0.04501,
+            0.01642
+          ],
+          "line_index": 16,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΕΡΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_077",
+      "sequence_index": 76,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007008"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-GSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.80437,
+              0.36812
+            ],
+            [
+              0.83625,
+              0.36853
+            ],
+            [
+              0.83625,
+              0.38378
+            ],
+            [
+              0.80437,
+              0.38337
+            ]
+          ],
+          "bbox": [
+            0.80437,
+            0.36812,
+            0.03188,
+            0.01566
+          ],
+          "line_index": 16,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.891,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.875,
+          "aligner_score": 0.891,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_078",
+      "sequence_index": 77,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007009"
+      ],
+      "diplomatic_text": "ΦΩΤΟΣ",
+      "normalized_text": "φωτός",
+      "lemma": "φῶς",
+      "gloss_en": "light",
+      "strongs": "G5457",
+      "morphology": "N-GSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62375,
+              0.38223
+            ],
+            [
+              0.69937,
+              0.38141
+            ],
+            [
+              0.69937,
+              0.39783
+            ],
+            [
+              0.62375,
+              0.39865
+            ]
+          ],
+          "bbox": [
+            0.62375,
+            0.38141,
+            0.07562,
+            0.01724
+          ],
+          "line_index": 17,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.911,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.976,
+          "aligner_score": 0.911,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΩΤΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_079",
+      "sequence_index": 78,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007010"
+      ],
+      "diplomatic_text": "ΙΝΑ",
+      "normalized_text": "ἵνα",
+      "lemma": "ἵνα",
+      "gloss_en": "so that",
+      "strongs": "G2443",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69812,
+              0.38161
+            ],
+            [
+              0.72375,
+              0.38202
+            ],
+            [
+              0.72375,
+              0.39434
+            ],
+            [
+              0.69812,
+              0.39393
+            ]
+          ],
+          "bbox": [
+            0.69812,
+            0.38161,
+            0.02563,
+            0.01273
+          ],
+          "line_index": 17,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "Minor diplomatic character discrepancy in blind strip read.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_080",
+      "sequence_index": 79,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007011"
+      ],
+      "diplomatic_text": "ΠΑΝΤΕΣ",
+      "normalized_text": "πάντες",
+      "lemma": "πᾶς",
+      "gloss_en": "all",
+      "strongs": "G3956",
+      "morphology": "A-NPM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.725,
+              0.38223
+            ],
+            [
+              0.81375,
+              0.38141
+            ],
+            [
+              0.81375,
+              0.39783
+            ],
+            [
+              0.725,
+              0.39865
+            ]
+          ],
+          "bbox": [
+            0.725,
+            0.38141,
+            0.08875,
+            0.01724
+          ],
+          "line_index": 17,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.948,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.948,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΠΑΝΤΕΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_081",
+      "sequence_index": 80,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007012"
+      ],
+      "diplomatic_text": "ΠΙΣΤΕΥΣΩΣΙΝ",
+      "normalized_text": "πιστεύσωσιν",
+      "lemma": "πιστεύω",
+      "gloss_en": "might believe",
+      "strongs": "G4100",
+      "morphology": "V-AAS-3P",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.81437,
+              0.38202
+            ],
+            [
+              0.83437,
+              0.38161
+            ],
+            [
+              0.83437,
+              0.391
+            ],
+            [
+              0.81437,
+              0.39141
+            ]
+          ],
+          "bbox": [
+            0.81437,
+            0.38161,
+            0.02,
+            0.0098
+          ],
+          "line_index": 17,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63,
+              0.39569
+            ],
+            [
+              0.74438,
+              0.3961
+            ],
+            [
+              0.74438,
+              0.41311
+            ],
+            [
+              0.63,
+              0.4127
+            ]
+          ],
+          "bbox": [
+            0.63,
+            0.39569,
+            0.11438,
+            0.01742
+          ],
+          "line_index": 18,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.91,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.986,
+          "aligner_score": 0.91,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "Minor diplomatic character discrepancy in blind strip read.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Wraps across lines 17–18 (ΠΙ | ΣΤΕΥΣΩΣΙΝ)"
+    },
+    {
+      "id": "vat_jhn_082",
+      "sequence_index": 81,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007013"
+      ],
+      "diplomatic_text": "ΔΙ",
+      "normalized_text": "δι’",
+      "lemma": "διά",
+      "gloss_en": "through",
+      "strongs": "G1223",
+      "morphology": "PREP",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.74562,
+              0.39707
+            ],
+            [
+              0.765,
+              0.39707
+            ],
+            [
+              0.765,
+              0.40704
+            ],
+            [
+              0.74562,
+              0.40704
+            ]
+          ],
+          "bbox": [
+            0.74562,
+            0.39707,
+            0.01938,
+            0.00997
+          ],
+          "line_index": 18,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.858,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.884,
+          "aligner_score": 0.858,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΔΙ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Scriptio continua elision (ΔΙΑΥΤΟΥ)"
+    },
+    {
+      "id": "vat_jhn_083",
+      "sequence_index": 82,
+      "verse_ref": "JHN 1:7",
+      "canonical_word_ids": [
+        "n43001007014"
+      ],
+      "diplomatic_text": "ΑΥΤΟΥ",
+      "normalized_text": "αὐτοῦ",
+      "lemma": "αὐτός",
+      "gloss_en": "him",
+      "strongs": "G0846",
+      "morphology": "P-GSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76562,
+              0.39589
+            ],
+            [
+              0.82563,
+              0.39589
+            ],
+            [
+              0.82563,
+              0.4129
+            ],
+            [
+              0.76562,
+              0.4129
+            ]
+          ],
+          "bbox": [
+            0.76562,
+            0.39589,
+            0.06001,
+            0.01701
+          ],
+          "line_index": 18,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΥΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_084",
+      "sequence_index": 83,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008001"
+      ],
+      "diplomatic_text": "ΟΥΚ",
+      "normalized_text": "οὐκ",
+      "lemma": "οὐ",
+      "gloss_en": "Not",
+      "strongs": "G3756",
+      "morphology": "PRT-N",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62438,
+              0.41132
+            ],
+            [
+              0.67,
+              0.41214
+            ],
+            [
+              0.67,
+              0.4227
+            ],
+            [
+              0.62438,
+              0.42188
+            ]
+          ],
+          "bbox": [
+            0.62438,
+            0.41132,
+            0.04562,
+            0.01138
+          ],
+          "line_index": 19,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΟΥΚ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_085",
+      "sequence_index": 84,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008002"
+      ],
+      "diplomatic_text": "ΗΝ",
+      "normalized_text": "ἦν",
+      "lemma": "εἰμί",
+      "gloss_en": "was",
+      "strongs": "G1510",
+      "morphology": "V-IAI-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.67063,
+              0.41035
+            ],
+            [
+              0.69688,
+              0.41076
+            ],
+            [
+              0.69688,
+              0.42191
+            ],
+            [
+              0.67063,
+              0.4215
+            ]
+          ],
+          "bbox": [
+            0.67063,
+            0.41035,
+            0.02625,
+            0.01156
+          ],
+          "line_index": 19,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.917,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.917,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΗΝ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_086",
+      "sequence_index": 85,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008003"
+      ],
+      "diplomatic_text": "ΕΚΕΙΝΟΣ",
+      "normalized_text": "ἐκεῖνος",
+      "lemma": "ἐκεῖνος",
+      "gloss_en": "that one",
+      "strongs": "G1565",
+      "morphology": "D-NSM",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69812,
+              0.41076
+            ],
+            [
+              0.7675,
+              0.41035
+            ],
+            [
+              0.7675,
+              0.4215
+            ],
+            [
+              0.69812,
+              0.42191
+            ]
+          ],
+          "bbox": [
+            0.69812,
+            0.41035,
+            0.06938,
+            0.01156
+          ],
+          "line_index": 19,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.942,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.942,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΕΚΕΙΝΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_087",
+      "sequence_index": 86,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008004"
+      ],
+      "diplomatic_text": "ΤΟ",
+      "normalized_text": "τό",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76812,
+              0.41155
+            ],
+            [
+              0.79563,
+              0.41073
+            ],
+            [
+              0.79563,
+              0.42188
+            ],
+            [
+              0.76812,
+              0.4227
+            ]
+          ],
+          "bbox": [
+            0.76812,
+            0.41073,
+            0.02751,
+            0.01197
+          ],
+          "line_index": 19,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.915,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.915,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_088",
+      "sequence_index": 87,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008005"
+      ],
+      "diplomatic_text": "ΦΩΣ",
+      "normalized_text": "φῶς",
+      "lemma": "φῶς",
+      "gloss_en": "light",
+      "strongs": "G5457",
+      "morphology": "N-NSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.79438,
+              0.41056
+            ],
+            [
+              0.83625,
+              0.41056
+            ],
+            [
+              0.83625,
+              0.42229
+            ],
+            [
+              0.79438,
+              0.42229
+            ]
+          ],
+          "bbox": [
+            0.79438,
+            0.41056,
+            0.04187,
+            0.01173
+          ],
+          "line_index": 19,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.866,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.896,
+          "aligner_score": 0.866,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΩΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_089",
+      "sequence_index": 88,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008006"
+      ],
+      "diplomatic_text": "ΑΛΛ",
+      "normalized_text": "ἀλλ’",
+      "lemma": "ἀλλά",
+      "gloss_en": "but",
+      "strongs": "G0235",
+      "morphology": "CONJ",
+      "relation": "orthographic",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62938,
+              0.41974
+            ],
+            [
+              0.66938,
+              0.42015
+            ],
+            [
+              0.66938,
+              0.44185
+            ],
+            [
+              0.62938,
+              0.44144
+            ]
+          ],
+          "bbox": [
+            0.62938,
+            0.41974,
+            0.04,
+            0.02211
+          ],
+          "line_index": 20,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΑΛΛ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Scriptio continua elision (ΑΛΛΙΝΑ)"
+    },
+    {
+      "id": "vat_jhn_090",
+      "sequence_index": 89,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008007"
+      ],
+      "diplomatic_text": "ΙΝΑ",
+      "normalized_text": "ἵνα",
+      "lemma": "ἵνα",
+      "gloss_en": "so that",
+      "strongs": "G2443",
+      "morphology": "CONJ",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.66938,
+              0.41953
+            ],
+            [
+              0.70063,
+              0.42035
+            ],
+            [
+              0.70063,
+              0.44205
+            ],
+            [
+              0.66938,
+              0.44123
+            ]
+          ],
+          "bbox": [
+            0.66938,
+            0.41953,
+            0.03125,
+            0.02252
+          ],
+          "line_index": 20,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.927,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.927,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΙΝΑ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_091",
+      "sequence_index": 90,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008008"
+      ],
+      "diplomatic_text": "ΜΑΡΤΥΡΗΣΗ",
+      "normalized_text": "μαρτυρήσῃ",
+      "lemma": "μαρτυρέω",
+      "gloss_en": "he might testify",
+      "strongs": "G3140",
+      "morphology": "V-AAS-3S",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69812,
+              0.42015
+            ],
+            [
+              0.8125,
+              0.41974
+            ],
+            [
+              0.8125,
+              0.44144
+            ],
+            [
+              0.69812,
+              0.44185
+            ]
+          ],
+          "bbox": [
+            0.69812,
+            0.41974,
+            0.11438,
+            0.02211
+          ],
+          "line_index": 20,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΜΑΡΤΥΡΗΣΗ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_092",
+      "sequence_index": 91,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008009"
+      ],
+      "diplomatic_text": "ΠΕΡΙ",
+      "normalized_text": "περί",
+      "lemma": "περί",
+      "gloss_en": "concerning",
+      "strongs": "G4012",
+      "morphology": "PREP",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.81125,
+              0.41943
+            ],
+            [
+              0.83625,
+              0.42045
+            ],
+            [
+              0.83625,
+              0.44216
+            ],
+            [
+              0.81125,
+              0.44113
+            ]
+          ],
+          "bbox": [
+            0.81125,
+            0.41943,
+            0.025,
+            0.02273
+          ],
+          "line_index": 20,
+          "column_index": 2,
+          "part_index": 0
+        },
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.63,
+              0.4404
+            ],
+            [
+              0.65187,
+              0.43937
+            ],
+            [
+              0.65187,
+              0.45638
+            ],
+            [
+              0.63,
+              0.4574
+            ]
+          ],
+          "bbox": [
+            0.63,
+            0.43937,
+            0.02187,
+            0.01803
+          ],
+          "line_index": 21,
+          "column_index": 2,
+          "part_index": 1
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.936,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.933,
+          "aligner_score": 0.936,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": null,
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "orthographic",
+          "judge_rationale": "Minor diplomatic character discrepancy in blind strip read.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Wraps across lines 20–21 (ΠΕ | ΡΙ)"
+    },
+    {
+      "id": "vat_jhn_093",
+      "sequence_index": 92,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008010"
+      ],
+      "diplomatic_text": "ΤΟΥ",
+      "normalized_text": "τοῦ",
+      "lemma": "ὁ",
+      "gloss_en": "the",
+      "strongs": "G3588",
+      "morphology": "T-GSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.64938,
+              0.44067
+            ],
+            [
+              0.68563,
+              0.44026
+            ],
+            [
+              0.68563,
+              0.45669
+            ],
+            [
+              0.64938,
+              0.4571
+            ]
+          ],
+          "bbox": [
+            0.64938,
+            0.44026,
+            0.03625,
+            0.01684
+          ],
+          "line_index": 21,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.907,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.983,
+          "aligner_score": 0.907,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΤΟΥ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "vat_jhn_094",
+      "sequence_index": 93,
+      "verse_ref": "JHN 1:8",
+      "canonical_word_ids": [
+        "n43001008011"
+      ],
+      "diplomatic_text": "ΦΩΤΟΣ",
+      "normalized_text": "φωτός",
+      "lemma": "φῶς",
+      "gloss_en": "light",
+      "strongs": "G5457",
+      "morphology": "N-GSN",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68312,
+              0.4395
+            ],
+            [
+              0.75062,
+              0.43909
+            ],
+            [
+              0.75062,
+              0.45669
+            ],
+            [
+              0.68312,
+              0.4571
+            ]
+          ],
+          "bbox": [
+            0.68312,
+            0.43909,
+            0.0675,
+            0.01801
+          ],
+          "line_index": 21,
+          "column_index": 2
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.908,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.908,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "ΦΩΤΟΣ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    }
+  ]
+}

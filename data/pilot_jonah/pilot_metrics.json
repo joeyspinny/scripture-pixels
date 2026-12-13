@@ -1,0 +1,55 @@
+{
+  "pilot_scope": {
+    "book": "Jonah (Yonah / יונה)",
+    "chapters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "total_verses": 48,
+    "verses_covered": 48,
+    "folios": 3,
+    "columns": 7,
+    "lines": 156,
+    "total_words": 688,
+    "macula_morphemes": 1081
+  },
+  "aligner_telemetry": {
+    "aligner_method": "kraken_ctc_wfst_v1",
+    "kraken_model": "small-models-for-glam/kraken-ppocrv6-small",
+    "kraken_inference_seconds": 0.0,
+    "mean_aligner_score": 0.9465,
+    "mean_confidence": 0.9698,
+    "mean_layout_snr": 0.99
+  },
+  "consensus_summary": {
+    "moe_consensus_count": 676,
+    "needs_review_count": 12,
+    "approximate_count": 0,
+    "total_exceptions_count": 12,
+    "consensus_rate_pct": 98.26,
+    "exception_rate_pct": 1.74,
+    "tier1_consensus_count": 676,
+    "tier2_anomaly_count": 3,
+    "tier3_philological_count": 9
+  },
+  "gemini_telemetry": {
+    "model": "gemini-3.1-flash-lite",
+    "pass1_blind_strips": 41,
+    "pass2_judge_strips": 15,
+    "judge_trigger_rate_pct": 36.59,
+    "pass1_input_tokens": 97006,
+    "pass1_output_tokens": 13185,
+    "pass2_input_tokens": 34611,
+    "pass2_output_tokens": 9277,
+    "total_input_tokens": 131617,
+    "total_output_tokens": 22462,
+    "mean_strip_latency_s": 2.313,
+    "p95_strip_latency_s": 3.746,
+    "standard_api_cost_usd": 0.0666,
+    "batch_api_cost_usd_50pct_discount": 0.0333,
+    "wall_clock_seconds": 24.59
+  },
+  "generated_at": "2026-12-13T22:33:19Z"
+}

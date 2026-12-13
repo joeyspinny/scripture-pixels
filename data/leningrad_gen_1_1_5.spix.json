@@ -1,0 +1,3243 @@
+{
+  "schema_version": "1.1.0",
+  "document_id": "spix-leningrad-b19a-gen-1-1-5",
+  "license": "CC0-1.0",
+  "generated_at": "2026-12-13T19:17:39Z",
+  "generator": "scripture-pixels-moe-pipeline/1.1.0",
+  "witness": {
+    "witness_id": "leningrad_codex",
+    "name": "Leningrad Codex (Codex Leningradensis)",
+    "shelfmark": "National Library of Russia, Firkovich B 19a",
+    "tradition": "OT",
+    "language": "hbo",
+    "script": "square_hebrew",
+    "date_range": "c. 1008–1009 CE",
+    "holding_institution": "National Library of Russia (St. Petersburg)",
+    "license_note": "Public Domain archival scan via Wikimedia Commons; standoff alignment data CC0-1.0.",
+    "reading_direction": "rtl",
+    "catalog_uri": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_001b.jpg"
+  },
+  "surface": {
+    "surface_id": "leningrad-b19a-f1v",
+    "folio": "fol. 1v (001b)",
+    "iiif_manifest": null,
+    "iiif_canvas": "https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_001b.jpg",
+    "iiif_image_service": null,
+    "fallback_image_url": "images/leningrad_001b.jpg",
+    "copyright_note": "Public domain photograph of Codex Leningradensis (B 19a, fol. 1v) sourced from Wikimedia Commons. Standoff word-pixel alignment coordinates released under CC0-1.0.",
+    "image_width": 1600,
+    "image_height": 1835,
+    "sha256": "11a985641813caa349fb33a048f1240de838e20476168b0e42595c776019182d",
+    "columns": [
+      {
+        "index": 0,
+        "bbox": [
+          0.61375,
+          0.13951,
+          0.20125,
+          0.66049
+        ]
+      },
+      {
+        "index": 1,
+        "bbox": [
+          0.34813,
+          0.13951,
+          0.20312,
+          0.66049
+        ]
+      },
+      {
+        "index": 2,
+        "bbox": [
+          0.085,
+          0.13951,
+          0.20187,
+          0.66049
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "index": 0,
+        "column_index": 0,
+        "bbox": [
+          0.60813,
+          0.18256,
+          0.20062,
+          0.02616
+        ]
+      },
+      {
+        "index": 1,
+        "column_index": 0,
+        "bbox": [
+          0.61687,
+          0.20872,
+          0.2025,
+          0.02616
+        ]
+      },
+      {
+        "index": 2,
+        "column_index": 0,
+        "bbox": [
+          0.61375,
+          0.23488,
+          0.19562,
+          0.02016
+        ]
+      },
+      {
+        "index": 3,
+        "column_index": 0,
+        "bbox": [
+          0.60938,
+          0.25504,
+          0.20125,
+          0.02398
+        ]
+      },
+      {
+        "index": 4,
+        "column_index": 0,
+        "bbox": [
+          0.60625,
+          0.27902,
+          0.21125,
+          0.01962
+        ]
+      },
+      {
+        "index": 5,
+        "column_index": 0,
+        "bbox": [
+          0.60938,
+          0.29864,
+          0.20125,
+          0.02398
+        ]
+      },
+      {
+        "index": 6,
+        "column_index": 0,
+        "bbox": [
+          0.60875,
+          0.32262,
+          0.20187,
+          0.02289
+        ]
+      },
+      {
+        "index": 7,
+        "column_index": 0,
+        "bbox": [
+          0.6075,
+          0.3455,
+          0.20125,
+          0.0218
+        ]
+      },
+      {
+        "index": 8,
+        "column_index": 0,
+        "bbox": [
+          0.6225,
+          0.3673,
+          0.18688,
+          0.0218
+        ]
+      },
+      {
+        "index": 9,
+        "column_index": 0,
+        "bbox": [
+          0.6075,
+          0.3891,
+          0.2025,
+          0.02289
+        ]
+      },
+      {
+        "index": 10,
+        "column_index": 0,
+        "bbox": [
+          0.61938,
+          0.41199,
+          0.19,
+          0.02234
+        ]
+      },
+      {
+        "index": 11,
+        "column_index": 0,
+        "bbox": [
+          0.60625,
+          0.43433,
+          0.20312,
+          0.02398
+        ]
+      },
+      {
+        "index": 12,
+        "column_index": 0,
+        "bbox": [
+          0.60938,
+          0.45831,
+          0.2025,
+          0.0158
+        ]
+      }
+    ]
+  },
+  "words": [
+    {
+      "id": "len_gen_001",
+      "sequence_index": 0,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010011",
+        "o010010010012"
+      ],
+      "diplomatic_text": "בְּרֵאשִׁ֖ית",
+      "normalized_text": "בְּרֵאשִׁית",
+      "lemma": "רֵאשִׁית",
+      "gloss_en": "In beginning",
+      "strongs": "H9003+H7225",
+      "morphology": "R+Ncfsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72625,
+              0.18099
+            ],
+            [
+              0.81,
+              0.18195
+            ],
+            [
+              0.81,
+              0.21029
+            ],
+            [
+              0.72625,
+              0.20933
+            ]
+          ],
+          "bbox": [
+            0.72625,
+            0.18099,
+            0.08375,
+            0.0293
+          ],
+          "line_index": 0,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "בְּרֵאשִׁ֖ית",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_002",
+      "sequence_index": 1,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010021"
+      ],
+      "diplomatic_text": "בָּרָ֣א",
+      "normalized_text": "בָּרָא",
+      "lemma": "בָּרָא",
+      "gloss_en": "created",
+      "strongs": "H1254",
+      "morphology": "Vqp3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68125,
+              0.1824
+            ],
+            [
+              0.72562,
+              0.18163
+            ],
+            [
+              0.72562,
+              0.20943
+            ],
+            [
+              0.68125,
+              0.21019
+            ]
+          ],
+          "bbox": [
+            0.68125,
+            0.18163,
+            0.04437,
+            0.02856
+          ],
+          "line_index": 0,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "בָּרָ֣א",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_003",
+      "sequence_index": 2,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010031"
+      ],
+      "diplomatic_text": "אֱלֹהִ֑ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.60688,
+              0.18147
+            ],
+            [
+              0.6825,
+              0.18147
+            ],
+            [
+              0.6825,
+              0.20981
+            ],
+            [
+              0.60688,
+              0.20981
+            ]
+          ],
+          "bbox": [
+            0.60688,
+            0.18147,
+            0.07562,
+            0.02834
+          ],
+          "line_index": 0,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֱלֹהִ֑ים",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Calligraphic elongated lamed ascender into upper margin"
+    },
+    {
+      "id": "len_gen_004",
+      "sequence_index": 3,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010041"
+      ],
+      "diplomatic_text": "אֵ֥ת",
+      "normalized_text": "אֵת",
+      "lemma": "אֵת",
+      "gloss_en": "[OBJ]",
+      "strongs": "H0853",
+      "morphology": "To",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.78125,
+              0.20715
+            ],
+            [
+              0.81,
+              0.20811
+            ],
+            [
+              0.81,
+              0.23644
+            ],
+            [
+              0.78125,
+              0.23549
+            ]
+          ],
+          "bbox": [
+            0.78125,
+            0.20715,
+            0.02875,
+            0.02929
+          ],
+          "line_index": 1,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֵ֥ת",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_005",
+      "sequence_index": 4,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010051",
+        "o010010010052"
+      ],
+      "diplomatic_text": "הַשָּׁמַ֖יִם",
+      "normalized_text": "הַשָּׁמַיִם",
+      "lemma": "שָׁמַיִם",
+      "gloss_en": "the heavens",
+      "strongs": "H9009+H8064",
+      "morphology": "Td+Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.71313,
+              0.20715
+            ],
+            [
+              0.78187,
+              0.20811
+            ],
+            [
+              0.78187,
+              0.23644
+            ],
+            [
+              0.71313,
+              0.23549
+            ]
+          ],
+          "bbox": [
+            0.71313,
+            0.20715,
+            0.06874,
+            0.02929
+          ],
+          "line_index": 1,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "הַשָּׁמַ֖יִם",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_006",
+      "sequence_index": 5,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010061",
+        "o010010010062"
+      ],
+      "diplomatic_text": "וְאֵ֥ת",
+      "normalized_text": "וְאֵת",
+      "lemma": "אֵת",
+      "gloss_en": "and [OBJ]",
+      "strongs": "H9001+H0853",
+      "morphology": "C+To",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6775,
+              0.20782
+            ],
+            [
+              0.71437,
+              0.20744
+            ],
+            [
+              0.71437,
+              0.23578
+            ],
+            [
+              0.6775,
+              0.23616
+            ]
+          ],
+          "bbox": [
+            0.6775,
+            0.20744,
+            0.03687,
+            0.02872
+          ],
+          "line_index": 1,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וְאֵ֥ת",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_007",
+      "sequence_index": 6,
+      "verse_ref": "GEN 1:1",
+      "canonical_word_ids": [
+        "o010010010071",
+        "o010010010072"
+      ],
+      "diplomatic_text": "הָאָֽרֶץ׃",
+      "normalized_text": "הָאָרֶץ",
+      "lemma": "אֶרֶץ",
+      "gloss_en": "the earth",
+      "strongs": "H9009+H0776",
+      "morphology": "Td+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.61562,
+              0.20715
+            ],
+            [
+              0.67625,
+              0.20811
+            ],
+            [
+              0.67625,
+              0.23644
+            ],
+            [
+              0.61562,
+              0.23549
+            ]
+          ],
+          "bbox": [
+            0.61562,
+            0.20715,
+            0.06063,
+            0.02929
+          ],
+          "line_index": 1,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "human_verified",
+        "confidence": 1.0,
+        "status": "human_verified",
+        "flag_reason": null,
+        "reviewer": "scripture-pixels-qa",
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 1.0,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "הָאָֽרֶץ׃",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_008",
+      "sequence_index": 7,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020011",
+        "o010010020012",
+        "o010010020013"
+      ],
+      "diplomatic_text": "וְהָאָ֗רֶץ",
+      "normalized_text": "וְהָאָרֶץ",
+      "lemma": "אֶרֶץ",
+      "gloss_en": "And the earth",
+      "strongs": "H9001+H9009+H0776",
+      "morphology": "C+Td+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.74813,
+              0.23331
+            ],
+            [
+              0.81,
+              0.23426
+            ],
+            [
+              0.81,
+              0.25661
+            ],
+            [
+              0.74813,
+              0.25565
+            ]
+          ],
+          "bbox": [
+            0.74813,
+            0.23331,
+            0.06187,
+            0.0233
+          ],
+          "line_index": 2,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וְהָאָ֗רֶץ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_009",
+      "sequence_index": 8,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020021"
+      ],
+      "diplomatic_text": "הָיְתָ֥ה",
+      "normalized_text": "הָיְתָה",
+      "lemma": "הָיָה",
+      "gloss_en": "was",
+      "strongs": "H1961",
+      "morphology": "Vqp3fs",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7025,
+              0.23341
+            ],
+            [
+              0.74875,
+              0.23417
+            ],
+            [
+              0.74875,
+              0.25651
+            ],
+            [
+              0.7025,
+              0.25575
+            ]
+          ],
+          "bbox": [
+            0.7025,
+            0.23341,
+            0.04625,
+            0.0231
+          ],
+          "line_index": 2,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "הָיְתָ֥ה",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_010",
+      "sequence_index": 9,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020031"
+      ],
+      "diplomatic_text": "תֹ֙הוּ֙",
+      "normalized_text": "תֹהוּ",
+      "lemma": "תֹּהוּ",
+      "gloss_en": "formlessness",
+      "strongs": "H8414",
+      "morphology": "Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65687,
+              0.23331
+            ],
+            [
+              0.70125,
+              0.23426
+            ],
+            [
+              0.70125,
+              0.25661
+            ],
+            [
+              0.65687,
+              0.25565
+            ]
+          ],
+          "bbox": [
+            0.65687,
+            0.23331,
+            0.04438,
+            0.0233
+          ],
+          "line_index": 2,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "תֹ֙הוּ֙",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_011",
+      "sequence_index": 10,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020041",
+        "o010010020042"
+      ],
+      "diplomatic_text": "וָבֹ֔הוּ",
+      "normalized_text": "וָבֹהוּ",
+      "lemma": "בֹּהוּ",
+      "gloss_en": "and void",
+      "strongs": "H9001+H0922",
+      "morphology": "C+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6125,
+              0.23379
+            ],
+            [
+              0.65687,
+              0.23379
+            ],
+            [
+              0.65687,
+              0.25341
+            ],
+            [
+              0.6125,
+              0.25341
+            ]
+          ],
+          "bbox": [
+            0.6125,
+            0.23379,
+            0.04437,
+            0.01962
+          ],
+          "line_index": 2,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וָבֹ֔הוּ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_012",
+      "sequence_index": 11,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020051",
+        "o010010020052"
+      ],
+      "diplomatic_text": "וְחֹ֖שֶׁךְ",
+      "normalized_text": "וְחֹשֶׁךְ",
+      "lemma": "חֹשֶׁךְ",
+      "gloss_en": "and darkness",
+      "strongs": "H9001+H2822",
+      "morphology": "C+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7775,
+              0.25443
+            ],
+            [
+              0.81188,
+              0.25347
+            ],
+            [
+              0.81188,
+              0.27963
+            ],
+            [
+              0.7775,
+              0.28059
+            ]
+          ],
+          "bbox": [
+            0.7775,
+            0.25347,
+            0.03438,
+            0.02712
+          ],
+          "line_index": 3,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וְחֹ֖שֶׁךְ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_013",
+      "sequence_index": 12,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020061",
+        "o010010020071"
+      ],
+      "diplomatic_text": "עַל־פְּנֵ֣י",
+      "normalized_text": "עַל־פְּנֵי",
+      "lemma": "עַל + פָּנִים",
+      "gloss_en": "over face of",
+      "strongs": "H5921+H6440",
+      "morphology": "R+Ncbpc",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70063,
+              0.25395
+            ],
+            [
+              0.77875,
+              0.25395
+            ],
+            [
+              0.77875,
+              0.28011
+            ],
+            [
+              0.70063,
+              0.28011
+            ]
+          ],
+          "bbox": [
+            0.70063,
+            0.25395,
+            0.07812,
+            0.02616
+          ],
+          "line_index": 3,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "עַל־פְּנֵ֣י",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit spanning two MACULA words"
+    },
+    {
+      "id": "len_gen_014",
+      "sequence_index": 13,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020081"
+      ],
+      "diplomatic_text": "תְה֑וֹם",
+      "normalized_text": "תְהוֹם",
+      "lemma": "תְּהוֹם",
+      "gloss_en": "deep",
+      "strongs": "H8415",
+      "morphology": "Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.65687,
+              0.25485
+            ],
+            [
+              0.70188,
+              0.25523
+            ],
+            [
+              0.70188,
+              0.27975
+            ],
+            [
+              0.65687,
+              0.27937
+            ]
+          ],
+          "bbox": [
+            0.65687,
+            0.25485,
+            0.04501,
+            0.0249
+          ],
+          "line_index": 3,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "תְה֑וֹם",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_015",
+      "sequence_index": 14,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020091",
+        "o010010020092"
+      ],
+      "diplomatic_text": "וְר֣וּחַ",
+      "normalized_text": "וְרוּחַ",
+      "lemma": "רוּחַ",
+      "gloss_en": "and Spirit of",
+      "strongs": "H9001+H7307",
+      "morphology": "C+Ncbsc",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.60813,
+              0.25575
+            ],
+            [
+              0.65687,
+              0.25651
+            ],
+            [
+              0.65687,
+              0.28049
+            ],
+            [
+              0.60813,
+              0.27973
+            ]
+          ],
+          "bbox": [
+            0.60813,
+            0.25575,
+            0.04874,
+            0.02474
+          ],
+          "line_index": 3,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וְר֣וּחַ",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_016",
+      "sequence_index": 15,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020101"
+      ],
+      "diplomatic_text": "אֱלֹהִ֔ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.75375,
+              0.27745
+            ],
+            [
+              0.80937,
+              0.27841
+            ],
+            [
+              0.80937,
+              0.3002
+            ],
+            [
+              0.75375,
+              0.29925
+            ]
+          ],
+          "bbox": [
+            0.75375,
+            0.27745,
+            0.05562,
+            0.02275
+          ],
+          "line_index": 4,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֱלֹהִ֔ים",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_017",
+      "sequence_index": 16,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020111"
+      ],
+      "diplomatic_text": "מְרַחֶ֖פֶת",
+      "normalized_text": "מְרַחֶפֶת",
+      "lemma": "רָחַף",
+      "gloss_en": "hovering",
+      "strongs": "H7363",
+      "morphology": "Vprfsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7025,
+              0.27812
+            ],
+            [
+              0.75375,
+              0.27774
+            ],
+            [
+              0.75375,
+              0.29954
+            ],
+            [
+              0.7025,
+              0.29992
+            ]
+          ],
+          "bbox": [
+            0.7025,
+            0.27774,
+            0.05125,
+            0.02218
+          ],
+          "line_index": 4,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "מְרַחֶ֖פֶת",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_018",
+      "sequence_index": 17,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020121",
+        "o010010020131"
+      ],
+      "diplomatic_text": "עַל־פְּנֵ֥י",
+      "normalized_text": "עַל־פְּנֵי",
+      "lemma": "עַל + פָּנִים",
+      "gloss_en": "over face of",
+      "strongs": "H5921+H6440",
+      "morphology": "R+Ncbpc",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.605,
+              0.27841
+            ],
+            [
+              0.70312,
+              0.27745
+            ],
+            [
+              0.70312,
+              0.29925
+            ],
+            [
+              0.605,
+              0.3002
+            ]
+          ],
+          "bbox": [
+            0.605,
+            0.27745,
+            0.09812,
+            0.02275
+          ],
+          "line_index": 4,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "עַל־פְּנֵ֥י",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_019",
+      "sequence_index": 18,
+      "verse_ref": "GEN 1:2",
+      "canonical_word_ids": [
+        "o010010020141",
+        "o010010020142"
+      ],
+      "diplomatic_text": "הַמָּֽיִם׃",
+      "normalized_text": "הַמָּיִם",
+      "lemma": "מַיִם",
+      "gloss_en": "the waters",
+      "strongs": "H9009+H4325",
+      "morphology": "Td+Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76,
+              0.29736
+            ],
+            [
+              0.81188,
+              0.29774
+            ],
+            [
+              0.81188,
+              0.3239
+            ],
+            [
+              0.76,
+              0.32351
+            ]
+          ],
+          "bbox": [
+            0.76,
+            0.29736,
+            0.05188,
+            0.02654
+          ],
+          "line_index": 5,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אלהים מרחפת על פני",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_020",
+      "sequence_index": 19,
+      "verse_ref": "GEN 1:3",
+      "canonical_word_ids": [
+        "o010010030011",
+        "o010010030012"
+      ],
+      "diplomatic_text": "וַיֹּ֥אמֶר",
+      "normalized_text": "וַיֹּאמֶר",
+      "lemma": "אָמַר",
+      "gloss_en": "And said",
+      "strongs": "H9001+H0559",
+      "morphology": "C+Vqw3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.7025,
+              0.29707
+            ],
+            [
+              0.76,
+              0.29802
+            ],
+            [
+              0.76,
+              0.32255
+            ],
+            [
+              0.7025,
+              0.32159
+            ]
+          ],
+          "bbox": [
+            0.7025,
+            0.29707,
+            0.0575,
+            0.02548
+          ],
+          "line_index": 5,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אלהים מרחפת על פני",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_021",
+      "sequence_index": 20,
+      "verse_ref": "GEN 1:3",
+      "canonical_word_ids": [
+        "o010010030021"
+      ],
+      "diplomatic_text": "אֱלֹהִ֖ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.64375,
+              0.29707
+            ],
+            [
+              0.70188,
+              0.29802
+            ],
+            [
+              0.70188,
+              0.32418
+            ],
+            [
+              0.64375,
+              0.32323
+            ]
+          ],
+          "bbox": [
+            0.64375,
+            0.29707,
+            0.05813,
+            0.02711
+          ],
+          "line_index": 5,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֱלֹהִ֖ים",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_022",
+      "sequence_index": 21,
+      "verse_ref": "GEN 1:3",
+      "canonical_word_ids": [
+        "o010010030031"
+      ],
+      "diplomatic_text": "יְהִ֣י",
+      "normalized_text": "יְהִי",
+      "lemma": "הָיָה",
+      "gloss_en": "Let there be",
+      "strongs": "H1961",
+      "morphology": "Vqj3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.60813,
+              0.29707
+            ],
+            [
+              0.6425,
+              0.29802
+            ],
+            [
+              0.6425,
+              0.32418
+            ],
+            [
+              0.60813,
+              0.32323
+            ]
+          ],
+          "bbox": [
+            0.60813,
+            0.29707,
+            0.03437,
+            0.02711
+          ],
+          "line_index": 5,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אלהים מרחפת על פני",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_023",
+      "sequence_index": 22,
+      "verse_ref": "GEN 1:3",
+      "canonical_word_ids": [
+        "o010010030041"
+      ],
+      "diplomatic_text": "א֑וֹר",
+      "normalized_text": "אוֹר",
+      "lemma": "אוֹר",
+      "gloss_en": "light",
+      "strongs": "H0216",
+      "morphology": "Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.77375,
+              0.32105
+            ],
+            [
+              0.81188,
+              0.322
+            ],
+            [
+              0.81188,
+              0.34707
+            ],
+            [
+              0.77375,
+              0.34612
+            ]
+          ],
+          "bbox": [
+            0.77375,
+            0.32105,
+            0.03813,
+            0.02602
+          ],
+          "line_index": 6,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "המים ויאמר אלהים י",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_024",
+      "sequence_index": 23,
+      "verse_ref": "GEN 1:3",
+      "canonical_word_ids": [
+        "o010010030051",
+        "o010010030052",
+        "o010010030061"
+      ],
+      "diplomatic_text": "וַֽיְהִי־אֽוֹר׃",
+      "normalized_text": "וַיְהִי־אוֹר",
+      "lemma": "הָיָה + אוֹר",
+      "gloss_en": "and there was light",
+      "strongs": "H9001+H1961+H0216",
+      "morphology": "C+Vqw3ms+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70375,
+              0.32354
+            ],
+            [
+              0.77438,
+              0.32278
+            ],
+            [
+              0.77438,
+              0.34621
+            ],
+            [
+              0.70375,
+              0.34698
+            ]
+          ],
+          "bbox": [
+            0.70375,
+            0.32278,
+            0.07063,
+            0.0242
+          ],
+          "line_index": 6,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "המים ויאמר אלהים י",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_025",
+      "sequence_index": 24,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040011",
+        "o010010040012"
+      ],
+      "diplomatic_text": "וַיַּ֧רְא",
+      "normalized_text": "וַיַּרְא",
+      "lemma": "רָאָה",
+      "gloss_en": "And saw",
+      "strongs": "H9001+H7200",
+      "morphology": "C+Vqw3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.66563,
+              0.32354
+            ],
+            [
+              0.70437,
+              0.32278
+            ],
+            [
+              0.70437,
+              0.34621
+            ],
+            [
+              0.66563,
+              0.34698
+            ]
+          ],
+          "bbox": [
+            0.66563,
+            0.32278,
+            0.03874,
+            0.0242
+          ],
+          "line_index": 6,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "המים ויאמר אלהים י",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_026",
+      "sequence_index": 25,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040021"
+      ],
+      "diplomatic_text": "אֱלֹהִ֛ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.6075,
+              0.32153
+            ],
+            [
+              0.66563,
+              0.32153
+            ],
+            [
+              0.66563,
+              0.34659
+            ],
+            [
+              0.6075,
+              0.34659
+            ]
+          ],
+          "bbox": [
+            0.6075,
+            0.32153,
+            0.05813,
+            0.02506
+          ],
+          "line_index": 6,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֱלֹהִ֛ים",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_027",
+      "sequence_index": 26,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040031",
+        "o010010040041",
+        "o010010040042"
+      ],
+      "diplomatic_text": "אֶת־הָא֖וֹר",
+      "normalized_text": "אֶת־הָאוֹר",
+      "lemma": "אֵת + אוֹר",
+      "gloss_en": "[OBJ] the light",
+      "strongs": "H0853+H9009+H0216",
+      "morphology": "To+Td+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.70437,
+              0.34448
+            ],
+            [
+              0.81,
+              0.34544
+            ],
+            [
+              0.81,
+              0.36887
+            ],
+            [
+              0.70437,
+              0.36792
+            ]
+          ],
+          "bbox": [
+            0.70437,
+            0.34448,
+            0.10563,
+            0.02439
+          ],
+          "line_index": 7,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אור ויהי אור וירא ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_028",
+      "sequence_index": 27,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040051",
+        "o010010040061"
+      ],
+      "diplomatic_text": "כִּי־ט֑וֹב",
+      "normalized_text": "כִּי־טוֹב",
+      "lemma": "כִּי + טוֹב",
+      "gloss_en": "that good",
+      "strongs": "H3588+H2896",
+      "morphology": "C+Aamsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.645,
+              0.34394
+            ],
+            [
+              0.70562,
+              0.34489
+            ],
+            [
+              0.70562,
+              0.36832
+            ],
+            [
+              0.645,
+              0.36737
+            ]
+          ],
+          "bbox": [
+            0.645,
+            0.34394,
+            0.06062,
+            0.02438
+          ],
+          "line_index": 7,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אור ויהי אור וירא ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_029",
+      "sequence_index": 28,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040071",
+        "o010010040072"
+      ],
+      "diplomatic_text": "וַיַּבְדֵּ֣ל",
+      "normalized_text": "וַיַּבְדֵּל",
+      "lemma": "בָּדַל",
+      "gloss_en": "and separated",
+      "strongs": "H9001+H0914",
+      "morphology": "C+Vhw3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.60625,
+              0.34394
+            ],
+            [
+              0.64625,
+              0.34489
+            ],
+            [
+              0.64625,
+              0.36887
+            ],
+            [
+              0.60625,
+              0.36792
+            ]
+          ],
+          "bbox": [
+            0.60625,
+            0.34394,
+            0.04,
+            0.02493
+          ],
+          "line_index": 7,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אור ויהי אור וירא ",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_030",
+      "sequence_index": 29,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040081"
+      ],
+      "diplomatic_text": "אֱלֹהִ֔ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.75562,
+              0.36574
+            ],
+            [
+              0.81063,
+              0.36669
+            ],
+            [
+              0.81063,
+              0.39067
+            ],
+            [
+              0.75562,
+              0.38971
+            ]
+          ],
+          "bbox": [
+            0.75562,
+            0.36574,
+            0.05501,
+            0.02493
+          ],
+          "line_index": 8,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "את האור כי טוב ויב",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_031",
+      "sequence_index": 30,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040091"
+      ],
+      "diplomatic_text": "בֵּ֥ין",
+      "normalized_text": "בֵּין",
+      "lemma": "בֵּין",
+      "gloss_en": "between",
+      "strongs": "H0996",
+      "morphology": "R",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.72937,
+              0.36792
+            ],
+            [
+              0.755,
+              0.36887
+            ],
+            [
+              0.755,
+              0.39067
+            ],
+            [
+              0.72937,
+              0.38971
+            ]
+          ],
+          "bbox": [
+            0.72937,
+            0.36792,
+            0.02563,
+            0.02275
+          ],
+          "line_index": 8,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "את האור כי טוב ויב",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_032",
+      "sequence_index": 31,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040101",
+        "o010010040102"
+      ],
+      "diplomatic_text": "הָא֖וֹר",
+      "normalized_text": "הָאוֹר",
+      "lemma": "אוֹר",
+      "gloss_en": "the light",
+      "strongs": "H9009+H0216",
+      "morphology": "Td+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.68063,
+              0.36574
+            ],
+            [
+              0.73,
+              0.36669
+            ],
+            [
+              0.73,
+              0.39067
+            ],
+            [
+              0.68063,
+              0.38971
+            ]
+          ],
+          "bbox": [
+            0.68063,
+            0.36574,
+            0.04937,
+            0.02493
+          ],
+          "line_index": 8,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "הָא֖וֹר",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_033",
+      "sequence_index": 32,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040111",
+        "o010010040112"
+      ],
+      "diplomatic_text": "וּבֵ֥ין",
+      "normalized_text": "וּבֵין",
+      "lemma": "בֵּין",
+      "gloss_en": "and between",
+      "strongs": "H9001+H0996",
+      "morphology": "C+R",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.64875,
+              0.3665
+            ],
+            [
+              0.68063,
+              0.36593
+            ],
+            [
+              0.68063,
+              0.3899
+            ],
+            [
+              0.64875,
+              0.39048
+            ]
+          ],
+          "bbox": [
+            0.64875,
+            0.36593,
+            0.03188,
+            0.02455
+          ],
+          "line_index": 8,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.95,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "את האור כי טוב ויב",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": "Followed at left margin by unpointed Masoretic line-filler letters (custodes) before הַחֹשֶׁךְ on next line"
+    },
+    {
+      "id": "len_gen_034",
+      "sequence_index": 33,
+      "verse_ref": "GEN 1:4",
+      "canonical_word_ids": [
+        "o010010040121",
+        "o010010040122"
+      ],
+      "diplomatic_text": "הַחֹֽשֶׁךְ׃",
+      "normalized_text": "הַחֹשֶׁךְ",
+      "lemma": "חֹשֶׁךְ",
+      "gloss_en": "the darkness",
+      "strongs": "H9009+H2822",
+      "morphology": "Td+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.74938,
+              0.38894
+            ],
+            [
+              0.81125,
+              0.38817
+            ],
+            [
+              0.81125,
+              0.4127
+            ],
+            [
+              0.74938,
+              0.41346
+            ]
+          ],
+          "bbox": [
+            0.74938,
+            0.38817,
+            0.06187,
+            0.02529
+          ],
+          "line_index": 9,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "הַחֹֽשֶׁךְ׃",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_035",
+      "sequence_index": 34,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050011",
+        "o010010050012"
+      ],
+      "diplomatic_text": "וַיִּקְרָ֨א",
+      "normalized_text": "וַיִּקְרָא",
+      "lemma": "קָרָא",
+      "gloss_en": "And called",
+      "strongs": "H9001+H7121",
+      "morphology": "C+Vqw3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69188,
+              0.38801
+            ],
+            [
+              0.75062,
+              0.38801
+            ],
+            [
+              0.75062,
+              0.41308
+            ],
+            [
+              0.69188,
+              0.41308
+            ]
+          ],
+          "bbox": [
+            0.69188,
+            0.38801,
+            0.05874,
+            0.02507
+          ],
+          "line_index": 9,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וַיִּקְרָ֨א",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_036",
+      "sequence_index": 35,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050021"
+      ],
+      "diplomatic_text": "אֱלֹהִ֤ים",
+      "normalized_text": "אֱלֹהִים",
+      "lemma": "אֱלֹהִים",
+      "gloss_en": "God",
+      "strongs": "H0430",
+      "morphology": "Ncmpa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.62938,
+              0.38753
+            ],
+            [
+              0.68937,
+              0.38849
+            ],
+            [
+              0.68937,
+              0.41301
+            ],
+            [
+              0.62938,
+              0.41206
+            ]
+          ],
+          "bbox": [
+            0.62938,
+            0.38753,
+            0.05999,
+            0.02548
+          ],
+          "line_index": 9,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֱלֹהִ֤ים",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Followed at left margin by unpointed Masoretic line-filler 'ל' before לָאוֹר on next line"
+    },
+    {
+      "id": "len_gen_037",
+      "sequence_index": 36,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050031",
+        "o010010050032",
+        "o010010050033"
+      ],
+      "diplomatic_text": "לָא֣וֹר",
+      "normalized_text": "לָאוֹר",
+      "lemma": "אוֹר",
+      "gloss_en": "to the light",
+      "strongs": "H9005+H9009+H0216",
+      "morphology": "R+Td+Ncbsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76,
+              0.4109
+            ],
+            [
+              0.81063,
+              0.4109
+            ],
+            [
+              0.81063,
+              0.43542
+            ],
+            [
+              0.76,
+              0.43542
+            ]
+          ],
+          "bbox": [
+            0.76,
+            0.4109,
+            0.05063,
+            0.02452
+          ],
+          "line_index": 10,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "לָא֣וֹר",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_038",
+      "sequence_index": 37,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050041"
+      ],
+      "diplomatic_text": "י֔וֹם",
+      "normalized_text": "יוֹם",
+      "lemma": "יוֹם",
+      "gloss_en": "Day",
+      "strongs": "H3117",
+      "morphology": "Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.725,
+              0.41138
+            ],
+            [
+              0.76125,
+              0.41042
+            ],
+            [
+              0.76125,
+              0.43495
+            ],
+            [
+              0.725,
+              0.4359
+            ]
+          ],
+          "bbox": [
+            0.725,
+            0.41042,
+            0.03625,
+            0.02548
+          ],
+          "line_index": 10,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "י֔וֹם",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_039",
+      "sequence_index": 38,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050051",
+        "o010010050052",
+        "o010010050053",
+        "o010010050054"
+      ],
+      "diplomatic_text": "וְלַחֹ֖שֶׁךְ",
+      "normalized_text": "וְלַחֹשֶׁךְ",
+      "lemma": "חֹשֶׁךְ",
+      "gloss_en": "and to the darkness",
+      "strongs": "H9001+H9005+H9009+H2822",
+      "morphology": "C+R+Td+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.66812,
+              0.41138
+            ],
+            [
+              0.72562,
+              0.41042
+            ],
+            [
+              0.72562,
+              0.43495
+            ],
+            [
+              0.66812,
+              0.4359
+            ]
+          ],
+          "bbox": [
+            0.66812,
+            0.41042,
+            0.0575,
+            0.02548
+          ],
+          "line_index": 10,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "hybrid_ctc_vlm_batch",
+        "confidence": 0.96,
+        "status": "needs_review",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "לאור יום וליחשך קר",
+          "vlm_edit_distance": 1,
+          "vlm_damage_flag": false,
+          "judge_verdict": "stain_uncertain",
+          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
+          "consensus_tier": "tier2_anomaly"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_040",
+      "sequence_index": 39,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050061"
+      ],
+      "diplomatic_text": "קָ֣רָא",
+      "normalized_text": "קָרָא",
+      "lemma": "קָרָא",
+      "gloss_en": "he called",
+      "strongs": "H7121",
+      "morphology": "Vqp3ms",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.61813,
+              0.41163
+            ],
+            [
+              0.66563,
+              0.41125
+            ],
+            [
+              0.66563,
+              0.43523
+            ],
+            [
+              0.61813,
+              0.43561
+            ]
+          ],
+          "bbox": [
+            0.61813,
+            0.41125,
+            0.0475,
+            0.02436
+          ],
+          "line_index": 10,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "קָ֣רָא",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_041",
+      "sequence_index": 40,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050071"
+      ],
+      "diplomatic_text": "לָ֑יְלָה",
+      "normalized_text": "לָיְלָה",
+      "lemma": "לַיְלָה",
+      "gloss_en": "Night",
+      "strongs": "H3915",
+      "morphology": "Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.76687,
+              0.43343
+            ],
+            [
+              0.81063,
+              0.43305
+            ],
+            [
+              0.81063,
+              0.45921
+            ],
+            [
+              0.76687,
+              0.45959
+            ]
+          ],
+          "bbox": [
+            0.76687,
+            0.43305,
+            0.04376,
+            0.02654
+          ],
+          "line_index": 11,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "לָ֑יְלָה",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_042",
+      "sequence_index": 41,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050081",
+        "o010010050082",
+        "o010010050091"
+      ],
+      "diplomatic_text": "וַֽיְהִי־עֶ֥רֶב",
+      "normalized_text": "וַיְהִי־עֶרֶב",
+      "lemma": "הָיָה + עֶרֶב",
+      "gloss_en": "and there was evening",
+      "strongs": "H9001+H1961+H6153",
+      "morphology": "C+Vqw3ms+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.69375,
+              0.43343
+            ],
+            [
+              0.7675,
+              0.43305
+            ],
+            [
+              0.7675,
+              0.45921
+            ],
+            [
+              0.69375,
+              0.45959
+            ]
+          ],
+          "bbox": [
+            0.69375,
+            0.43305,
+            0.07375,
+            0.02654
+          ],
+          "line_index": 11,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וַֽיְהִי־עֶ֥רֶב",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_043",
+      "sequence_index": 42,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050101",
+        "o010010050102",
+        "o010010050111"
+      ],
+      "diplomatic_text": "וַֽיְהִי־בֹ֖קֶר",
+      "normalized_text": "וַיְהִי־בֹקֶר",
+      "lemma": "הָיָה + בֹּקֶר",
+      "gloss_en": "and there was morning",
+      "strongs": "H9001+H1961+H1242",
+      "morphology": "C+Vqw3ms+Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.605,
+              0.43305
+            ],
+            [
+              0.69312,
+              0.43343
+            ],
+            [
+              0.69312,
+              0.45959
+            ],
+            [
+              0.605,
+              0.45921
+            ]
+          ],
+          "bbox": [
+            0.605,
+            0.43305,
+            0.08812,
+            0.02654
+          ],
+          "line_index": 11,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "וַֽיְהִי־בֹ֖קֶר",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Maqqef-joined graphic unit"
+    },
+    {
+      "id": "len_gen_044",
+      "sequence_index": 43,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050121"
+      ],
+      "diplomatic_text": "י֥וֹם",
+      "normalized_text": "יוֹם",
+      "lemma": "יוֹם",
+      "gloss_en": "day",
+      "strongs": "H3117",
+      "morphology": "Ncmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.77375,
+              0.45722
+            ],
+            [
+              0.81312,
+              0.45722
+            ],
+            [
+              0.81312,
+              0.4752
+            ],
+            [
+              0.77375,
+              0.4752
+            ]
+          ],
+          "bbox": [
+            0.77375,
+            0.45722,
+            0.03937,
+            0.01798
+          ],
+          "line_index": 12,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.96,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.96,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "י֥וֹם",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": null
+    },
+    {
+      "id": "len_gen_045",
+      "sequence_index": 44,
+      "verse_ref": "GEN 1:5",
+      "canonical_word_ids": [
+        "o010010050131"
+      ],
+      "diplomatic_text": "אֶחָֽד׃",
+      "normalized_text": "אֶחָד",
+      "lemma": "אֶחָד",
+      "gloss_en": "one",
+      "strongs": "H0259",
+      "morphology": "Acmsa",
+      "relation": "exact",
+      "scribe_hand": "original",
+      "regions": [
+        {
+          "coord_space": "normalized_0_1",
+          "polygon": [
+            [
+              0.71688,
+              0.45738
+            ],
+            [
+              0.775,
+              0.45815
+            ],
+            [
+              0.775,
+              0.47559
+            ],
+            [
+              0.71688,
+              0.47482
+            ]
+          ],
+          "bbox": [
+            0.71688,
+            0.45738,
+            0.05812,
+            0.01821
+          ],
+          "line_index": 12,
+          "column_index": 0
+        }
+      ],
+      "provenance": {
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
+        "reviewer": null,
+        "updated_at": "2026-12-13T22:43:53Z",
+        "experts": {
+          "layout_snr": 0.99,
+          "aligner_score": 0.95,
+          "aligner_method": "kraken_ctc_wfst_v1",
+          "vlm_blind_text": "אֶחָֽד׃",
+          "vlm_edit_distance": 0,
+          "vlm_damage_flag": false,
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus"
+        }
+      },
+      "notes": "Followed by petuhah (open paragraph space) before Gen 1:6 on next line"
+    }
+  ]
+}
