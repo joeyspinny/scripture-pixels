@@ -65,6 +65,10 @@ def run_sources_checks() -> None:
             page.wait_for_selector('[data-testid="nav-sources"]')
             page.wait_for_timeout(400)
 
+            if page.locator('[data-testid="web-orientation-overlay"]').count() > 0:
+                page.keyboard.press("Escape")
+                page.wait_for_timeout(300)
+
             desktop_base = page.evaluate(
                 """() => {
                     const imgs = Array.from(document.querySelectorAll('img'));
@@ -226,6 +230,9 @@ def run_sources_checks() -> None:
             mpage.goto(PREVIEW_URL, wait_until="networkidle")
             mpage.wait_for_selector('[data-testid="nav-sources"]')
             mpage.wait_for_timeout(350)
+            if mpage.locator('[data-testid="web-orientation-overlay"]').count() > 0:
+                mpage.keyboard.press("Escape")
+                mpage.wait_for_timeout(300)
             m_base = mpage.evaluate(
                 """() => ({
                     scrollWidth: document.documentElement.scrollWidth,
