@@ -1389,6 +1389,36 @@
         ? `<button type="button" class="btn btn-batch-line" id="approveLineBtn">Approve Clean Line (${linePeers.length} word${linePeers.length === 1 ? '' : 's'})</button>`
         : '';
 
+      const USFM_SLUG_MAP = {
+        GEN: 'genesis', EXO: 'exodus', LEV: 'leviticus', NUM: 'numbers', DEU: 'deuteronomy',
+        JOS: 'joshua', JDG: 'judges', RUT: 'ruth', '1SA': '1-samuel', '2SA': '2-samuel',
+        '1KI': '1-kings', '2KI': '2-kings', '1CH': '1-chronicles', '2CH': '2-chronicles',
+        EZR: 'ezra', NEH: 'nehemiah', EST: 'esther', JOB: 'job', PSA: 'psalms', PRO: 'proverbs',
+        ECC: 'ecclesiastes', SNG: 'song-of-solomon', ISA: 'isaiah', JER: 'jeremiah',
+        LAM: 'lamentations', EZK: 'ezekiel', DAN: 'daniel', HOS: 'hosea', JOL: 'joel',
+        AMO: 'amos', OBA: 'obadiah', JON: 'jonah', MIC: 'micah', NAM: 'nahum', HAB: 'habakkuk',
+        ZEP: 'zephaniah', HAG: 'haggai', ZEC: 'zechariah', MAL: 'malachi',
+        MAT: 'matthew', MRK: 'mark', LUK: 'luke', JHN: 'john', ACT: 'acts', ROM: 'romans',
+        '1CO': '1-corinthians', '2CO': '2-corinthians', GAL: 'galatians', EPH: 'ephesians',
+        PHP: 'philippians', COL: 'colossians', '1TH': '1-thessalonians', '2TH': '2-thessalonians',
+        '1TI': '1-timothy', '2TI': '2-timothy', TIT: 'titus', PHM: 'philemon', HEB: 'hebrews',
+        JAS: 'james', '1PE': '1-peter', '2PE': '2-peter', '1JN': '1-john', '2JN': '2-john',
+        '3JN': '3-john', JUD: 'jude', REV: 'revelation',
+      };
+      let sourcesLinkHtml = '';
+      const vMatch = String(word.verse_ref || '').match(/^([1-3]?[A-Z]{2,3})\s+(\d+):(\d+)/i);
+      if (vMatch) {
+        const slug = USFM_SLUG_MAP[vMatch[1].toUpperCase()];
+        if (slug) {
+          const sourcesUrl = `https://sources-bible.pages.dev/?book=${encodeURIComponent(slug)}&ch=${vMatch[2]}&v=${vMatch[3]}&tab=scroll`;
+          sourcesLinkHtml = (
+            `<a class="btn btn-secondary" href="${sourcesUrl}" target="_blank" rel="noopener noreferrer" ` +
+            `style="display:block;text-align:center;text-decoration:none;margin-top:8px;">` +
+            `Edit in Context on SOURCES Bible ↗</a>`
+          );
+        }
+      }
+
       actionPanelHtml = (
         `<div class="verify-panel">` +
           flaggedBanner +
@@ -1397,6 +1427,7 @@
             `<button type="button" class="btn btn-escape" id="startFlagBtn">Can't match / Flag</button>` +
           `</div>` +
           approveLineHtml +
+          sourcesLinkHtml +
         `</div>`
       );
     }
