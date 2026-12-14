@@ -1,0 +1,65 @@
+{
+  "mode": "zero_api_key_local_dual_ctc_plus_agy_vision",
+  "external_gemini_api_calls": 0,
+  "external_api_cost_usd": 0.0,
+  "pilot_scope": {
+    "book": "Jude (Epistola Iudae)",
+    "chapters": [
+      1
+    ],
+    "total_verses": 25,
+    "folios": 2,
+    "columns": 4,
+    "lines": 153,
+    "total_words": 459,
+    "nomen_sacrum_count": 25,
+    "tc_annotated_sites": 25
+  },
+  "dual_ctc_telemetry": {
+    "models": [
+      "kraken-ppocrv6-small",
+      "kraken-ppocrv6-medium"
+    ],
+    "mean_aligner_score": 0.9175,
+    "mean_small_medium_iou": 0.9816,
+    "mean_layout_snr": 0.9003,
+    "cpu_inference_small_s": 0.0,
+    "cpu_inference_medium_s": 0.0
+  },
+  "recognition_summary": {
+    "total_words": 459,
+    "recognized_words": 452,
+    "flagged_words": 7,
+    "word_recognition_pct": 98.47,
+    "total_verses": 25,
+    "recognized_verses": 19,
+    "flagged_verses": 6,
+    "verse_recognition_pct": 76.0,
+    "non_stain_recognized_verses": 19,
+    "non_stain_verse_recognition_pct": 76.0,
+    "flagged_verse_refs": [
+      "JUD 1:2",
+      "JUD 1:9",
+      "JUD 1:10",
+      "JUD 1:15",
+      "JUD 1:20",
+      "JUD 1:25"
+    ],
+    "resolution_breakdown": {
+      "illuminated_gutter_initial": 1,
+      "nomen_sacrum_convention": 25,
+      "local_dual_ctc_consensus": 401,
+      "unresolved_exception": 7,
+      "tc_known_codex_variant": 7,
+      "corrector2_reinker": 6,
+      "tc_scribal_omission": 6,
+      "codex_orthography": 4,
+      "agy_visual_verified": 2
+    }
+  },
+  "agy_contact_sheets": [
+    "/home/antigravity/scripture-pixels/data/pilot_jude/agy_judge_sheet_01.png"
+  ],
+  "agy_verdicts_applied": 10,
+  "elapsed_seconds": 18.85
+}

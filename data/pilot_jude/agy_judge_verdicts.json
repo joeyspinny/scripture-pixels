@@ -1,0 +1,62 @@
+{
+  "reviewer": "agy-native-vision",
+  "contact_sheets_audited": [
+    "data/pilot_jude/agy_judge_sheet_01.png"
+  ],
+  "external_gemini_api_calls": 0,
+  "verdicts": [
+    {
+      "token_id": "vat_jud_0022",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: box sits on final Η of ΕΙΡΗΝΗ at line end; ΚΑΙ starts on the next line (ΚΑΙ ΑΓΑΠΗ)."
+    },
+    {
+      "token_id": "vat_jud_0163",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: box sits on ΕΜ of ΟΤΕ ΜΙΧΑΗΛ, shifted ~2 chars right of Ο."
+    },
+    {
+      "token_id": "vat_jud_0166",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: box sits on ΤΟ of ΑΡΧΑΓΓΕΛΟΣ ΤΟΤΕ; ΤΩ starts on the next line (ΤΩ ΔΙΑΒΟΛΩ)."
+    },
+    {
+      "token_id": "vat_jud_0181",
+      "judge_verdict": "clean_match",
+      "paleography_resolution": "tc_known_codex_variant",
+      "judge_rationale": "AGY visual audit: box aligns pixel-perfect over crisp ink ΕΠΙΤΕΙΜΗΣΑΙ (INTF GA 03 confirmed Alexandrian spelling)."
+    },
+    {
+      "token_id": "vat_jud_0187",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: line-wrap boundary shift onto Ο of ΟΥΚ ΟΙΔΑΣΙΝ."
+    },
+    {
+      "token_id": "vat_jud_0216",
+      "judge_verdict": "clean_match",
+      "paleography_resolution": "agy_visual_verified",
+      "judge_rationale": "AGY visual audit: box aligns pixel-perfect over crisp ink ΕΞΕΧΥ (part 1 of wrapped ΕΞΕΧΥ | ΘΗΣΑΝ); legible despite INTF <unclear> note."
+    },
+    {
+      "token_id": "vat_jud_0294",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: box spans duplicate ΩΝ ΩΝ (ΑΥΤΩΝ ΩΝ); trim left 2 chars to isolate ΩΝ."
+    },
+    {
+      "token_id": "vat_jud_0367",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: wrapped part-1 box grabbed final Ε of ΔΕ at end of line 39; ΑΓΑΠΗΤΟΙ begins on line 40."
+    },
+    {
+      "token_id": "vat_jud_0368",
+      "judge_verdict": "clean_match",
+      "paleography_resolution": "agy_visual_verified",
+      "judge_rationale": "AGY visual audit: box aligns pixel-perfect over crisp ink ΕΠΟΙΚΟΔΟ (part 1 of wrapped ΕΠΟΙΚΟΔΟ | ΜΟΥΝΤΕΣ)."
+    },
+    {
+      "token_id": "vat_jud_0437",
+      "judge_verdict": "boundary_shift",
+      "judge_rationale": "AGY visual audit: box sits in right margin after ΣΩΤΗΡΙ ΗΜΩ̄; ΔΙΑ begins on the next line (ΔΙΑ ΙΥ ΧΥ)."
+    }
+  ]
+}

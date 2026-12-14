@@ -1,0 +1,86 @@
+[
+  {
+    "index": 1,
+    "token_id": "vat_jud_0022",
+    "verse_ref": "JUD 1:2",
+    "diplomatic_text": "ΚΑΙ",
+    "normalized_text": "καὶ",
+    "aligner_score": 0.781,
+    "layout_snr": 0.99,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: box sits on final Η of ΕΙΡΗΝΗ at line end; ΚΑΙ starts on the next line (ΚΑΙ ΑΓΑΠΗ)."
+  },
+  {
+    "index": 2,
+    "token_id": "vat_jud_0163",
+    "verse_ref": "JUD 1:9",
+    "diplomatic_text": "Ο",
+    "normalized_text": "ὁ",
+    "aligner_score": 0.871,
+    "layout_snr": 0.99,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: box sits on ΕΜ of ΟΤΕ ΜΙΧΑΗΛ, shifted ~2 chars right of Ο."
+  },
+  {
+    "index": 3,
+    "token_id": "vat_jud_0166",
+    "verse_ref": "JUD 1:9",
+    "diplomatic_text": "ΤΩ",
+    "normalized_text": "τῷ",
+    "aligner_score": 0.695,
+    "layout_snr": 0.603,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: box sits on ΤΟ of ΑΡΧΑΓΓΕΛΟΣ ΤΟΤΕ; ΤΩ starts on the next line (ΤΩ ΔΙΑΒΟΛΩ)."
+  },
+  {
+    "index": 4,
+    "token_id": "vat_jud_0187",
+    "verse_ref": "JUD 1:10",
+    "diplomatic_text": "ΜΕΝ",
+    "normalized_text": "μὲν",
+    "aligner_score": 0.64,
+    "layout_snr": 0.475,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: line-wrap boundary shift onto Ο of ΟΥΚ ΟΙΔΑΣΙΝ."
+  },
+  {
+    "index": 5,
+    "token_id": "vat_jud_0294",
+    "verse_ref": "JUD 1:15",
+    "diplomatic_text": "ΩΝ",
+    "normalized_text": "ὧν",
+    "aligner_score": 0.903,
+    "layout_snr": 0.99,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: box spans duplicate ΩΝ ΩΝ (ΑΥΤΩΝ ΩΝ); trim left 2 chars to isolate ΩΝ."
+  },
+  {
+    "index": 6,
+    "token_id": "vat_jud_0367",
+    "verse_ref": "JUD 1:20",
+    "diplomatic_text": "ΑΓΑΠΗΤΟΙ",
+    "normalized_text": "ἀγαπητοί",
+    "aligner_score": 0.75,
+    "layout_snr": 0.709,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: wrapped part-1 box grabbed final Ε of ΔΕ at end of line 39; ΑΓΑΠΗΤΟΙ begins on line 40."
+  },
+  {
+    "index": 7,
+    "token_id": "vat_jud_0437",
+    "verse_ref": "JUD 1:25",
+    "diplomatic_text": "ΔΙΑ",
+    "normalized_text": "διὰ",
+    "aligner_score": 0.674,
+    "layout_snr": 0.562,
+    "flag_reason": "unclear_ink",
+    "tc_category": null,
+    "notes": "AGY visual audit: box sits in right margin after ΣΩΤΗΡΙ ΗΜΩ̄; ΔΙΑ begins on the next line (ΔΙΑ ΙΥ ΧΥ)."
+  }
+]
