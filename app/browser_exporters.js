@@ -144,6 +144,7 @@ const WORD_KEYS = new Set([
   "regions",
   "provenance",
   "notes",
+  "textual_criticism",
 ]);
 const REGION_KEYS = new Set([
   "coord_space",
@@ -174,6 +175,7 @@ const EXPERTS_KEYS = new Set([
   "judge_verdict",
   "judge_rationale",
   "consensus_tier",
+  "paleography_resolution",
 ]);
 const BATCH_METRICS_KEYS = new Set([
   "folios_processed",
@@ -182,6 +184,9 @@ const BATCH_METRICS_KEYS = new Set([
   "moe_consensus_count",
   "needs_review_count",
   "consensus_rate",
+  "total_verses",
+  "recognized_verses",
+  "verse_recognition_rate",
   "gemini_model",
   "gemini_input_tokens",
   "gemini_output_tokens",

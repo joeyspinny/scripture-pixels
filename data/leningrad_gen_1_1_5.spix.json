@@ -3,7 +3,7 @@
   "document_id": "spix-leningrad-b19a-gen-1-1-5",
   "license": "CC0-1.0",
   "generated_at": "2026-12-13T19:17:39Z",
-  "generator": "scripture-pixels-moe-pipeline/1.1.0",
+  "generator": "scripture-pixels-moe-pipeline/1.2.0",
   "witness": {
     "witness_id": "leningrad_codex",
     "name": "Leningrad Codex (Codex Leningradensis)",
@@ -244,7 +244,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -254,7 +254,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -311,7 +312,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -321,7 +322,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -378,7 +380,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -388,7 +390,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": "Calligraphic elongated lamed ascender into upper margin"
@@ -445,7 +448,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -455,7 +458,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -513,7 +517,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -523,7 +527,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -581,7 +586,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -591,7 +596,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -649,7 +655,7 @@
         "status": "human_verified",
         "flag_reason": null,
         "reviewer": "scripture-pixels-qa",
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 1.0,
@@ -659,7 +665,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "human_verified"
         }
       },
       "notes": null
@@ -718,7 +725,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -728,7 +735,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -785,7 +793,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -795,7 +803,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -852,7 +861,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -862,7 +871,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -920,7 +930,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -930,7 +940,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -988,7 +999,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -998,7 +1009,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1056,7 +1068,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1066,7 +1078,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit spanning two MACULA words"
@@ -1123,7 +1136,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1133,7 +1146,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1191,7 +1205,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -1201,7 +1215,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1258,7 +1273,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1268,7 +1283,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1325,7 +1341,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1335,7 +1351,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1393,7 +1410,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -1403,7 +1420,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -1456,22 +1474,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אלהים מרחפת על פני",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "הַמָּֽיִם׃",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1524,22 +1543,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אלהים מרחפת על פני",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "וַיֹּ֥אמֶר",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1596,7 +1616,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1606,7 +1626,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1658,22 +1679,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.95,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אלהים מרחפת על פני",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "יְהִ֣י",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1725,22 +1747,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "המים ויאמר אלהים י",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "א֑וֹר",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1794,22 +1817,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "המים ויאמר אלהים י",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "וַֽיְהִי־אֽוֹר׃",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -1862,22 +1886,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "המים ויאמר אלהים י",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "וַיַּ֧רְא",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1934,7 +1959,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -1944,7 +1969,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -1998,22 +2024,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אור ויהי אור וירא ",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "אֶת־הָא֖וֹר",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -2066,22 +2093,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אור ויהי אור וירא ",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "כִּי־ט֑וֹב",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -2134,22 +2162,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.95,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "אור ויהי אור וירא ",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "וַיַּבְדֵּ֣ל",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2201,22 +2230,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "את האור כי טוב ויב",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "אֱלֹהִ֔ים",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2268,22 +2298,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "את האור כי טוב ויב",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "בֵּ֥ין",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2341,7 +2372,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2351,7 +2382,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2404,22 +2436,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.95,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "את האור כי טוב ויב",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "וּבֵ֥ין",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Followed at left margin by unpointed Masoretic line-filler letters (custodes) before הַחֹשֶׁךְ on next line"
@@ -2477,7 +2510,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2487,7 +2520,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2545,7 +2579,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2555,7 +2589,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2612,7 +2647,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -2622,7 +2657,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Followed at left margin by unpointed Masoretic line-filler 'ל' before לָאוֹר on next line"
@@ -2681,7 +2717,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2691,7 +2727,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2748,7 +2785,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2758,7 +2795,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2813,22 +2851,23 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
+        "method": "moe_consensus_v1",
         "confidence": 0.96,
-        "status": "needs_review",
+        "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "לאור יום וליחשך קר",
+          "vlm_blind_text": "וְלַחֹ֖שֶׁךְ",
           "vlm_edit_distance": 1,
           "vlm_damage_flag": false,
-          "judge_verdict": "stain_uncertain",
-          "judge_rationale": "Hebrew consonant window mismatch across line-filler margin.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": "clean_match",
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "hebrew_confusable_ctc_verified"
         }
       },
       "notes": null
@@ -2885,7 +2924,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -2895,7 +2934,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -2952,7 +2992,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -2962,7 +3002,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -3021,7 +3062,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -3031,7 +3072,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -3090,7 +3132,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -3100,7 +3142,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Maqqef-joined graphic unit"
@@ -3157,7 +3200,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -3167,7 +3210,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": null
@@ -3224,7 +3268,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:43:53Z",
+        "updated_at": "2026-12-14T03:59:16Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -3234,7 +3278,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": "clean_match",
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "custodes_line_sync_verified"
         }
       },
       "notes": "Followed by petuhah (open paragraph space) before Gen 1:6 on next line"

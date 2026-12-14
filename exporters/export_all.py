@@ -154,6 +154,7 @@ WORD_KEYS = {
     "regions",
     "provenance",
     "notes",
+    "textual_criticism",
 }
 REGION_KEYS = {
     "coord_space",
@@ -184,6 +185,7 @@ EXPERTS_KEYS = {
     "judge_verdict",
     "judge_rationale",
     "consensus_tier",
+    "paleography_resolution",
 }
 BATCH_METRICS_KEYS = {
     "folios_processed",
@@ -192,6 +194,9 @@ BATCH_METRICS_KEYS = {
     "moe_consensus_count",
     "needs_review_count",
     "consensus_rate",
+    "total_verses",
+    "recognized_verses",
+    "verse_recognition_rate",
     "gemini_model",
     "gemini_input_tokens",
     "gemini_output_tokens",

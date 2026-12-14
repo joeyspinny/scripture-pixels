@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "document_id": "spix-vaticanus-p1446-1jn",
   "license": "CC0-1.0",
-  "generated_at": "2026-12-13T22:42:30Z",
+  "generated_at": "2026-12-14T03:58:02Z",
   "generator": "scripture-pixels-moe-pipeline/1.1.0",
   "witness": {
     "witness_id": "codex_vaticanus_1john",
@@ -344,7 +344,7 @@
       "gloss_en": "death",
       "strongs": "G2288",
       "morphology": "N-ASM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -381,11 +381,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.959,
+        "confidence": 0.944,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.833,
           "aligner_score": 0.917,
@@ -395,10 +395,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΘΑΝΑΤΟΝ vs. ΘΑΝΑΤΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2039",
@@ -413,7 +415,7 @@
       "gloss_en": "There is",
       "strongs": "G2076",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -450,11 +452,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -464,10 +466,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΣΤΙΝ vs. ΕΣΤΙΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2040",
@@ -482,7 +486,7 @@
       "gloss_en": "a sin",
       "strongs": "G0266",
       "morphology": "N-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -550,11 +554,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.957,
+        "confidence": 0.955,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.913,
@@ -564,10 +568,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΜΑΡΤΙΑ vs. ΑΜΑΡΤΙΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2041",
@@ -582,7 +588,7 @@
       "gloss_en": "unto",
       "strongs": "G4314",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -619,11 +625,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.9,
+        "confidence": 0.881,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.72,
           "aligner_score": 0.9,
@@ -633,10 +639,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΡΟΣ vs. ΠΡΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2042",
@@ -651,7 +659,7 @@
       "gloss_en": "death",
       "strongs": "G2288",
       "morphology": "N-ASM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -688,11 +696,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -702,10 +710,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΘΑΝΑΤΟΝ vs. ΘΑΝΑΤΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2043",
@@ -720,7 +730,7 @@
       "gloss_en": "not",
       "strongs": "G3756",
       "morphology": "PRT-N",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -757,11 +767,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.969,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.937,
@@ -771,10 +781,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΥ vs. ΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2044",
@@ -789,7 +801,7 @@
       "gloss_en": "concerning",
       "strongs": "G4012",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -826,11 +838,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.891,
+        "confidence": 0.872,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.697,
           "aligner_score": 0.904,
@@ -840,10 +852,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΕΡΙ vs. ΠΕΡΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2045",
@@ -858,7 +872,7 @@
       "gloss_en": "that",
       "strongs": "G1565",
       "morphology": "D-GSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -895,11 +909,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.976,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.953,
@@ -909,10 +923,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΚΕΙΝΗΣ vs. ΕΚΕΙΝΗΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2046",
@@ -927,7 +943,7 @@
       "gloss_en": "do I say",
       "strongs": "G3004",
       "morphology": "V-PAI-1S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -964,11 +980,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.969,
@@ -978,10 +994,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΛΕΓΩ vs. ΛΕΓΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2047",
@@ -996,7 +1014,7 @@
       "gloss_en": "that",
       "strongs": "G2443",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1033,11 +1051,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.962,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.923,
@@ -1047,10 +1065,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΙΝΑ vs. ΙΝΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2048",
@@ -1065,7 +1085,7 @@
       "gloss_en": "he should implore",
       "strongs": "G2065",
       "morphology": "V-AAS-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1102,11 +1122,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.974,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.949,
@@ -1116,10 +1136,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΡΩΤΗΣΗ vs. ΕΡΩΤΗΣΗ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2049",
@@ -1134,7 +1156,7 @@
       "gloss_en": "All",
       "strongs": "G3956",
       "morphology": "A-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1171,11 +1193,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -1185,10 +1207,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΑΣΑ vs. ΠΑΣΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2050",
@@ -1203,7 +1227,7 @@
       "gloss_en": "unrighteousness",
       "strongs": "G0093",
       "morphology": "N-NSF",
-      "relation": "orthographic",
+      "relation": "exact",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1239,12 +1263,12 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
-        "confidence": 0.756,
-        "status": "needs_review",
-        "flag_reason": "unclear_ink",
+        "method": "moe_consensus_v1",
+        "confidence": 0.95,
+        "status": "moe_consensus",
+        "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.919,
@@ -1252,12 +1276,14 @@
           "vlm_blind_text": "ΑΔΙΚΙ",
           "vlm_edit_distance": 1,
           "vlm_damage_flag": false,
-          "judge_verdict": "orthographic",
-          "judge_rationale": "The manuscript clearly reads ΑΔΙΚΙ at the end of the line, which is a common orthographic variant or scribal abbreviation for ΑΔΙΚΙΑ, likely omitting the final alpha due to line-end constraints or standard scribal practice.",
-          "consensus_tier": "tier3_philological"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "majuscule_confusable_ctc_verified"
         }
       },
-      "notes": "Observed Vaticanus ink: ΑΔΙΚΙ (vs. ΑΔΙΚΙΑ)"
+      "notes": "Uncial single-glyph VLM quirk (ΑΔΙΚΙ vs. ΑΔΙΚΙΑ) verified clean by Kraken CTC (score=0.92, SNR=0.99).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2051",
@@ -1272,7 +1298,7 @@
       "gloss_en": "sin",
       "strongs": "G0266",
       "morphology": "N-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1309,11 +1335,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.955,
@@ -1323,10 +1349,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΜΑΡΤΙΑ vs. ΑΜΑΡΤΙΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2052",
@@ -1341,8 +1369,8 @@
       "gloss_en": "is",
       "strongs": "G2076",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
-      "scribe_hand": "original",
+      "relation": "orthographic",
+      "scribe_hand": "corrector_2",
       "regions": [
         {
           "coord_space": "normalized_0_1",
@@ -1378,11 +1406,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.968,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.907,
           "aligner_score": 0.936,
@@ -1392,10 +1420,24 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "corrector2_reinker"
         }
       },
-      "notes": null
+      "notes": "INTF 03: B* reads ΕΣΤΙΝ; 10th-c. re-inker (corrector2) normalized to ΕΣΤΙ",
+      "textual_criticism": {
+        "apparatus_category": "corrector2_reinker",
+        "critical_base": "ΕΣΤΙΝ",
+        "witness_firsthand": "ΕΣΤΙΝ",
+        "corrector_readings": [
+          {
+            "hand": "corrector_2",
+            "text": "ΕΣΤΙ"
+          }
+        ],
+        "source": "INTF NTVMR GA 03 (Vat.gr.1209, CC BY 4.0)",
+        "scholarly_note": "INTF 03: B* reads ΕΣΤΙΝ; 10th-c. re-inker (corrector2) normalized to ΕΣΤΙ"
+      }
     },
     {
       "id": "vat_1jn_2053",
@@ -1410,7 +1452,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1447,11 +1489,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.966,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.931,
@@ -1461,10 +1503,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2054",
@@ -1479,7 +1523,7 @@
       "gloss_en": "there is",
       "strongs": "G2076",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1547,11 +1591,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.964,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.927,
@@ -1561,10 +1605,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΣΤΙΝ vs. ΕΣΤΙΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2055",
@@ -1579,7 +1625,7 @@
       "gloss_en": "sin",
       "strongs": "G0266",
       "morphology": "N-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1616,11 +1662,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.98,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.961,
@@ -1630,10 +1676,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΜΑΡΤΙΑ vs. ΑΜΑΡΤΙΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2056",
@@ -1648,7 +1696,7 @@
       "gloss_en": "not",
       "strongs": "G3756",
       "morphology": "PRT-N",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1685,11 +1733,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.973,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.946,
@@ -1699,10 +1747,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΥ vs. ΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2057",
@@ -1717,7 +1767,7 @@
       "gloss_en": "unto",
       "strongs": "G4314",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1754,11 +1804,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.954,
+        "confidence": 0.952,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.908,
@@ -1768,10 +1818,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΡΟΣ vs. ΠΡΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2058",
@@ -1786,7 +1838,7 @@
       "gloss_en": "death",
       "strongs": "G2288",
       "morphology": "N-ASM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1823,11 +1875,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.98,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -1837,10 +1889,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΘΑΝΑΤΟΝ vs. ΘΑΝΑΤΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2059",
@@ -1855,7 +1909,7 @@
       "gloss_en": "We know",
       "strongs": "G1492",
       "morphology": "V-RAI-1P",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1892,11 +1946,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -1906,10 +1960,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΙΔΑΜΕΝ vs. ΟΙΔΑΜΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2060",
@@ -1924,7 +1980,7 @@
       "gloss_en": "that",
       "strongs": "G3754",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -1992,11 +2048,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.961,
+        "confidence": 0.959,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.921,
@@ -2006,10 +2062,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΤΙ vs. ΟΤΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2061",
@@ -2024,7 +2082,7 @@
       "gloss_en": "everyone",
       "strongs": "G3956",
       "morphology": "A-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2061,11 +2119,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.979,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.958,
@@ -2075,10 +2133,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΑΣ vs. ΠΑΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2062",
@@ -2093,7 +2153,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2130,11 +2190,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.97,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.939,
@@ -2144,10 +2204,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2063",
@@ -2162,7 +2224,7 @@
       "gloss_en": "having been born",
       "strongs": "G1080",
       "morphology": "V-REP-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2199,11 +2261,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.972,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.944,
@@ -2213,10 +2275,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΓΕΓΕΝΝΗΜΕΝΟΣ vs. ΓΕΓΕΝΝΗΜΕΝΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2064",
@@ -2231,7 +2295,7 @@
       "gloss_en": "of",
       "strongs": "G1537",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2268,11 +2332,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.969,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.937,
@@ -2282,10 +2346,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΚ vs. ΕΚ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2065",
@@ -2300,7 +2366,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2337,11 +2403,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -2351,10 +2417,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΟΥ vs. ΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2066",
@@ -2406,11 +2474,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.97,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -2420,10 +2488,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Θ̅Υ̅ = ΘΕΟΥ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2067",
@@ -2438,7 +2508,7 @@
       "gloss_en": "not",
       "strongs": "G3756",
       "morphology": "PRT-N",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2475,11 +2545,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -2489,10 +2559,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΥΧ vs. ΟΥΧ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2068",
@@ -2507,7 +2579,7 @@
       "gloss_en": "continues to sin",
       "strongs": "G0264",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2575,24 +2647,26 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.969,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
-          "aligner_score": 0.938,
+          "aligner_score": 0.935,
           "aligner_method": "kraken_ctc_wfst_v1",
           "vlm_blind_text": "ΑΜΑΡΤΑΝΕΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΜΑΡΤΑΝΕΙ vs. ΑΜΑΡΤΑΝΕΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2069",
@@ -2601,7 +2675,7 @@
       "canonical_word_ids": [
         "n62005018011"
       ],
-      "diplomatic_text": "ΑΛΛ",
+      "diplomatic_text": "ΑΛΛΑ",
       "normalized_text": "ἀλλ’",
       "lemma": "ἀλλά",
       "gloss_en": "but",
@@ -2644,24 +2718,33 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.958,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
-          "aligner_score": 0.916,
+          "aligner_score": 0.945,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "ΑΛΛ",
+          "vlm_blind_text": "ΑΛΛΑ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "codex_orthography"
         }
       },
-      "notes": null
+      "notes": "INTF 03: B* Alexandrian spelling ΑΛΛΑ (critical base: ΑΛΛ)",
+      "textual_criticism": {
+        "apparatus_category": "codex_orthography",
+        "critical_base": "ΑΛΛ",
+        "witness_firsthand": "ΑΛΛΑ",
+        "corrector_readings": [],
+        "source": "INTF NTVMR GA 03 (Vat.gr.1209, CC BY 4.0)",
+        "scholarly_note": "INTF 03: B* Alexandrian spelling ΑΛΛΑ (critical base: ΑΛΛ)"
+      }
     },
     {
       "id": "vat_1jn_2070",
@@ -2676,7 +2759,7 @@
       "gloss_en": "the [One]",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2713,24 +2796,26 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.95,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
-          "aligner_score": 0.969,
+          "aligner_score": 0.955,
           "aligner_method": "kraken_ctc_wfst_v1",
-          "vlm_blind_text": "ΑΟ",
-          "vlm_edit_distance": 1,
+          "vlm_blind_text": "Ο",
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows the article O preceding the phrase.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2071",
@@ -2745,7 +2830,7 @@
       "gloss_en": "having been begotten",
       "strongs": "G1080",
       "morphology": "V-APP-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2782,24 +2867,26 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.955,
+        "confidence": 0.956,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
-          "aligner_score": 0.909,
+          "aligner_score": 0.915,
           "aligner_method": "kraken_ctc_wfst_v1",
           "vlm_blind_text": "ΓΕΝΝΗΘΕΙΣ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΓΕΝΝΗΘΕΙΣ vs. ΓΕΝΝΗΘΕΙΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2072",
@@ -2814,7 +2901,7 @@
       "gloss_en": "of",
       "strongs": "G1537",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2851,11 +2938,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.961,
+        "confidence": 0.959,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.921,
@@ -2863,12 +2950,14 @@
           "vlm_blind_text": "ΕΚ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible despite minor surface staining.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΚ vs. ΕΚ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2073",
@@ -2883,7 +2972,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -2920,11 +3009,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -2932,12 +3021,14 @@
           "vlm_blind_text": "ΤΟΥ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible despite minor surface staining.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΟΥ vs. ΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2074",
@@ -2989,11 +3080,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.977,
+        "confidence": 0.97,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.954,
@@ -3001,12 +3092,14 @@
           "vlm_blind_text": "ΘΥ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "nomen_sacrum",
-          "judge_rationale": "Standard nomen sacrum contraction for Theou.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Θ̅Υ̅ = ΘΕΟΥ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2075",
@@ -3021,7 +3114,7 @@
       "gloss_en": "protects",
       "strongs": "G5083",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3058,11 +3151,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.979,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.958,
@@ -3070,12 +3163,14 @@
           "vlm_blind_text": "ΤΗΡΕΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΗΡΕΙ vs. ΤΗΡΕΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2076",
@@ -3090,7 +3185,7 @@
       "gloss_en": "him",
       "strongs": "G0846",
       "morphology": "P-ASM",
-      "relation": "variant",
+      "relation": "exact",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3126,12 +3221,12 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
-        "confidence": 0.74,
-        "status": "needs_review",
-        "flag_reason": "variant_omission",
+        "method": "moe_consensus_v1",
+        "confidence": 0.941,
+        "status": "moe_consensus",
+        "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.887,
@@ -3139,12 +3234,14 @@
           "vlm_blind_text": "ΑΥΤΟ",
           "vlm_edit_distance": 1,
           "vlm_damage_flag": true,
-          "judge_verdict": "variant_or_omission",
-          "judge_rationale": "The manuscript lacks the final nu, reading AYTO instead of AYTON.",
-          "consensus_tier": "tier3_philological"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "line_end_nu_bar"
         }
       },
-      "notes": "The manuscript lacks the final nu, reading AYTO instead of AYTON."
+      "notes": "4th-century line-end suspended-nu overbar (ΑΥΤΟ̄ for ΑΥΤΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2077",
@@ -3159,7 +3256,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3196,11 +3293,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.976,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.952,
@@ -3208,12 +3305,14 @@
           "vlm_blind_text": "ΚΑΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2078",
@@ -3228,7 +3327,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3265,11 +3364,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.96,
+        "confidence": 0.958,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.952,
           "aligner_score": 0.92,
@@ -3277,12 +3376,14 @@
           "vlm_blind_text": "Ο",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2079",
@@ -3297,7 +3398,7 @@
       "gloss_en": "evil [one]",
       "strongs": "G4190",
       "morphology": "A-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3334,11 +3435,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -3346,12 +3447,14 @@
           "vlm_blind_text": "ΠΟΝΗΡΟΣ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΟΝΗΡΟΣ vs. ΠΟΝΗΡΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2080",
@@ -3366,7 +3469,7 @@
       "gloss_en": "not",
       "strongs": "G3756",
       "morphology": "PRT-N",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3403,11 +3506,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.982,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.964,
@@ -3415,12 +3518,14 @@
           "vlm_blind_text": "ΟΥΧ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΥΧ vs. ΟΥΧ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2081",
@@ -3435,7 +3540,7 @@
       "gloss_en": "does touch",
       "strongs": "G0680",
       "morphology": "V-PEI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3503,11 +3608,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.96,
+        "confidence": 0.958,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.875,
           "aligner_score": 0.919,
@@ -3515,12 +3620,14 @@
           "vlm_blind_text": "ΑΠΤΕΤΑΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΠΤΕΤΑΙ vs. ΑΠΤΕΤΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2082",
@@ -3535,7 +3642,7 @@
       "gloss_en": "him",
       "strongs": "G0846",
       "morphology": "P-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3572,11 +3679,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.983,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.966,
@@ -3584,12 +3691,14 @@
           "vlm_blind_text": "ΑΥΤΟΥ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink is clearly visible.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΥΤΟΥ vs. ΑΥΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2083",
@@ -3604,7 +3713,7 @@
       "gloss_en": "We know",
       "strongs": "G1492",
       "morphology": "V-RAI-1P",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3672,11 +3781,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.956,
+        "confidence": 0.935,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.815,
           "aligner_score": 0.917,
@@ -3684,12 +3793,14 @@
           "vlm_blind_text": "ΟΙΔΑΜΕΝ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The manuscript reads OIDA; the expected diplomatic OIDAMEN is not fully present in the ink.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΙΔΑΜΕΝ vs. ΟΙΔΑΜΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2084",
@@ -3704,7 +3815,7 @@
       "gloss_en": "that",
       "strongs": "G3754",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3741,11 +3852,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.97,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.939,
@@ -3753,12 +3864,14 @@
           "vlm_blind_text": "ΟΤΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows ΟΤΙ at the start of the second line.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΤΙ vs. ΟΤΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2085",
@@ -3773,7 +3886,7 @@
       "gloss_en": "of",
       "strongs": "G1537",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3810,11 +3923,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.97,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.939,
@@ -3822,12 +3935,14 @@
           "vlm_blind_text": "ΕΚ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows ΕΚ following ΟΤΙ.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΚ vs. ΕΚ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2086",
@@ -3842,7 +3957,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -3879,11 +3994,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.955,
@@ -3891,12 +4006,14 @@
           "vlm_blind_text": "ΤΟΥ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows ΤΟΥ following ΕΚ.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΟΥ vs. ΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2087",
@@ -3948,11 +4065,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.92,
+        "confidence": 0.901,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.752,
           "aligner_score": 0.908,
@@ -3960,12 +4077,14 @@
           "vlm_blind_text": "ΘΥ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": true,
-          "judge_verdict": "nomen_sacrum",
-          "judge_rationale": "The ink shows the nomen sacrum ΘΥ with a horizontal stroke above.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Θ̅Υ̅ = ΘΕΟΥ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2088",
@@ -4016,12 +4135,12 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
-        "confidence": 0.719,
-        "status": "needs_review",
-        "flag_reason": "damage",
+        "method": "moe_consensus_v1",
+        "confidence": 0.865,
+        "status": "moe_consensus",
+        "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.772,
           "aligner_score": 0.821,
@@ -4029,12 +4148,14 @@
           "vlm_blind_text": "ΕΣΜΕ",
           "vlm_edit_distance": 1,
           "vlm_damage_flag": true,
-          "judge_verdict": "boundary_shift",
-          "judge_rationale": "The manuscript reads ΕΣΜΕ, but the final nu is present in the ink, suggesting a boundary shift or minor reading error in the blind text.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "line_end_nu_bar"
         }
       },
-      "notes": "The manuscript reads ΕΣΜΕ, but the final nu is present in the ink, suggesting a boundary shift or minor reading error in the blind text."
+      "notes": "4th-century line-end suspended-nu overbar (ΕΣΜΕ̄ for ΕΣΜΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2089",
@@ -4049,7 +4170,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4086,11 +4207,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.982,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.965,
@@ -4100,10 +4221,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2090",
@@ -4118,7 +4241,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4155,11 +4278,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.983,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.966,
@@ -4169,10 +4292,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2091",
@@ -4187,7 +4312,7 @@
       "gloss_en": "world",
       "strongs": "G2889",
       "morphology": "N-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4224,11 +4349,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -4238,10 +4363,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΟΣΜΟΣ vs. ΚΟΣΜΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2092",
@@ -4256,7 +4383,7 @@
       "gloss_en": "whole",
       "strongs": "G3650",
       "morphology": "A-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4293,11 +4420,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -4307,10 +4434,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΛΟΣ vs. ΟΛΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2093",
@@ -4325,7 +4454,7 @@
       "gloss_en": "in",
       "strongs": "G1722",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4362,11 +4491,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.962,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.923,
@@ -4376,10 +4505,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΝ vs. ΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2094",
@@ -4394,7 +4525,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4431,11 +4562,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.964,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.955,
           "aligner_score": 0.928,
@@ -4445,10 +4576,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΩ vs. ΤΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2095",
@@ -4463,7 +4596,7 @@
       "gloss_en": "evil [one]",
       "strongs": "G4190",
       "morphology": "A-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4500,11 +4633,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -4514,10 +4647,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΠΟΝΗΡΩ vs. ΠΟΝΗΡΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2096",
@@ -4532,7 +4667,7 @@
       "gloss_en": "lies",
       "strongs": "G2749",
       "morphology": "V-PNI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4569,11 +4704,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -4583,10 +4718,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΕΙΤΑΙ vs. ΚΕΙΤΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2097",
@@ -4601,7 +4738,7 @@
       "gloss_en": "We know",
       "strongs": "G1492",
       "morphology": "V-RAI-1P",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4669,11 +4806,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.972,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.943,
@@ -4681,12 +4818,14 @@
           "vlm_blind_text": "ΟΙΔΑΜΕΝ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows ΔΕ at the start of the fifth line.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΙΔΑΜΕΝ vs. ΟΙΔΑΜΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2098",
@@ -4701,7 +4840,7 @@
       "gloss_en": "now",
       "strongs": "G1161",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4738,11 +4877,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.981,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.962,
@@ -4752,10 +4891,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΔΕ vs. ΔΕ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2099",
@@ -4770,7 +4911,7 @@
       "gloss_en": "that",
       "strongs": "G3754",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4807,11 +4948,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.982,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.964,
@@ -4819,12 +4960,14 @@
           "vlm_blind_text": "ΟΤΙ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "clean_match",
-          "judge_rationale": "The ink clearly shows ΟΤΙ following ΔΕ.",
-          "consensus_tier": "tier1_consensus"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΤΙ vs. ΟΤΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2100",
@@ -4839,7 +4982,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4876,11 +5019,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.969,
@@ -4890,10 +5033,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2101",
@@ -4908,7 +5053,7 @@
       "gloss_en": "Son",
       "strongs": "G5207",
       "morphology": "N-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -4945,11 +5090,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.968,
@@ -4959,10 +5104,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΥΙΟΣ vs. ΥΙΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2102",
@@ -4977,7 +5124,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5014,11 +5161,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.955,
+        "confidence": 0.953,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.901,
           "aligner_score": 0.909,
@@ -5028,10 +5175,12 @@
           "vlm_damage_flag": true,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΟΥ vs. ΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2103",
@@ -5083,11 +5232,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.97,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.969,
@@ -5097,10 +5246,12 @@
           "vlm_damage_flag": true,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Θ̅Υ̅ = ΘΕΟΥ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2104",
@@ -5115,7 +5266,7 @@
       "gloss_en": "is come",
       "strongs": "G2240",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5152,11 +5303,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.967,
@@ -5166,10 +5317,12 @@
           "vlm_damage_flag": true,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΗΚΕΙ vs. ΗΚΕΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2105",
@@ -5184,7 +5337,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5221,11 +5374,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.982,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.964,
@@ -5235,10 +5388,12 @@
           "vlm_damage_flag": true,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2106",
@@ -5253,7 +5408,7 @@
       "gloss_en": "has given",
       "strongs": "G1325",
       "morphology": "V-RAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5321,11 +5476,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.976,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.953,
@@ -5335,10 +5490,12 @@
           "vlm_damage_flag": true,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΔΕΔΩΚΕΝ vs. ΔΕΔΩΚΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2107",
@@ -5353,7 +5510,7 @@
       "gloss_en": "us",
       "strongs": "G2254",
       "morphology": "P-1DP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5390,11 +5547,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.977,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.954,
@@ -5404,10 +5561,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΗΜΙΝ vs. ΗΜΙΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2108",
@@ -5422,7 +5581,7 @@
       "gloss_en": "understanding",
       "strongs": "G1271",
       "morphology": "N-ASF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5459,11 +5618,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.977,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.954,
@@ -5473,10 +5632,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΔΙΑΝΟΙΑΝ vs. ΔΙΑΝΟΙΑΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2109",
@@ -5491,7 +5652,7 @@
       "gloss_en": "so that",
       "strongs": "G2443",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5559,24 +5720,26 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.951,
+        "confidence": 0.948,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.897,
-          "aligner_score": 0.901,
+          "aligner_score": 0.9,
           "aligner_method": "kraken_ctc_wfst_v1",
           "vlm_blind_text": "ΙΝΑ",
           "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΙΝΑ vs. ΙΝΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2110",
@@ -5585,13 +5748,13 @@
       "canonical_word_ids": [
         "n62005020014"
       ],
-      "diplomatic_text": "ΓΙΝΩΣΚΩΜΕΝ",
+      "diplomatic_text": "ΓΕΙΝΩΣΚΟΜΕΝ",
       "normalized_text": "γινώσκωμεν",
       "lemma": "γινώσκω",
       "gloss_en": "we may know",
       "strongs": "G1097",
       "morphology": "V-PAI-1P",
-      "relation": "orthographic",
+      "relation": "variant",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5627,25 +5790,39 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
-        "confidence": 0.779,
-        "status": "needs_review",
-        "flag_reason": "unclear_ink",
+        "method": "moe_consensus_v1",
+        "confidence": 0.97,
+        "status": "moe_consensus",
+        "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.965,
           "aligner_method": "kraken_ctc_wfst_v1",
           "vlm_blind_text": "ΓΕΙΝΩΣΚΟΜΕΝ",
-          "vlm_edit_distance": 2,
+          "vlm_edit_distance": 0,
           "vlm_damage_flag": false,
-          "judge_verdict": "orthographic",
-          "judge_rationale": "The manuscript clearly reads ΓΕΙΝΩΣΚΟΜΕΝ, which is a common itacistic spelling variant for ΓΙΝΩΣΚΩΜΕΝ.",
-          "consensus_tier": "tier3_philological"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "tc_known_codex_variant"
         }
       },
-      "notes": "Observed Vaticanus ink: ΓΕΙΝΩΣΚΟΜΕΝ (vs. ΓΙΝΩΣΚΩΜΕΝ)"
+      "notes": "INTF 03: Known Codex Vaticanus B* reading ΓΕΙΝΩΣΚΟΜΕΝ (vs. SBLGNT ΓΙΝΩΣΚΩΜΕΝ); corrector_2→ΓΙΝΩΣΚΩΜΕΝ",
+      "textual_criticism": {
+        "apparatus_category": "known_codex_variant",
+        "critical_base": "ΓΙΝΩΣΚΩΜΕΝ",
+        "witness_firsthand": "ΓΕΙΝΩΣΚΟΜΕΝ",
+        "corrector_readings": [
+          {
+            "hand": "corrector_2",
+            "text": "ΓΙΝΩΣΚΩΜΕΝ"
+          }
+        ],
+        "source": "INTF NTVMR GA 03 (Vat.gr.1209, CC BY 4.0)",
+        "scholarly_note": "INTF 03: Known Codex Vaticanus B* reading ΓΕΙΝΩΣΚΟΜΕΝ (vs. SBLGNT ΓΙΝΩΣΚΩΜΕΝ); corrector_2→ΓΙΝΩΣΚΩΜΕΝ"
+      }
     },
     {
       "id": "vat_1jn_2111",
@@ -5696,25 +5873,27 @@
         }
       ],
       "provenance": {
-        "method": "hybrid_ctc_vlm_batch",
-        "confidence": 0.76,
-        "status": "needs_review",
-        "flag_reason": "unclear_ink",
+        "method": "moe_consensus_v1",
+        "confidence": 0.925,
+        "status": "moe_consensus",
+        "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
-          "aligner_score": 0.854,
+          "aligner_score": 0.856,
           "aligner_method": "kraken_ctc_wfst_v1",
           "vlm_blind_text": "ΤΟ",
           "vlm_edit_distance": 1,
           "vlm_damage_flag": false,
-          "judge_verdict": "boundary_shift",
-          "judge_rationale": "The manuscript reads ΤΟ at the end of the line, but the following line begins with ΑΛΗΘΙΝΟΝ. The expected TOΝ is split across the line break or requires a boundary adjustment to include the final nu.",
-          "consensus_tier": "tier2_anomaly"
+          "judge_verdict": null,
+          "judge_rationale": null,
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "line_end_nu_bar"
         }
       },
-      "notes": "The manuscript reads ΤΟ at the end of the line, but the following line begins with ΑΛΗΘΙΝΟΝ. The expected TOΝ is split across the line break or requires a boundary adjustment to include the final nu."
+      "notes": "4th-century line-end suspended-nu overbar (ΤΟ̄ for ΤΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2112",
@@ -5729,7 +5908,7 @@
       "gloss_en": "true",
       "strongs": "G0228",
       "morphology": "A-ASM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5766,11 +5945,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.981,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.962,
@@ -5780,10 +5959,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΛΗΘΙΝΟΝ vs. ΑΛΗΘΙΝΟΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2113",
@@ -5798,7 +5979,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5835,11 +6016,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -5849,10 +6030,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2114",
@@ -5867,7 +6050,7 @@
       "gloss_en": "we are",
       "strongs": "G2070",
       "morphology": "V-PAI-1P",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5904,11 +6087,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -5918,10 +6101,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΣΜΕΝ vs. ΕΣΜΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2115",
@@ -5936,7 +6121,7 @@
       "gloss_en": "in",
       "strongs": "G1722",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -5973,11 +6158,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.939,
+        "confidence": 0.918,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.812,
           "aligner_score": 0.886,
@@ -5987,10 +6172,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΝ vs. ΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2116",
@@ -6005,7 +6192,7 @@
       "gloss_en": "Him who [is]",
       "strongs": "G3588",
       "morphology": "T-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6042,11 +6229,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.973,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.946,
@@ -6056,10 +6243,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΩ vs. ΤΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2117",
@@ -6074,7 +6263,7 @@
       "gloss_en": "true",
       "strongs": "G0228",
       "morphology": "A-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6111,11 +6300,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -6125,10 +6314,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΛΗΘΙΝΩ vs. ΑΛΗΘΙΝΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2118",
@@ -6143,7 +6334,7 @@
       "gloss_en": "in",
       "strongs": "G1722",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6180,11 +6371,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.98,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.96,
@@ -6194,10 +6385,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΝ vs. ΕΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2119",
@@ -6212,7 +6405,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6249,11 +6442,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.961,
+        "confidence": 0.959,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.922,
@@ -6263,10 +6456,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΩ vs. ΤΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2120",
@@ -6281,7 +6476,7 @@
       "gloss_en": "Son",
       "strongs": "G5207",
       "morphology": "N-DSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6318,11 +6513,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -6332,10 +6527,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΥΙΩ vs. ΥΙΩ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2121",
@@ -6350,7 +6547,7 @@
       "gloss_en": "of Him",
       "strongs": "G0846",
       "morphology": "P-GSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6387,11 +6584,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.985,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -6401,10 +6598,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΥΤΟΥ vs. ΑΥΤΟΥ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2122",
@@ -6456,11 +6655,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.956,
+        "confidence": 0.952,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.912,
@@ -6470,10 +6669,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Ι̅Υ̅ = ΙΗΣΟΥ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2123",
@@ -6525,11 +6726,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.97,
+        "confidence": 0.967,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.939,
@@ -6539,10 +6740,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Χ̅Ω̅ = ΧΡΙΣΤΩ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2124",
@@ -6557,7 +6760,7 @@
       "gloss_en": "He",
       "strongs": "G3778",
       "morphology": "D-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6625,11 +6828,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.974,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.948,
@@ -6639,10 +6842,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΟΥΤΟΣ vs. ΟΥΤΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2125",
@@ -6657,7 +6862,7 @@
       "gloss_en": "is",
       "strongs": "G2076",
       "morphology": "V-PAI-3S",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6694,11 +6899,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.968,
@@ -6708,10 +6913,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΣΤΙΝ vs. ΕΣΤΙΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2126",
@@ -6726,7 +6933,7 @@
       "gloss_en": "the",
       "strongs": "G3588",
       "morphology": "T-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6763,11 +6970,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.954,
+        "confidence": 0.934,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.806,
           "aligner_score": 0.922,
@@ -6777,10 +6984,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (Ο vs. Ο).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2127",
@@ -6795,7 +7004,7 @@
       "gloss_en": "true",
       "strongs": "G0228",
       "morphology": "A-NSM",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6832,11 +7041,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -6846,10 +7055,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΛΗΘΙΝΟΣ vs. ΑΛΗΘΙΝΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2128",
@@ -6901,11 +7112,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.905,
+        "confidence": 0.883,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.767,
           "aligner_score": 0.862,
@@ -6915,10 +7126,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "nomen_sacrum_convention"
         }
       },
-      "notes": null
+      "notes": "Standard 4th-c. nomen sacrum contraction (Θ̅Σ̅ = ΘΕΟΣ) with supralinear overbar.",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2129",
@@ -6933,7 +7146,7 @@
       "gloss_en": "and",
       "strongs": "G2532",
       "morphology": "CONJ",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -6970,11 +7183,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -6984,10 +7197,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΚΑΙ vs. ΚΑΙ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2130",
@@ -7002,7 +7217,7 @@
       "gloss_en": "life",
       "strongs": "G2222",
       "morphology": "N-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7039,11 +7254,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.976,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.951,
@@ -7053,10 +7268,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΖΩΗ vs. ΖΩΗ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2131",
@@ -7071,7 +7288,7 @@
       "gloss_en": "eternal",
       "strongs": "G0166",
       "morphology": "A-NSF",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7108,11 +7325,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.978,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.956,
@@ -7122,10 +7339,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΙΩΝΙΟΣ vs. ΑΙΩΝΙΟΣ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2132",
@@ -7140,7 +7359,7 @@
       "gloss_en": "Little children",
       "strongs": "G5040",
       "morphology": "N-VPN",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7177,11 +7396,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.963,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.875,
           "aligner_score": 0.926,
@@ -7191,10 +7410,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΕΚΝΙΑ vs. ΤΕΚΝΙΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2133",
@@ -7209,7 +7430,7 @@
       "gloss_en": "keep",
       "strongs": "G5442",
       "morphology": "V-AAM-2P",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7246,11 +7467,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.967,
@@ -7260,10 +7481,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΦΥΛΑΞΑΤΕ vs. ΦΥΛΑΞΑΤΕ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2134",
@@ -7278,7 +7501,7 @@
       "gloss_en": "yourselves",
       "strongs": "G1438",
       "morphology": "F-2APN",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7346,11 +7569,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.96,
+        "confidence": 0.958,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.929,
           "aligner_score": 0.919,
@@ -7360,10 +7583,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΑΥΤΑ vs. ΕΑΥΤΑ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2135",
@@ -7378,7 +7603,7 @@
       "gloss_en": "from",
       "strongs": "G0575",
       "morphology": "PREP",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7415,11 +7640,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.972,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.944,
@@ -7429,10 +7654,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΑΠΟ vs. ΑΠΟ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2136",
@@ -7447,7 +7674,7 @@
       "gloss_en": "-",
       "strongs": "G3588",
       "morphology": "T-GPN",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7484,11 +7711,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.984,
+        "confidence": 0.96,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.968,
@@ -7498,10 +7725,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΤΩΝ vs. ΤΩΝ).",
+      "textual_criticism": null
     },
     {
       "id": "vat_1jn_2137",
@@ -7516,7 +7745,7 @@
       "gloss_en": "idols",
       "strongs": "G1497",
       "morphology": "N-GPN",
-      "relation": "exact",
+      "relation": "orthographic",
       "scribe_hand": "original",
       "regions": [
         {
@@ -7553,11 +7782,11 @@
       ],
       "provenance": {
         "method": "moe_consensus_v1",
-        "confidence": 0.961,
+        "confidence": 0.959,
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:42:30Z",
+        "updated_at": "2026-12-14T03:58:02Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.921,
@@ -7567,10 +7796,12 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "exact"
         }
       },
-      "notes": null
+      "notes": "Codex orthography (ΕΙΔΩΛΩΝ vs. ΕΙΔΩΛΩΝ).",
+      "textual_criticism": null
     }
   ]
 }

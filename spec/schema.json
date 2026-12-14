@@ -436,6 +436,10 @@
             "tier3_philological"
           ],
           "description": "Consensus Gate routing tier: tier1_consensus (auto-accepted), tier2_anomaly (boundary/stain check), or tier3_philological (variant/omission/marginalia)."
+        },
+        "paleography_resolution": {
+          "type": ["string", "null"],
+          "description": "Optional paleographic or textual-criticism resolution rule applied by the v1.2 Consensus Gate (e.g. 'nomen_sacrum_convention', 'codex_itacism_ei_i', 'line_end_nu_bar', 'corrector2_reinker', 'tc_known_codex_variant', 'tc_corrector1_marginalia', 'tc_scribal_omission', 'tc_word_order_transposition', 'illuminated_gutter_initial', 'majuscule_confusable_ctc_verified', 'hebrew_confusable_ctc_verified', 'physical_stain_confirmed')."
         }
       }
     },
@@ -499,6 +503,20 @@
           "type": "number",
           "minimum": 0.0,
           "description": "Measured wall-clock runtime in seconds."
+        },
+        "total_verses": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional count of distinct verses evaluated in the document."
+        },
+        "recognized_verses": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional count of verses where 100% of words achieved consensus/verification."
+        },
+        "verse_recognition_rate": {
+          "$ref": "#/$defs/UnitFloat",
+          "description": "Optional strict whole-verse recognition rate in [0.0, 1.0]."
         }
       }
     },
@@ -687,6 +705,60 @@
         "notes": {
           "type": ["string", "null"],
           "description": "Optional textual or paleographic commentary (e.g. ketiv vs. qere details, erasure marks, nomen sacrum overline)."
+        },
+        "textual_criticism": {
+          "oneOf": [
+            { "$ref": "#/$defs/TextualCriticism" },
+            { "type": "null" }
+          ],
+          "description": "Optional structured textual-criticism apparatus entry linking the physical witness reading to a critical base and external scholarly transcription (e.g. INTF NTVMR GA 03)."
+        }
+      }
+    },
+    "TextualCriticism": {
+      "type": "object",
+      "description": "Structured textual-criticism apparatus metadata for a witness word token.",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x_": {}
+      },
+      "properties": {
+        "apparatus_category": {
+          "type": "string",
+          "enum": [
+            "scribal_omission",
+            "corrector1_marginalia",
+            "scribal_error_corrected",
+            "known_codex_variant",
+            "word_order_transposition",
+            "corrector2_reinker",
+            "codex_orthography",
+            "physical_stain_unclear"
+          ]
+        },
+        "critical_base": {
+          "type": ["string", "null"]
+        },
+        "witness_firsthand": {
+          "type": ["string", "null"]
+        },
+        "corrector_readings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "hand": { "type": "string" },
+              "text": { "type": "string" }
+            },
+            "required": ["hand", "text"],
+            "additionalProperties": false
+          }
+        },
+        "source": {
+          "type": ["string", "null"]
+        },
+        "scholarly_note": {
+          "type": ["string", "null"]
         }
       }
     }

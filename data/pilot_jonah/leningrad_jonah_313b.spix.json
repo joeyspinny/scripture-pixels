@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "document_id": "spix-leningrad-313b-jonah",
   "license": "CC0-1.0",
-  "generated_at": "2026-12-13T22:33:19Z",
-  "generator": "scripture-pixels-moe-pipeline/1.1.0",
+  "generated_at": "2026-12-14T03:30:27Z",
+  "generator": "scripture-pixels-moe-pipeline/1.2.0",
   "witness": {
     "witness_id": "leningrad_codex_jonah",
     "name": "Leningrad Codex — Book of Jonah (Complete Book)",
@@ -144,7 +144,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.966,
@@ -154,7 +154,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -213,7 +214,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.968,
@@ -223,7 +224,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -281,7 +283,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.968,
@@ -291,7 +293,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -349,7 +352,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.94,
@@ -359,7 +362,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -417,7 +421,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.946,
@@ -427,7 +431,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -485,7 +490,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.966,
@@ -495,7 +500,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -553,7 +559,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.951,
@@ -563,7 +569,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -621,7 +628,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.95,
@@ -631,7 +638,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -689,7 +697,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.94,
@@ -699,7 +707,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -758,7 +767,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.966,
@@ -768,7 +777,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -828,7 +838,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.955,
@@ -838,7 +848,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -897,7 +908,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.97,
@@ -907,7 +918,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null
@@ -965,7 +977,7 @@
         "status": "moe_consensus",
         "flag_reason": null,
         "reviewer": null,
-        "updated_at": "2026-12-13T22:33:19Z",
+        "updated_at": "2026-12-14T03:30:27Z",
         "experts": {
           "layout_snr": 0.99,
           "aligner_score": 0.928,
@@ -975,7 +987,8 @@
           "vlm_damage_flag": false,
           "judge_verdict": null,
           "judge_rationale": null,
-          "consensus_tier": "tier1_consensus"
+          "consensus_tier": "tier1_consensus",
+          "paleography_resolution": "direct_tier1_exact"
         }
       },
       "notes": null

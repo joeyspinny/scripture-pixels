@@ -21,6 +21,7 @@ import numpy as np
 from align_manuscript import greek_char_width, greek_plain_chars, tighten_token_bbox
 from macula_1john import strip_for_comparison
 from moe_experts import compute_token_snr, levenshtein
+from paleography_tc import normalize_greek_itacism
 
 
 class KrakenCTCInterface:
@@ -273,14 +274,25 @@ def _dp_partition(
 def sync_canon_to_blind_lines(
     canon_tokens: list[dict[str, Any]],
     merged_lines: list[dict[str, Any]],
+    physical_order: list[int] | None = None,
+    align_chars_override: dict[int, str] | None = None,
 ) -> tuple[list[tuple[int, int]], list[str]]:
-    """2-Stage synchronization of canonical char stream to physical manuscript lines:
+    """2-Stage synchronization of witness ink stream to physical manuscript lines:
     Stage 1: Global SequenceMatcher anchors the start/end of every manuscript column.
     Stage 2: Within each column, local proportional-width DP + strict monotonic matching
-             against Expert 3 blind reads locks every individual line without drift."""
+             against Expert 3 blind reads locks every individual line without drift.
+    Supports witness-aware physical ordering (e.g. Codex Vaticanus B* omissions,
+    additions, transpositions, and spellings) and +/-1..2 strip-shift recovery."""
+    order = physical_order if physical_order is not None else list(range(len(canon_tokens)))
     canon_chars: list[tuple[int, str, float]] = []
-    for tidx, tok in enumerate(canon_tokens):
-        for ch in tok["plain_chars"]:
+    for tidx in order:
+        tok = canon_tokens[tidx]
+        pchars = (
+            align_chars_override[tidx]
+            if align_chars_override is not None and tidx in align_chars_override
+            else tok["plain_chars"]
+        )
+        for ch in pchars:
             canon_chars.append((tidx, ch, greek_char_width(ch)))
     canon_str = "".join(c[1] for c in canon_chars)
     n_canon = len(canon_str)
@@ -336,7 +348,6 @@ def sync_canon_to_blind_lines(
     col_canon_bounds: list[int] = [0]
     for col_idx in range(1, len(cols_ranges)):
         l_start, _ = cols_ranges[col_idx]
-        # Search lines around l_start (l_start, l_start-1, l_start+1) for exact canonical match
         found_c: int | None = None
         for probe_l in (l_start, l_start + 1, l_start - 1):
             if not (0 <= probe_l < n_lines):
@@ -344,15 +355,12 @@ def sync_canon_to_blind_lines(
             s0, s1 = blind_spans[probe_l]
             if s1 - s0 < 6:
                 continue
-            # Take first matched char on probe_l
             for bj in range(s0, min(s1, s0 + 5)):
                 if blind_to_canon[bj] is not None:
                     c_est = blind_to_canon[bj] - (bj - s0)
                     if probe_l == l_start + 1:
-                        # Subtract approximate 1 line (~16 chars)
                         c_est -= 16
                     elif probe_l == l_start - 1:
-                        # Add length of previous line
                         c_est += (s1 - s0)
                     if c_est > col_canon_bounds[-1] + 200:
                         found_c = c_est
@@ -360,7 +368,6 @@ def sync_canon_to_blind_lines(
             if found_c is not None:
                 break
         if found_c is None:
-            # Proportional fallback
             frac = l_start / float(n_lines)
             found_c = int(round(frac * n_canon))
         col_canon_bounds.append(found_c)
@@ -372,8 +379,7 @@ def sync_canon_to_blind_lines(
         ca, cb = col_canon_bounds[col_idx], col_canon_bounds[col_idx + 1]
         col_base = _dp_partition(canon_chars, pref_u, merged_lines, la, lb, ca, cb)
 
-        # Match each line's candidates: strictly prefer off=0; only try +/-1 if off=0 fails!
-        col_anchors: list[tuple[int, int, int]] = []  # (l_pos, est_c0, est_c1)
+        col_anchors: list[tuple[int, int, int]] = []
         last_c_end = ca
         for k, l_pos in enumerate(range(la, lb)):
             b0, b1 = col_base[k]
@@ -393,7 +399,7 @@ def sync_canon_to_blind_lines(
                     if not blocks:
                         continue
                     matched = sum(blk.size for blk in blocks)
-                    if matched / float(len(b_ink)) < 0.72:
+                    if matched / float(len(b_ink)) < 0.70:
                         continue
                     est_c0 = win_lo + max(0, blocks[0].a - blocks[0].b)
                     rem = len(b_ink) - (blocks[-1].b + blocks[-1].size)
@@ -437,7 +443,6 @@ def sync_canon_to_blind_lines(
                 merged_lines[l_pos]["blind_clean"] = best_b
                 last_c_end = best_span[1]
 
-        # Build monotonic boundary points inside column [la..lb]
         bpts: list[tuple[int, int]] = [(la, ca)]
         anc_map = {a[0]: a for a in col_anchors}
         for l_pos in range(la, lb - 1):
@@ -465,12 +470,15 @@ def sync_canon_to_blind_lines(
             for k2, sl in enumerate(sub_sl):
                 line_char_slices[sub_la + k2] = sl
 
-    # Stage 3: Extract exact VLM blind text per token on each line (within same line unless empty/dup)
+    # Stage 3: Extract exact VLM blind text per token on each line with guarded +/-1 strip-shift recovery
     token_blind_chars: list[list[str]] = [[] for _ in range(len(canon_tokens))]
     line_col_map: dict[int, tuple[int, int]] = {}
     for la, lb in cols_ranges:
         for lp in range(la, lb):
             line_col_map[lp] = (la, lb)
+
+    def _paleo_ed(a: str, b: str) -> int:
+        return levenshtein(normalize_greek_itacism(a), normalize_greek_itacism(b))
 
     for l_pos, (c0, c1) in enumerate(line_char_slices):
         if c1 <= c0:
@@ -478,14 +486,20 @@ def sync_canon_to_blind_lines(
         c_str = canon_str[c0:c1]
         la, lb = line_col_map[l_pos]
         best_b = strip_for_comparison(merged_lines[l_pos]["blind_clean"] or merged_lines[l_pos]["blind_raw"])
-        best_ed = levenshtein(c_str, best_b) if best_b else 999
+        best_ed = _paleo_ed(c_str, best_b) if best_b else 999
         for opt in merged_lines[l_pos].get("candidates", []):
             cand_b = strip_for_comparison(opt["raw_ink"])
-            if cand_b and levenshtein(c_str, cand_b) < best_ed:
-                best_ed = levenshtein(c_str, cand_b)
+            if cand_b and _paleo_ed(c_str, cand_b) < best_ed:
+                best_ed = _paleo_ed(c_str, cand_b)
                 best_b = cand_b
         prev_used = merged_lines[l_pos - 1]["blind_clean"] if l_pos > la else ""
-        if (not best_b) or (prev_used and levenshtein(prev_used, best_b) <= 3):
+        # Recover cleanly from +/-1 strip-edge shift ONLY if current line read is severely corrupted
+        # AND a neighboring strip candidate dramatically improves match without duplicating prev_used
+        if (
+            (not best_b)
+            or (best_ed > max(4, int(0.42 * len(c_str))))
+            or (prev_used and levenshtein(prev_used, best_b) <= 3)
+        ):
             for off in (1, -1):
                 lp = l_pos + off
                 if la <= lp < lb:
@@ -493,8 +507,8 @@ def sync_canon_to_blind_lines(
                         cand_b = strip_for_comparison(opt["raw_ink"])
                         if not cand_b or (prev_used and levenshtein(prev_used, cand_b) <= 3):
                             continue
-                        ed_c = levenshtein(c_str, cand_b)
-                        if ed_c < best_ed:
+                        ed_c = _paleo_ed(c_str, cand_b)
+                        if ed_c < best_ed and ed_c <= max(3, int(0.28 * len(c_str))):
                             best_ed = ed_c
                             best_b = cand_b
         if best_b:
@@ -523,6 +537,8 @@ def align_book_lines_and_tokens(
     token_blind_texts: list[str],
     ctc_aligner: Any = None,
     cache_dir: Path | None = None,
+    physical_order: list[int] | None = None,
+    align_chars_override: dict[int, str] | None = None,
 ) -> tuple[list[list[dict[str, Any]]], list[list[float]], list[list[float]], list[str]]:
     """Run Expert 2 Kraken Neural CTC + Viterbi WFST forced alignment across every line."""
     if ctc_aligner is None:
@@ -542,9 +558,16 @@ def align_book_lines_and_tokens(
                 finfo["im"], finfo["surface_id"], items, cache_dir, script="greek"
             )
 
+    order = physical_order if physical_order is not None else list(range(len(canon_tokens)))
     canon_stream: list[tuple[int, str]] = []
-    for tidx, tok in enumerate(canon_tokens):
-        for ch in tok["plain_chars"]:
+    for tidx in order:
+        tok = canon_tokens[tidx]
+        pchars = (
+            align_chars_override[tidx]
+            if align_chars_override is not None and tidx in align_chars_override
+            else tok["plain_chars"]
+        )
+        for ch in pchars:
             canon_stream.append((tidx, ch))
 
     n_tok = len(canon_tokens)

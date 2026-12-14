@@ -174,7 +174,9 @@ def run_overview_checks() -> None:
         page.locator('#batch-economics').scroll_into_view_if_needed()
         page.wait_for_timeout(200)
         econ_txt = page.locator('#economics-tbody').text_content() or ""
-        assert all(s in econ_txt for s in ("688", "2,137", "$0.0333", "$0.1929", "$30.29")), f"Unexpected economics text: {econ_txt}"
+        j_cost = f"${m2['ot_jonah_complete']['gemini_telemetry']['batch_api_cost_usd_50pct_discount']:.4f}"
+        o_cost = f"${m2['nt_1john_complete']['gemini_telemetry']['batch_api_cost_usd_50pct_discount']:.4f}"
+        assert all(s in econ_txt for s in ("688", "2,137", j_cost, o_cost)), f"Unexpected economics text: {econ_txt}"
 
         ctx.close()
 

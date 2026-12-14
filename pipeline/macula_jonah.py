@@ -152,6 +152,10 @@ def parse_macula_jonah(cache_dir: Path) -> list[dict[str, Any]]:
     for xml_p in xml_paths:
         tree = ET.parse(xml_p)
         root = tree.getroot()
+        # MACULA Hebrew lowfat XML traverses syntax-tree order, which can invert
+        # discontinuous clauses (e.g. JON 1:9 אֲנִי and JON 1:14 כִּי־אַתָּה יְהוָה).
+        # Sort strictly by canonical BCVWW+morpheme xml:id to guarantee surface reading order.
+        raw_elems: list[tuple[str, dict[str, str]]] = []
         for w in root.iter("w"):
             xid = w.attrib.get(xml_id_attr) or w.attrib.get("xml:id")
             if not xid or not xid.startswith("o32"):
@@ -160,13 +164,18 @@ def parse_macula_jonah(cache_dir: Path) -> list[dict[str, Any]]:
             clean_xid = re.sub(r"[^0-9]+$", "", xid)
             if not re.match(r"^[on][0-9]{11,13}$", clean_xid):
                 continue
+            raw_elems.append((clean_xid, dict(w.attrib)))
+
+        raw_elems.sort(key=lambda item: item[0])
+
+        for clean_xid, attrib in raw_elems:
             # If ref word-index changes before flushing, flush safely
-            if cur_morphemes and w.attrib.get("ref") != cur_morphemes[-1].get("ref"):
+            if cur_morphemes and attrib.get("ref") != cur_morphemes[-1].get("ref"):
                 _flush()
-            cur_morphemes.append(dict(w.attrib))
+            cur_morphemes.append(attrib)
             if clean_xid not in cur_ids:
                 cur_ids.append(clean_xid)
-            if "after" in w.attrib:
+            if "after" in attrib:
                 _flush()
         _flush()
 

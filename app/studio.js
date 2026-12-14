@@ -1140,6 +1140,74 @@
     });
   }
 
+  const PALEOGRAPHY_RESOLUTION_LABELS = {
+    direct_tier1_exact: 'Direct Tier-1 Exact Match',
+    nomen_sacrum_convention: 'Nomen Sacrum Convention',
+    codex_itacism_ei_i: 'Codex Itacism (ΕΙ ↔ Ι)',
+    codex_orthography: 'Alexandrian Codex Orthography',
+    codex_itacism_and_nu: 'Itacism + Movable-ν',
+    codex_orthography_and_nu: 'Codex Orthography + Movable-ν',
+    line_end_nu_bar: 'Line-End Suspended-ν Overbar',
+    movable_nu_convention: 'Movable-ν Convention',
+    corrector2_reinker: '10th-c. Corrector2 Re-Inker',
+    illuminated_gutter_initial: 'Illuminated Gutter Drop-Cap',
+    tc_known_codex_variant: 'TC Confirmed Codex Variant (B*)',
+    tc_scribal_omission: 'TC Confirmed B* Scribal Omission',
+    tc_corrector1_marginalia: 'TC Confirmed Corrector1 Marginalia',
+    tc_word_order_transposition: 'TC Confirmed B* Transposition',
+    tc_scribal_error_corrected: 'TC Confirmed B* Slip (Corrected)',
+    majuscule_confusable_ctc_verified: 'Uncial Confusable (Kraken CTC Verified)',
+    hebrew_confusable_ctc_verified: 'Masoretic Confusable (Kraken CTC Verified)',
+    custodes_line_sync_verified: 'Masoretic Custodes Margin Sync',
+    physical_stain_confirmed: 'Physical Parchment Stain (INTF <unclear>)',
+    judge_verified_clean: 'Expert 4 Guided Judge Clean',
+    human_verified: 'Human Verified',
+  };
+
+  const APPARATUS_CATEGORY_LABELS = {
+    scribal_omission: 'B* Scribal Omission',
+    corrector1_marginalia: 'Corrector1 Marginal Insertion',
+    scribal_error_corrected: 'B* Scribal Error (Repaired)',
+    known_codex_variant: 'Known Codex Variant (B*)',
+    word_order_transposition: 'B* Word-Order Transposition',
+    corrector2_reinker: 'Corrector2 Re-Inker Edit',
+    codex_orthography: 'Codex Orthography / Itacism',
+    physical_stain_unclear: 'Physical Stain / Unclear Ink',
+  };
+
+  function renderTextualCriticismHtml(word, doc) {
+    const tc = word && word.textual_criticism;
+    if (!tc || typeof tc !== 'object') return '';
+    const sClass = scriptClass(doc);
+    const catLabel = APPARATUS_CATEGORY_LABELS[tc.apparatus_category] || tc.apparatus_category || 'Textual Apparatus';
+    const parts = [];
+    if (tc.critical_base) {
+      parts.push(`<span><strong>Critical Base:</strong> <span class="${sClass}">${escapeHtml(tc.critical_base)}</span></span>`);
+    }
+    if (tc.witness_firsthand !== undefined && tc.witness_firsthand !== null) {
+      const wf = tc.witness_firsthand
+        ? `<span class="${sClass}">${escapeHtml(tc.witness_firsthand)}</span>`
+        : '<em>∅ (omitted by firsthand)</em>';
+      parts.push(`<span><strong>Witness Firsthand:</strong> ${wf}</span>`);
+    }
+    if (Array.isArray(tc.corrector_readings) && tc.corrector_readings.length) {
+      const crStr = tc.corrector_readings
+        .map(c => `${escapeHtml(c.hand)}: <span class="${sClass}">${escapeHtml(c.text)}</span>`)
+        .join(' · ');
+      parts.push(`<span><strong>Corrector:</strong> ${crStr}</span>`);
+    }
+    const noteLine = tc.scholarly_note ? `<div style="margin-top:4px;">${escapeHtml(tc.scholarly_note)}</div>` : '';
+    const srcLine = tc.source ? `<div style="margin-top:4px;font-size:11px;opacity:0.78;">Source: ${escapeHtml(tc.source)}</div>` : '';
+    return (
+      `<div class="variant-callout tc-apparatus-callout" data-tc-category="${escapeHtml(tc.apparatus_category || '')}">` +
+        `<span class="variant-callout-label">Textual Criticism Apparatus · ${escapeHtml(catLabel)}</span>` +
+        `<div style="display:flex;flex-direction:column;gap:2px;">${parts.join('')}</div>` +
+        noteLine +
+        srcLine +
+      `</div>`
+    );
+  }
+
   function renderMoEAuditHtml(word, doc) {
     const experts = word && word.provenance && word.provenance.experts;
     if (!experts || typeof experts !== 'object') return '';
@@ -1186,6 +1254,10 @@
     if (experts.judge_verdict || experts.judge_rationale) {
       const vLabel = JUDGE_VERDICT_LABELS[experts.judge_verdict] || experts.judge_verdict || 'Reviewed';
       rows.push(['Expert 4 · Judge', `<strong>${escapeHtml(vLabel)}</strong>`]);
+    }
+    if (experts.paleography_resolution) {
+      const pLabel = PALEOGRAPHY_RESOLUTION_LABELS[experts.paleography_resolution] || experts.paleography_resolution;
+      rows.push(['Paleography / TC', `<strong>${escapeHtml(pLabel)}</strong>`]);
     }
     if (tierLabel) {
       rows.push(['Consensus Gate', escapeHtml(tierLabel)]);
@@ -1358,7 +1430,8 @@
       `<dt class="meta-term">${escapeHtml(term)}</dt><dd class="meta-val">${val}</dd>`
     ).join('');
 
-    const notesHtml = word.notes
+    const tcHtml = renderTextualCriticismHtml(word, doc);
+    const notesHtml = word.notes && !(word.textual_criticism && word.textual_criticism.scholarly_note === word.notes)
       ? `<div class="variant-callout"><span class="variant-callout-label">Textual &amp; Paleographic Note</span>${escapeHtml(word.notes)}</div>`
       : '';
 
@@ -1381,7 +1454,7 @@
             `<span class="status-chip" data-status="${escapeHtml(status)}">${escapeHtml(statusText)}</span>` +
           `</div>` +
           `<div class="inspector-script-row">` +
-            `<span class="inspector-diplomatic ${sClass}">${escapeHtml(word.diplomatic_text || word.normalized_text || '—')}</span>` +
+            `<span class="inspector-diplomatic ${sClass}">${escapeHtml(word.diplomatic_text || (word.relation === 'omission' ? '[omitted in B*]' : (word.normalized_text || '—')))}</span>` +
             (word.gloss_en ? `<span class="inspector-gloss">“${escapeHtml(word.gloss_en)}”</span>` : '') +
           `</div>` +
         `</div>` +
@@ -1394,6 +1467,7 @@
       actionPanelHtml +
 
       `<dl class="meta-list">${metaHtml}</dl>` +
+      tcHtml +
       notesHtml +
       moeAuditHtml +
 

@@ -54,6 +54,11 @@ from moe_experts import (  # noqa: E402
     run_blind_strips_concurrent,
     run_judge_strips_concurrent,
 )
+from paleography_tc import (  # noqa: E402
+    compute_recognition_metrics,
+    crop_tight_single_line_b64,
+    resolve_hebrew_paleography,
+)
 
 STD_INPUT_PER_1M = 0.25
 STD_OUTPUT_PER_1M = 1.50
@@ -834,7 +839,21 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
         sid = primary_strips[tidx]
         tok_id = f"len_jon_{tidx + 1:04d}"
 
-        needs_judge = (ed > 0) or (snr < 0.42) or (asc < 0.68) or (dmg and snr < 0.55) or (not regs)
+        # Pre-check Hebrew paleographic confusable resolution before escalating to Judge
+        pre_heb = resolve_hebrew_paleography(
+            tok=tok,
+            vlm_clean=vlm_clean,
+            ed=ed,
+            snr=round(snr, 3),
+            asc=round(asc, 3),
+            dmg=dmg,
+            j_verdict=None,
+            observed_ink="",
+        )
+        auto_resolved = pre_heb is not None and pre_heb["status"] == "moe_consensus"
+        needs_judge = (not auto_resolved) and (
+            (ed > 0) or (snr < 0.42) or (asc < 0.68) or (dmg and snr < 0.55) or (not regs)
+        )
         pre_status.append({
             "tok_id": tok_id,
             "ed": ed,
@@ -855,18 +874,33 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
                 "layout_snr": round(snr, 3),
                 "aligner_score": round(asc, 3),
                 "damage_flag": dmg,
+                "region": regs[0] if regs else None,
             })
 
     judge_jobs: list[dict[str, Any]] = []
     for sid, f_toks in flagged_by_strip.items():
         st = strip_lookup[sid]
         sres = strip_results.get(sid, {}).get("parsed", {})
+        # If all flagged tokens in this strip sit on a single line, crop a tight single-line mask
+        # so adjacent lines above/below NEVER bleed into Expert 4's judgment!
+        crop_b64 = st["strip_b64"]
+        f_regs = [t["region"] for t in f_toks if t.get("region")]
+        if f_regs and len({(r["surface_id"], r["column_index"], r["line_index"]) for r in f_regs}) == 1:
+            r0 = f_regs[0]
+            fkey_r = r0["surface_id"].split("-")[-1]
+            fi = folio_images[fkey_r]
+            bx0 = int(min(r["bbox"][0] for r in f_regs) * fi["w"])
+            by0 = int(min(r["bbox"][1] for r in f_regs) * fi["h"])
+            bx1 = int(max(r["bbox"][0] + r["bbox"][2] for r in f_regs) * fi["w"])
+            by1 = int(max(r["bbox"][1] + r["bbox"][3] for r in f_regs) * fi["h"])
+            crop_b64 = crop_tight_single_line_b64(fi["im"], bx0, by0, bx1, by1, pad_x=110, pad_y=4)
+        clean_ftoks = [{k: v for k, v in t.items() if k != "region"} for t in f_toks]
         judge_jobs.append({
-            "judge_key": f"judge_{sid}",
+            "judge_key": f"judge_v12_{sid}",
             "strip_id": sid,
-            "strip_b64": st["strip_b64"],
+            "strip_b64": crop_b64,
             "blind_lines": sres.get("main_lines", []),
-            "flagged_tokens": f_toks,
+            "flagged_tokens": clean_ftoks,
         })
 
     judge_results = run_judge_strips_concurrent(judge_jobs, cache_dir, max_workers=4)
@@ -885,13 +919,35 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
 
         rel_final = tok["relation"]
         notes_final = f"Paragraph break ({tok['paragraph_break_after']})" if tok.get("paragraph_break_after") else None
+        paleo_res: str | None = None
 
-        if not ps["needs_judge"]:
+        heb_res = resolve_hebrew_paleography(
+            tok=tok,
+            vlm_clean=ps["vlm_clean"],
+            ed=ps["ed"],
+            snr=ps["snr"],
+            asc=ps["asc"],
+            dmg=ps["dmg"],
+            j_verdict=j_verdict,
+            observed_ink=observed_ink,
+        )
+
+        if not ps["needs_judge"] and ps["ed"] == 0:
             status = "moe_consensus"
             method = "moe_consensus_v1"
             tier = "tier1_consensus"
             conf = round(min(0.99, 0.50 * ps["asc"] + 0.50 * min(1.0, ps["snr"] + 0.16)), 3)
             flag_reason = None
+            paleo_res = "direct_tier1_exact"
+        elif heb_res is not None:
+            status = heb_res["status"]
+            method = heb_res["method"]
+            tier = heb_res["tier"]
+            conf = heb_res["conf"]
+            flag_reason = heb_res["flag_reason"]
+            rel_final = heb_res["relation"]
+            notes_final = heb_res["notes"] if not notes_final else f"{notes_final}; {heb_res['notes']}"
+            paleo_res = heb_res["paleography_resolution"]
         else:
             if j_verdict == "clean_match" and ps["snr"] >= 0.42 and ps["asc"] >= 0.68:
                 status = "moe_consensus"
@@ -899,6 +955,7 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
                 tier = "tier1_consensus"
                 conf = round(min(0.96, 0.55 * ps["asc"] + 0.45 * ps["snr"]), 3)
                 flag_reason = None
+                paleo_res = "judge_verified_clean"
             elif j_verdict in ("orthographic", "variant_or_omission", "marginalia_insertion"):
                 status = "needs_review"
                 method = "hybrid_ctc_vlm_batch"
@@ -956,6 +1013,7 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
                     "judge_verdict": j_verdict,
                     "judge_rationale": j_rationale,
                     "consensus_tier": tier,
+                    "paleography_resolution": paleo_res,
                 },
             },
             "notes": notes_final,
@@ -975,9 +1033,11 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
     batch_cost = (tot_in / 1e6) * BATCH_INPUT_PER_1M + (tot_out / 1e6) * BATCH_OUTPUT_PER_1M
     std_cost = (tot_in / 1e6) * STD_INPUT_PER_1M + (tot_out / 1e6) * STD_OUTPUT_PER_1M
 
-    consensus_cnt = sum(1 for w in words_out if w["provenance"]["status"] == "moe_consensus")
-    review_cnt = sum(1 for w in words_out if w["provenance"]["status"] in ("needs_review", "approximate"))
+    rec_stats = compute_recognition_metrics(words_out)
+    consensus_cnt = rec_stats["recognized_words"]
+    review_cnt = rec_stats["flagged_words"]
     consensus_rate = round(consensus_cnt / len(words_out), 4)
+    verse_rec_rate = round(rec_stats["recognized_verses"] / max(1, rec_stats["total_verses"]), 4)
 
     batch_metrics = {
         "folios_processed": len(surfaces_meta),
@@ -986,6 +1046,9 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
         "moe_consensus_count": consensus_cnt,
         "needs_review_count": review_cnt,
         "consensus_rate": consensus_rate,
+        "total_verses": rec_stats["total_verses"],
+        "recognized_verses": rec_stats["recognized_verses"],
+        "verse_recognition_rate": verse_rec_rate,
         "gemini_model": GEMINI_MODEL,
         "gemini_input_tokens": tot_in,
         "gemini_output_tokens": tot_out,
@@ -1015,7 +1078,7 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
         "document_id": "spix-leningrad-jonah-complete",
         "license": "CC0-1.0",
         "generated_at": now_iso,
-        "generator": "scripture-pixels-moe-pipeline/1.1.0",
+        "generator": "scripture-pixels-moe-pipeline/1.2.0",
         "witness": witness_meta,
         "surface": surfaces_meta[0],
         "surfaces": surfaces_meta,
@@ -1041,7 +1104,7 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
             "document_id": f"spix-leningrad-{fkey}-jonah",
             "license": "CC0-1.0",
             "generated_at": now_iso,
-            "generator": "scripture-pixels-moe-pipeline/1.1.0",
+            "generator": "scripture-pixels-moe-pipeline/1.2.0",
             "witness": witness_meta,
             "surface": surf,
             "words": folio_words,
@@ -1092,6 +1155,12 @@ def run_jonah_pilot(data_dir: Path, max_workers: int = 8, model_spec: str = "sma
             "total_exceptions_count": review_cnt,
             "consensus_rate_pct": round(consensus_rate * 100.0, 2),
             "exception_rate_pct": round((review_cnt / len(words_out)) * 100.0, 2),
+            "total_verses": rec_stats["total_verses"],
+            "recognized_verses": rec_stats["recognized_verses"],
+            "verse_recognition_pct": rec_stats["verse_recognition_pct"],
+            "non_stain_verse_recognition_pct": rec_stats["non_stain_verse_recognition_pct"],
+            "flagged_verse_refs": rec_stats["flagged_verse_refs"],
+            "resolution_breakdown": rec_stats["resolution_breakdown"],
             "tier1_consensus_count": sum(1 for w in words_out if w["provenance"]["experts"]["consensus_tier"] == "tier1_consensus"),
             "tier2_anomaly_count": sum(1 for w in words_out if w["provenance"]["experts"]["consensus_tier"] == "tier2_anomaly"),
             "tier3_philological_count": sum(1 for w in words_out if w["provenance"]["experts"]["consensus_tier"] == "tier3_philological"),

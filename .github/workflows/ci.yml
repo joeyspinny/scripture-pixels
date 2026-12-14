@@ -24,8 +24,10 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run exporter unit & Python-JS parity tests
-        run: python3 -m unittest exporters/test_exporters.py -v
+      - name: Run exporter, parity & paleography/TC unit tests
+        run: |
+          python3 -m unittest exporters/test_exporters.py -v
+          python3 -m unittest tests/test_paleography_tc.py -v
 
       - name: Validate every .spix.json dataset in data/
         run: |
