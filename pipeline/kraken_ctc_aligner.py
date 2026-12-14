@@ -41,6 +41,11 @@ from moe_experts import compute_token_snr  # noqa: E402
 ALIGNER_METHOD_NAME = "kraken_ctc_wfst_v1"
 
 DEFAULT_MODEL_SPECS = {
+    "tiny": {
+        "repo_id": "small-models-for-glam/kraken-ppocrv6-tiny",
+        "filename": "tiny.safetensors",
+        "local_rel": "models/kraken-ppocrv6-tiny/tiny.safetensors",
+    },
     "small": {
         "repo_id": "small-models-for-glam/kraken-ppocrv6-small",
         "filename": "small.safetensors",

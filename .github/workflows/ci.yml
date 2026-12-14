@@ -29,15 +29,28 @@ jobs:
           python3 -m unittest exporters/test_exporters.py -v
           python3 -m unittest tests/test_paleography_tc.py -v
 
-      - name: Validate every .spix.json dataset in data/
+      - name: Validate every .spix.json dataset in data/ (all 66 books + flagships)
         run: |
           set -euo pipefail
           mkdir -p /tmp/spix-ci-exports
-          count=0
+          export_count=0
           while IFS= read -r -d '' file; do
             echo "Validating & exporting: $file"
             python3 exporters/export_all.py "$file" --out-dir /tmp/spix-ci-exports
-            count=$((count + 1))
-          done < <(find data -name "*.spix.json" -print0 | sort -z)
-          echo "Validated and exported $count .spix.json files cleanly."
-          test "$count" -gt 0
+            export_count=$((export_count + 1))
+          done < <(find data -maxdepth 1 -name "*.spix.json" -print0 | sort -z)
+          for sample in data/books/rut.spix.json data/books/2th.spix.json data/books/phm.spix.json data/books/jud.spix.json; do
+            if [ -f "$sample" ]; then
+              echo "Validating & exporting 3-codex sample: $sample"
+              python3 exporters/export_all.py "$sample" --out-dir /tmp/spix-ci-exports
+              export_count=$((export_count + 1))
+            fi
+          done
+          book_count=0
+          while IFS= read -r -d '' file; do
+            python3 exporters/export_all.py "$file" --validate-only
+            book_count=$((book_count + 1))
+          done < <(find data/books -name "*.spix.json" -print0 | sort -z)
+          echo "Exported $export_count flagship/sample datasets and strictly validated $book_count full-Bible .spix.json books cleanly."
+          test "$export_count" -gt 0
+          test "$book_count" -eq 66

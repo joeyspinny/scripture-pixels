@@ -1276,6 +1276,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Skip schema validation before exporting",
     )
+    parser.add_argument(
+        "--validate-only",
+        action="store_true",
+        help="Validate .spix.json schema strictly and exit without writing export artifacts",
+    )
     args = parser.parse_args(argv)
 
     if args.stdout and args.format == "all":
@@ -1289,6 +1294,9 @@ def main(argv: list[str] | None = None) -> int:
             for err in errs:
                 print(f"  - {err}", file=sys.stderr)
             return 1
+    if args.validate_only:
+        print(f"valid: {args.input} ({len(doc.get('words', []))} words)")
+        return 0
 
     if args.stdout:
         if args.format == "w3c":

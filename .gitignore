@@ -27,6 +27,7 @@ data/raw/
 data/*/gemini_batch_requests.jsonl
 data/**/debug_overlay_*.png
 data/debug_overlay_*.png
+data/books/overlays/
 data/full_bible_state.json
 
 # Generated single-file / intermediate web build artifacts (live Pages bundle is committed in docs/)

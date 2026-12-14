@@ -58,25 +58,30 @@ Replacing the Phase 2 classical DP aligner (`script_specialist_viterbi_dp_v1`) w
 
 ---
 
-## Full 66-Book Bible Scaling & Cost Projection
+## Complete 66-Book Bible Open Corpus (`.spix.json` v1.1.0, CC0-1.0)
 
-Empirical measurements from the 2-book pilot (`0.289 s/line` Hebrew, `0.350 s/line` Greek on 2 vCPUs) scale across all **66 canonical books (1,189 chapters, ~1,205 folios, ~97,605 lines, ~443,000 words)** via [`pipeline/bible_manifest_66.json`](pipeline/bible_manifest_66.json) and [`pipeline/full_bible_runner.py`](pipeline/full_bible_runner.py):
+Every canonical book of the Protestant Bible (**66 / 66 books**, **1,189 chapters**, **30,904 verses**, **152,451 manuscript lines**) has been aligned end-to-end **100% locally** via [`pipeline/bible_local_runner.py`](pipeline/bible_local_runner.py) using our two-tier ONNX Runtime FP32 (`kraken-ppocrv6-tiny`) → selective direct-PyTorch (`kraken-ppocrv6-small`) Kraken 7.3 neural CTC + Viterbi WFST cascade with **0 external API calls (\$0.00)** and strict schema validation across all 66 books:
 
-- **Estimated Auto-Shipped Words (`moe_consensus`):** ~411,010 words (~92.8%)
-- **Focused Scholar Exceptions (`needs_review`):** ~31,990 words (~7.2%)
-- **Kraken CTC Compute:** **8.95 hours** on a 2-vCPU machine (resumable), or **~0.33 hours (20 minutes)** on a single GPU (`--device cuda`)
-- **Gemini 3.1 Flash-Lite Batch API Cost (50% batch discount):** **~\$30.29 total** for the entire 66-book Bible
+| Corpus / Codex Witness | Books / Scope | Manuscript Words Aligned | Word Recognition (`moe_consensus`) | Strict Whole-Verse Recognition | External API Cost |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Open `.spix.json` Corpus** (`data/books/*.spix.json` + `index.json`, primary codex/book) | **66 / 66 books** (39 OT + 27 NT) | **457,289 words** (30,904 verses) | **97.41%** (`445,455` words) | **78.23%** (`24,177` verses) | **\$0.00** (`0` calls) |
+| **SOURCES Bible Web & Mobile Sync** (`public/pixel-map/` across 1,190 chapters) | **66 / 66 books** (all 3 codices) | **599,004** `kraken-ctc-verified` boxes | Leningrad `305,467` · Vaticanus `136,439` · Sinaiticus `157,098` | Preserves all `159` `hand-verified-word` & `16,910` DSS/papyrus witnesses untouched | **\$0.00** (`0` calls) |
+
+Representative book highlights across all three codices:
+- **Leningrad Codex (OT Hebrew/Aramaic):** Obadiah **99.66%** word / **95.24%** whole-verse · Habakkuk **99.11%** / **92.86%** · Jonah **98.55%** / **83.33%** · Ruth **98.45%** / **82.35%** · Daniel **98.04%** / **76.47%** · Job **98.00%** / **88.88%** · Psalms (all 150) **97.63%** / **87.44%** · Genesis **97.45%** / **76.32%** · Isaiah **97.15%** / **77.38%**
+- **Codex Vaticanus (NT Greek Uncial):** 2 Peter **99.61%** / **91.80%** · Philippians **99.40%** / **90.38%** · 1 Peter **99.31%** / **87.50%** · James **99.29%** / **89.81%** · Ephesians **99.26%** / **87.10%** · Jude **99.24%** / **84.00%** · Romans **99.11%** / **88.89%** · 1 Corinthians **99.11%** / **88.33%** · Acts **98.84%** / **83.72%** · Luke **98.54%** / **83.09%** · John **98.27%** / **85.30%** · Matthew **97.87%** / **76.17%**
+- **Codex Sinaiticus (NT Greek Uncial):** Philemon **100.00%** word / **100.00%** whole-verse · Revelation **98.53%** / **86.39%** · 2 Timothy **98.13%** / **84.34%** · 1 Timothy **96.97%** / **86.73%**
 
 ```bash
-# Inspect the 66-book execution plan & cost/runtime estimate
-python3 pipeline/full_bible_runner.py --dry-run
+# Reproduce or re-run any book(s) 100% locally with zero API keys (CPU ONNX cascade ~40-45ms/line)
+GEMINI_API_KEY="" python3 pipeline/bible_local_runner.py --books RUT 2TH PHM --render-overlays
 
-# Run a single canonical book (resumable, CPU or CUDA GPU)
-python3 pipeline/full_bible_runner.py --book JON --device cpu --resume
-python3 pipeline/full_bible_runner.py --book 1JN --device cuda --batch-size 64 --resume
+# Run all remaining uncompleted books in resumable mode
+GEMINI_API_KEY="" python3 pipeline/bible_local_runner.py --all --cascade tiny_small
 
-# Stage & submit Gemini Batch API JSONL (reads GEMINI_API_KEY from environment)
-python3 pipeline/full_bible_runner.py --testament NT --prepare-only --submit-gemini-batch
+# Strictly validate any book's .spix.json against v1.1.0 schema (or export W3C / Burrito / TEI)
+python3 exporters/export_all.py data/books/rut.spix.json --validate-only
+python3 exporters/export_all.py data/books/phm.spix.json --out-dir /tmp/spix-exports
 ```
 
 ---
@@ -87,17 +92,19 @@ python3 pipeline/full_bible_runner.py --testament NT --prepare-only --submit-gem
 scripture-pixels/
 ├── spec/                  # Formal .spix.json v1.1.0 JSON Schema & specification
 ├── exporters/             # Python & browser JS exporters (W3C JSON-LD, Burrito, TEI P5 XML) + tests
-├── pipeline/              # Kraken 7.3 CTC aligner, 4-Expert MoE pipeline, 66-book manifest & runner
+├── pipeline/              # Kraken 7.3 ONNX/PyTorch CTC aligner, paleography/TC engine, 66-book local runner
 ├── data/
-│   ├── pilot_jonah/       # Complete OT Book of Jonah (Ch. 1–4, 48 vv.) .spix.json, exports, web_images
-│   ├── pilot_1john/       # Complete NT 1 John (Ch. 1–5, 105 vv.) .spix.json, exports, web_images
+│   ├── books/             # Complete 66-book open .spix.json corpus (gen..rev) + catalog index.json
+│   ├── pilot_jonah/       # Flagship OT Jonah (Ch. 1–4, 48 vv.) with full MoE + TC annotations
+│   ├── pilot_1john/       # Flagship NT 1 John (Ch. 1–5, 105 vv.) with full INTF GA 03 + MoE annotations
+│   ├── pilot_jude/        # Local dual-Kraken CTC + native visual contact-sheet audit proof on Jude
 │   ├── exports/           # Single-folio Gen 1:1–5 & John 1:1–8 open-standard exports
 │   ├── pilot_2book_metrics.json
-│   └── studio_bundle.json # 4-witness bundle powering Scripture Pixels Studio
+│   └── studio_bundle.json # Flagship multi-witness bundle powering Scripture Pixels Studio
 ├── app/                   # Scripture Pixels Studio source & standalone/Pages builders
 ├── site/                  # Overview & Ecosystem site source & builders
 ├── docs/                  # Published GitHub Pages bundle (/ Overview, /studio/ Studio, /data/ downloads)
-├── research/              # Computational paleography research & Gemini prompting benchmarks
+├── research/              # Computational paleography research & VLM prompting benchmarks
 ├── LICENSE                # MIT License (code)
 ├── LICENSE-DATA           # CC0-1.0 / CC-BY-4.0 standoff data & institutional IIIF attribution
 ├── CITATION.cff           # Machine-readable academic citation metadata
